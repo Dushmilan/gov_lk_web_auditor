@@ -1,8 +1,8 @@
 # Website Audit: https://youthcorps.lk/
 
-- Completed: 2026-11-28 11:37
+- Completed: 2026-11-29 10:41
 - Overall result: 🔴 Level 1
-- Vantage: 48.221.154.52 (US, github-actions)
+- Vantage: 40.124.102.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

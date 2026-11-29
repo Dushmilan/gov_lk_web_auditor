@@ -1,8 +1,8 @@
 # Website Audit: https://www.slintec.lk/
 
-- Completed: 2026-11-28 11:32
+- Completed: 2026-11-29 10:36
 - Overall result: 🔴 Level 1
-- Vantage: 48.221.154.52 (US, github-actions)
+- Vantage: 40.124.102.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,13 +33,13 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-No passing postal address evidence found; No email evidence found; No passing named responsibility evidence found
+No email evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ❓ | No passing postal address evidence found |
+| postal_address | ✅ | Published postal address: Sri Lanka Institute of Nanotechnology Nanotechnology & Science Park Mahenwatta, Pitipana, Homagama 10200, Sri Lanka. TEL |
 | reachable_contacts | ❓ | No email evidence found |
-| named_responsibility | ❓ | No passing named responsibility evidence found |
+| named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 

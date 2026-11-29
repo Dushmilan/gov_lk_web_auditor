@@ -1,8 +1,8 @@
 # Website Audit: https://www.ncgil.lk/
 
-- Completed: 2026-11-28 11:11
+- Completed: 2026-11-29 10:14
 - Overall result: 🟠 Level 2
-- Vantage: 48.221.154.52 (US, github-actions)
+- Vantage: 40.124.102.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

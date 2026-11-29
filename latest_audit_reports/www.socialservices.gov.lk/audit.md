@@ -1,8 +1,8 @@
 # Website Audit: https://www.socialservices.gov.lk/
 
-- Completed: 2026-11-28 11:30
+- Completed: 2026-11-29 10:33
 - Overall result: 🔴 Level 1
-- Vantage: 48.221.154.52 (US, github-actions)
+- Vantage: 40.124.102.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 112 187 040 (37 phone numbers found); Email: itadmin@socialservices.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 187 053 (37 phone numbers found); Email: itadmin@socialservices.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

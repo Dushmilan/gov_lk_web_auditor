@@ -1,8 +1,8 @@
 # Website Audit: https://www.sdc.gov.lk/
 
-- Completed: 2026-11-28 11:13
+- Completed: 2026-11-29 10:17
 - Overall result: ⚫ Level 0
-- Vantage: 48.221.154.52 (US, github-actions)
+- Vantage: 40.124.102.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
