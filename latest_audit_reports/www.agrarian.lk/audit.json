@@ -1,24 +1,21 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "0e5ca3ef-6e13-4837-a065-1d35078df459",
+  "audit_id": "cd0dc2c7-a314-4fa0-94af-9e6e816a3b07",
   "url": "https://www.agrarian.lk/",
   "normalized_url": "https://www.agrarian.lk/",
-  "started_at": "2026-11-29T09:50:01.980230+05:30",
-  "completed_at": "2026-11-29T09:50:22.397955+05:30",
+  "started_at": "2026-11-30T10:22:20.243246+05:30",
+  "completed_at": "2026-11-30T10:24:22.915895+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete"
     ]
   },
   "evidence": [
@@ -26,1106 +23,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-11-29T09:50:02.887340+05:30"
+      "observed_at": "2026-11-30T10:22:20.691754+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-11-29T09:50:02.887360+05:30"
+      "observed_at": "2026-11-30T10:22:20.691770+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-11-29T09:50:02.920232+05:30"
+      "observed_at": "2026-11-30T10:22:20.707946+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://www.agrarian.lk/",
+      "status": "error",
+      "detail": "Probe 1: The read operation timed out",
       "source": "https://www.agrarian.lk/",
-      "observed_at": "2026-11-29T09:50:22.110914+05:30"
+      "observed_at": "2026-11-30T10:24:22.915715+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at https://www.agrarian.lk/",
+      "status": "error",
+      "detail": "Probe 2: The read operation timed out",
       "source": "http://www.agrarian.lk/",
-      "observed_at": "2026-11-29T09:50:22.110938+05:30"
+      "observed_at": "2026-11-30T10:24:22.915741+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://www.agrarian.lk/",
+      "status": "error",
+      "detail": "Probe 3: The read operation timed out",
       "source": "https://www.agrarian.lk/",
-      "observed_at": "2026-11-29T09:50:22.110942+05:30"
+      "observed_at": "2026-11-30T10:24:22.915744+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at https://www.agrarian.lk/",
+      "status": "error",
+      "detail": "Probe 4: The read operation timed out",
       "source": "http://www.agrarian.lk/",
-      "observed_at": "2026-11-29T09:50:22.110945+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://agrarian.lk/contact",
-      "source": "https://agrarian.lk/contact",
-      "observed_at": "2026-11-29T09:50:22.110947+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://agrarian.lk/index.php",
-      "source": "https://agrarian.lk/index.php",
-      "observed_at": "2026-11-29T09:50:22.110950+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://agrarian.lk/about",
-      "source": "https://agrarian.lk/about",
-      "observed_at": "2026-11-29T09:50:22.110952+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://agrarian.lk/farmer-information",
-      "source": "https://agrarian.lk/farmer-information",
-      "observed_at": "2026-11-29T09:50:22.110964+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://agrarian.lk/login.php",
-      "source": "https://agrarian.lk/login.php",
-      "observed_at": "2026-11-29T09:50:22.110967+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://agrarian.lk/asc-information",
-      "source": "https://agrarian.lk/asc-information",
-      "observed_at": "2026-11-29T09:50:22.110970+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://agrarian.lk/marketing-information",
-      "source": "https://agrarian.lk/marketing-information",
-      "observed_at": "2026-11-29T09:50:22.110973+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://agrarian.lk/weather-information",
-      "source": "https://agrarian.lk/weather-information",
-      "observed_at": "2026-11-29T09:50:22.110976+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://agrarian.lk/",
-      "source": "https://agrarian.lk/",
-      "observed_at": "2026-11-29T09:50:22.110979+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://www.agrarian.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/contact",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/index.php",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/about",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/farmer-information",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "postal_address",
-      "status": "pass",
-      "detail": "Published postal address: Password Remember me Login body { min-height: 100vh; background: linear-gradient(135deg, rgba(246, 249, 242, 0.96), rgba",
-      "source": "https://agrarian.lk/login.php",
-      "data": {
-        "value": "Password Remember me Login body { min-height: 100vh; background: linear-gradient(135deg, rgba(246, 249, 242, 0.96), rgba"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/login.php",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/asc-information",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/marketing-information",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/weather-information",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694231",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "+94112694231"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694232",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "+94112694232"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694232 ",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "011 2694232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694233",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "+94112694233"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694234 ",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "011 2694234 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94112694234",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "+94112694234"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694231 ",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "011 2694231 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 2694233 ",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "011 2694233 "
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://agrarian.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 2336 visible characters across 13 pages",
-      "source": "https://www.agrarian.lk/"
+      "observed_at": "2026-11-30T10:24:22.915747+05:30"
     }
   ],
   "observations": [
@@ -1155,206 +93,42 @@
     },
     {
       "url": "https://www.agrarian.lk/",
-      "status_code": 200,
-      "final_url": "https://www.agrarian.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 911,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "The read operation timed out"
     },
     {
       "url": "http://www.agrarian.lk/",
-      "status_code": 200,
-      "final_url": "https://www.agrarian.lk/",
-      "redirects": [
-        "https://www.agrarian.lk/"
-      ],
-      "elapsed_ms": 880,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "The read operation timed out"
     },
     {
       "url": "https://www.agrarian.lk/",
-      "status_code": 200,
-      "final_url": "https://www.agrarian.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1947,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "The read operation timed out"
     },
     {
       "url": "http://www.agrarian.lk/",
-      "status_code": 200,
-      "final_url": "https://www.agrarian.lk/",
-      "redirects": [
-        "https://www.agrarian.lk/"
-      ],
-      "elapsed_ms": 849,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/contact",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/contact",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 882,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/index.php",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/index.php",
-      "redirects": [],
-      "elapsed_ms": 1266,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/about",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/about",
-      "redirects": [],
-      "elapsed_ms": 864,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/farmer-information",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/farmer-information",
-      "redirects": [],
-      "elapsed_ms": 831,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/login.php",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/login.php",
-      "redirects": [],
-      "elapsed_ms": 862,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/asc-information",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/asc-information",
-      "redirects": [],
-      "elapsed_ms": 903,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/marketing-information",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/marketing-information",
-      "redirects": [],
-      "elapsed_ms": 334,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/weather-information",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/weather-information",
-      "redirects": [],
-      "elapsed_ms": 351,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://agrarian.lk/",
-      "status_code": 200,
-      "final_url": "https://agrarian.lk/",
-      "redirects": [],
-      "elapsed_ms": 1474,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "The read operation timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://www.agrarian.lk/",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-01-0525eb2d2a6e.html",
-      "sha256": "0525eb2d2a6e83ae79e1f4c8ccd3475cd6ed002c82a3e77aa713ef86ce88b372",
-      "bytes": 15180
-    },
-    {
-      "url": "https://www.agrarian.lk/",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-02-9c22f5889dff.html",
-      "sha256": "9c22f5889dfff6e26d3b5c452d414984584e19c0a92aa84b971c6b804728e1ea",
-      "bytes": 15180
-    },
-    {
-      "url": "https://www.agrarian.lk/",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-03-349bd58b2490.html",
-      "sha256": "349bd58b2490cc132876fc5c281cb1e43c9b145ece9a3501e059d2d1c02d4ebb",
-      "bytes": 15180
-    },
-    {
-      "url": "https://www.agrarian.lk/",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-04-d735e55777d7.html",
-      "sha256": "d735e55777d7d4f529187fcf221e2077b6361157d9164ecc874af32dbae17da2",
-      "bytes": 15180
-    },
-    {
-      "url": "https://agrarian.lk/contact",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-05-f20b0d9ec89f.html",
-      "sha256": "f20b0d9ec89f77be19176217c7ff2661881be2269208b27cde721ec52cf0634e",
-      "bytes": 8721
-    },
-    {
-      "url": "https://agrarian.lk/index.php",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-06-080534ed48cb.html",
-      "sha256": "080534ed48cb2e494f1a564ad555f5a1d994e780368a00b9812b97892f59a87d",
-      "bytes": 15180
-    },
-    {
-      "url": "https://agrarian.lk/about",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-07-16205d95f7da.html",
-      "sha256": "16205d95f7da14b9d897e4803abb81fcb58b6bc295c9d8b8f06a2cc48151ba62",
-      "bytes": 11229
-    },
-    {
-      "url": "https://agrarian.lk/farmer-information",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-08-f82b74cfcd51.html",
-      "sha256": "f82b74cfcd511bb0a3a1e72c0fd5fb40e71325ddbdc3c7218d60ceaca0ee6b9e",
-      "bytes": 8486
-    },
-    {
-      "url": "https://agrarian.lk/login.php",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-09-ffd262fad753.html",
-      "sha256": "ffd262fad753bd7258d9c5c1f8b1c60e6a9abc6afa4c95b22fb219474608b1b9",
-      "bytes": 9980
-    },
-    {
-      "url": "https://agrarian.lk/asc-information",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-10-67a9a5844ba2.html",
-      "sha256": "67a9a5844ba24c101a6761b11fa599ade5ae56520e459931dd0e77fd977e64e0",
-      "bytes": 12209
-    },
-    {
-      "url": "https://agrarian.lk/marketing-information",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-11-34ecc21316a0.html",
-      "sha256": "34ecc21316a05f58a16650c77a017830597617f8ddd16dc0b3adab78e980791f",
-      "bytes": 18465
-    },
-    {
-      "url": "https://agrarian.lk/weather-information",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-12-8d2eedc3aa6f.html",
-      "sha256": "8d2eedc3aa6facf25201519a7e94b21792c152e59b3d19f27b58cb798a70a48b",
-      "bytes": 12153
-    },
-    {
-      "url": "https://agrarian.lk/",
-      "path": "audit.output/www.agrarian.lk/20261129.0950/snapshots/page-13-c1870ecd91a5.html",
-      "sha256": "c1870ecd91a548ced69448b1ada783cf7da94933748e8b94d5e112ad529c3a76",
-      "bytes": 15180
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -1368,8 +142,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete",
       "executed": true,
       "checks": [
         {
@@ -1381,44 +155,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
@@ -1438,28 +212,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No email evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published postal address: Password Remember me Login body { min-height: 100vh; background: linear-gradient(135deg, rgba(246, 249, 242, 0.96), rgba"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No email evidence found"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: department"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -1487,7 +242,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "40.124.102.129",
+    "egress_ip": "20.161.85.194",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

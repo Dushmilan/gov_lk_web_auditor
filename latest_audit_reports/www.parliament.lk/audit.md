@@ -1,8 +1,8 @@
 # Website Audit: https://www.parliament.lk/
 
-- Completed: 2026-11-29 10:49
+- Completed: 2026-11-30 11:30
 - Overall result: 🟠 Level 2
-- Vantage: 40.124.102.129 (US, github-actions)
+- Vantage: 20.161.85.194 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

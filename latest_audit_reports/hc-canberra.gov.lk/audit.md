@@ -1,8 +1,8 @@
 # Website Audit: https://hc-canberra.gov.lk/
 
-- Completed: 2026-11-29 10:17
+- Completed: 2026-11-30 10:51
 - Overall result: 🟠 Level 2
-- Vantage: 40.124.102.129 (US, github-actions)
+- Vantage: 20.161.85.194 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

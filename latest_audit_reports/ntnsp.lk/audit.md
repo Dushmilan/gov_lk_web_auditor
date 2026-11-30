@@ -1,8 +1,8 @@
 # Website Audit: https://ntnsp.lk/
 
-- Completed: 2026-11-29 10:08
+- Completed: 2026-11-30 10:42
 - Overall result: 🔴 Level 1
-- Vantage: 40.124.102.129 (US, github-actions)
+- Vantage: 20.161.85.194 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

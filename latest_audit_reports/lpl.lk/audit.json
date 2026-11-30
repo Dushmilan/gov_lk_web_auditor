@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "7ca8c1b4-aa01-406e-8ef2-dc2e685aa386",
+  "audit_id": "ad2bac8b-1530-4f50-90a9-2f1792184e35",
   "url": "https://lpl.lk/",
   "normalized_url": "https://lpl.lk/",
-  "started_at": "2026-11-29T10:26:53.844515+05:30",
-  "completed_at": "2026-11-29T10:27:04.422818+05:30",
+  "started_at": "2026-11-30T11:02:22.478437+05:30",
+  "completed_at": "2026-11-30T11:33:15.535527+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [500, 500, 500, 500]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,597 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-11-29T10:26:55.138870+05:30"
+      "observed_at": "2026-11-30T11:02:24.612394+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-11-29T10:26:55.138890+05:30"
+      "observed_at": "2026-11-30T11:02:24.612452+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-11-29T10:26:56.440101+05:30"
+      "observed_at": "2026-11-30T11:02:25.711083+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 500 at https://lpl.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://lpl.lk/?lang=en",
       "source": "https://lpl.lk/",
-      "observed_at": "2026-11-29T10:27:04.419708+05:30"
+      "observed_at": "2026-11-30T11:33:15.358154+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 500 at https://lpl.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://lpl.lk/?lang=en",
       "source": "http://lpl.lk/",
-      "observed_at": "2026-11-29T10:27:04.419726+05:30"
+      "observed_at": "2026-11-30T11:33:15.358179+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 500 at https://lpl.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://lpl.lk/?lang=en",
       "source": "https://lpl.lk/",
-      "observed_at": "2026-11-29T10:27:04.419729+05:30"
+      "observed_at": "2026-11-30T11:33:15.358183+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 500 at https://lpl.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://lpl.lk/?lang=en",
       "source": "http://lpl.lk/",
-      "observed_at": "2026-11-29T10:27:04.419732+05:30"
+      "observed_at": "2026-11-30T11:33:15.358186+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358189+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358192+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358195+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358198+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358200+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358203+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "source": "https://lpl.lk/index.php?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "observed_at": "2026-11-30T11:33:15.358206+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe",
+      "source": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx",
+      "source": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "https://lpl.lk/images/pdf/Application_Form_GM__SK__Final.docx"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112459906 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "data": {
+        "value": "+94112459906 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112459908 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "data": {
+        "value": "+94112459908 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 400 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "data": {
+        "value": "+94 252 249 400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 252 249 121 ",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "data": {
+        "value": "+94 252 249 121 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 29 October 2026",
+      "source": "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "data": {
+        "value": "29 October 2026"
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 190 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 6429 visible characters across 11 pages",
       "source": "https://lpl.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
-      "observed_at": "2026-11-29T10:27:04.421528+05:30"
     }
   ],
   "observations": [
@@ -96,69 +643,198 @@
     },
     {
       "url": "https://lpl.lk/",
-      "status_code": 500,
-      "final_url": "https://lpl.lk/",
-      "redirects": [],
-      "elapsed_ms": 1651,
-      "content_type": "text/html",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?lang=en",
+      "redirects": [
+        "https://lpl.lk/index.php?lang=en",
+        "https://lpl.lk/?lang=en"
+      ],
+      "elapsed_ms": 2316,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://lpl.lk/",
-      "status_code": 500,
-      "final_url": "https://lpl.lk/",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?lang=en",
       "redirects": [
-        "https://lpl.lk/"
+        "https://lpl.lk/",
+        "https://lpl.lk/index.php?lang=en",
+        "https://lpl.lk/?lang=en"
       ],
-      "elapsed_ms": 117,
-      "content_type": "text/html",
+      "elapsed_ms": 2605,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://lpl.lk/",
-      "status_code": 500,
-      "final_url": "https://lpl.lk/",
-      "redirects": [],
-      "elapsed_ms": 692,
-      "content_type": "text/html",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?lang=en",
+      "redirects": [
+        "https://lpl.lk/index.php?lang=en",
+        "https://lpl.lk/?lang=en"
+      ],
+      "elapsed_ms": 1876,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://lpl.lk/",
-      "status_code": 500,
-      "final_url": "https://lpl.lk/",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?lang=en",
       "redirects": [
-        "https://lpl.lk/"
+        "https://lpl.lk/",
+        "https://lpl.lk/index.php?lang=en",
+        "https://lpl.lk/?lang=en"
       ],
-      "elapsed_ms": 191,
-      "content_type": "text/html",
+      "elapsed_ms": 1751,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=featured&Itemid=101&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en"
+      ],
+      "elapsed_ms": 1673,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en"
+      ],
+      "elapsed_ms": 1619,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en"
+      ],
+      "elapsed_ms": 1271,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en"
+      ],
+      "elapsed_ms": 1261,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en"
+      ],
+      "elapsed_ms": 1725,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en"
+      ],
+      "elapsed_ms": 1367,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://lpl.lk/index.php?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "status_code": 200,
+      "final_url": "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "redirects": [
+        "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en"
+      ],
+      "elapsed_ms": 1998,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
   "snapshots": [
     {
-      "url": "https://lpl.lk/",
-      "path": "audit.output/lpl.lk/20261129.1026/snapshots/page-01-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "url": "https://lpl.lk/?lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-01-b1506f7bf559.html",
+      "sha256": "b1506f7bf559d2e9f3995f2c07134d343fbb4cc4bf4765547f4cdde50907b9dc",
+      "bytes": 57218
     },
     {
-      "url": "https://lpl.lk/",
-      "path": "audit.output/lpl.lk/20261129.1026/snapshots/page-02-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "url": "https://lpl.lk/?lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-02-53144c9179a3.html",
+      "sha256": "53144c9179a32031ef642656358dc042020b28c1c00f2b64d0f4f30d1da4a5c9",
+      "bytes": 57218
     },
     {
-      "url": "https://lpl.lk/",
-      "path": "audit.output/lpl.lk/20261129.1026/snapshots/page-03-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "url": "https://lpl.lk/?lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-03-5dad373ad30c.html",
+      "sha256": "5dad373ad30c8c6448da2658325b846f79169ebf30a63b748efd1f227d7cc18d",
+      "bytes": 57218
     },
     {
-      "url": "https://lpl.lk/",
-      "path": "audit.output/lpl.lk/20261129.1026/snapshots/page-04-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "url": "https://lpl.lk/?lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-04-b3792652f1d4.html",
+      "sha256": "b3792652f1d4d7f955847422fae5a20eb7010919cd851985fa7556869fae6597",
+      "bytes": 57218
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=featured&Itemid=101&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-05-2e5e5278ce8d.html",
+      "sha256": "2e5e5278ce8db42c74338906fb907b82daea3739b0460ca4cd0932edcb82f461",
+      "bytes": 57492
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=article&id=22&Itemid=146&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-06-97f74030db68.html",
+      "sha256": "97f74030db686188faff6a1d7ac7d75049006c00692a524b25ec797cfad2b508",
+      "bytes": 33129
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=article&id=9&Itemid=133&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-07-d161bed2141e.html",
+      "sha256": "d161bed2141ec58436f07f6c25596bcce1d72dac91758f311125982624db4eec",
+      "bytes": 32207
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=article&id=10&Itemid=134&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-08-388c0aaae612.html",
+      "sha256": "388c0aaae612791534956d53e5b9716ac06934060b63925896474fe318eb850d",
+      "bytes": 35925
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=article&id=11&Itemid=131&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-09-73e6ce0f3b48.html",
+      "sha256": "73e6ce0f3b4859935133ed694a68265356f16bdca83669e622d9df2c2047dbc0",
+      "bytes": 37538
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=article&id=41&Itemid=224&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-10-db9324f1f9ed.html",
+      "sha256": "db9324f1f9edb949fbf67dc04da69a3654b8e6662d1f88a417a64e8fe9e5f7c3",
+      "bytes": 34013
+    },
+    {
+      "url": "https://lpl.lk/?option=com_content&view=article&id=38&Itemid=220&lang=en",
+      "path": "audit.output/lpl.lk/20261130.1102/snapshots/page-11-18f17d7cce24.html",
+      "sha256": "18f17d7cce2499cef5597fd308e0c50d2c86fede9a9f5ab3b95e02c2b241b686",
+      "bytes": 30752
     }
   ],
   "reviewer_decisions": [],
@@ -174,8 +850,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -187,44 +863,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -244,9 +920,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Contact E-mail Latest News Vacancies for General Manager & Store Keeper 29 October 2026 The paper advertisement publishe"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -274,7 +969,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "40.124.102.129",
+    "egress_ip": "20.161.85.194",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

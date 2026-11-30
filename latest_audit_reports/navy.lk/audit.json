@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "3c295caa-bd57-4cf5-8205-7b272ceb0b2d",
+  "audit_id": "afca38a9-026d-4d32-a862-2841fcb0bcbe",
   "url": "https://navy.lk/",
   "normalized_url": "https://navy.lk/",
-  "started_at": "2026-11-29T09:57:44.412733+05:30",
-  "completed_at": "2026-11-29T09:57:48.674693+05:30",
+  "started_at": "2026-11-30T10:31:04.762581+05:30",
+  "completed_at": "2026-11-30T10:31:28.986166+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: [Errno 111] Connection refused",
-      "tls_hostname_matches: [Errno 111] Connection refused"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,942 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-11-29T09:57:45.070460+05:30"
+      "observed_at": "2026-11-30T10:31:05.336274+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-11-29T09:57:45.070482+05:30"
+      "observed_at": "2026-11-30T10:31:05.336296+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "[Errno 111] Connection refused",
-      "observed_at": "2026-11-29T09:57:45.374516+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-11-30T10:31:06.272757+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: [Errno 111] Connection refused",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://navy.lk/",
       "source": "https://navy.lk/",
-      "observed_at": "2026-11-29T09:57:48.674513+05:30"
+      "observed_at": "2026-11-30T10:31:28.399751+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: [Errno 111] Connection refused",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.navy.lk",
       "source": "http://navy.lk/",
-      "observed_at": "2026-11-29T09:57:48.674538+05:30"
+      "observed_at": "2026-11-30T10:31:28.399775+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: [Errno 111] Connection refused",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://navy.lk/",
       "source": "https://navy.lk/",
-      "observed_at": "2026-11-29T09:57:48.674541+05:30"
+      "observed_at": "2026-11-30T10:31:28.399778+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: [Errno 111] Connection refused",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.navy.lk",
       "source": "http://navy.lk/",
-      "observed_at": "2026-11-29T09:57:48.674544+05:30"
+      "observed_at": "2026-11-30T10:31:28.399781+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.navy.lk/contact.html",
+      "source": "https://www.navy.lk/contact.html",
+      "observed_at": "2026-11-30T10:31:28.399784+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.navy.lk/si/",
+      "source": "https://www.navy.lk/si/",
+      "observed_at": "2026-11-30T10:31:28.399786+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.navy.lk/ta/",
+      "source": "https://www.navy.lk/ta/",
+      "observed_at": "2026-11-30T10:31:28.399789+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.navy.lk/",
+      "source": "https://www.navy.lk/",
+      "observed_at": "2026-11-30T10:31:28.399791+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.navy.lk/about-us/vision-mission.html",
+      "source": "https://www.navy.lk/about-us/vision-mission.html",
+      "observed_at": "2026-11-30T10:31:28.399793+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.navy.lk/about-us/organization.html",
+      "source": "https://www.navy.lk/about-us/organization.html",
+      "observed_at": "2026-11-30T10:31:28.399796+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.navy.lk/about-us/our-operations.html",
+      "source": "https://www.navy.lk/about-us/our-operations.html",
+      "observed_at": "2026-11-30T10:31:28.399897+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.navy.lk/about-us/history.html",
+      "source": "https://www.navy.lk/about-us/history.html",
+      "observed_at": "2026-11-30T10:31:28.399901+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "source": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "observed_at": "2026-11-30T10:31:28.399904+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "observed_at": "2026-11-30T10:31:28.399906+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://navy.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 140 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 140 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 320 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 320 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 525 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 525 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 661 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 661 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 662 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 662 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 001",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 001"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 196 171 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 196 171 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 195 162 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 195 162 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 193 361 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 193 361 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 148 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 148 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 327 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 327 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 193 370 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 193 370 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 955 750 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 112 955 750 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 170 890 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 170 890 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 321 725 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 112 321 725 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 195 118 ",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "+94 117 195 118 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ssorec@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "ssorec@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: inforequest@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "inforequest@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sec.ngh@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "sec.ngh@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dnw@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "dnw@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: nhqpnpstaff@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "nhqpnpstaff@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sevavanitha@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "sevavanitha@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: media@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "media@navy.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: tenderinquiry@navy.lk",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "tenderinquiry@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/contact.html",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/si/",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/si/",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/si/",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/ta/",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/ta/",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/ta/",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/about-us/vision-mission.html",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/about-us/vision-mission.html",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/about-us/vision-mission.html",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/about-us/vision-mission.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/about-us/vision-mission.html",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/about-us/organization.html",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/about-us/organization.html",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/about-us/organization.html",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/about-us/organization.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/about-us/organization.html",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/about-us/our-operations.html",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/about-us/our-operations.html",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/about-us/our-operations.html",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/about-us/our-operations.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/about-us/our-operations.html",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/about-us/history.html",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/about-us/history.html",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/about-us/history.html",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/about-us/history.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/about-us/history.html",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 192 000 ",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "data": {
+        "value": "+94 117 192 000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 117 190 000 ",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "data": {
+        "value": "+94 117 190 000 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@navy.lk",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "data": {
+        "value": "info@navy.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 31320 visible characters across 14 pages",
+      "source": "https://navy.lk/"
     }
   ],
   "observations": [
@@ -85,49 +981,228 @@
     },
     {
       "host": "navy.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "[Errno 111] Connection refused"
+      "status": "valid",
+      "expires_at": "2026-12-21T05:29:59+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://navy.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://navy.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 111] Connection refused"
+      "elapsed_ms": 1440,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://navy.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 111] Connection refused"
+      "status_code": 200,
+      "final_url": "https://www.navy.lk",
+      "redirects": [
+        "https://www.navy.lk"
+      ],
+      "elapsed_ms": 1037,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://navy.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://navy.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 111] Connection refused"
+      "elapsed_ms": 1016,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://navy.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://www.navy.lk",
+      "redirects": [
+        "https://www.navy.lk"
+      ],
+      "elapsed_ms": 3280,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/contact.html",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/contact.html",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 111] Connection refused"
+      "elapsed_ms": 1349,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/si/",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/si/",
+      "redirects": [],
+      "elapsed_ms": 1021,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/ta/",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/ta/",
+      "redirects": [],
+      "elapsed_ms": 1101,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/",
+      "redirects": [],
+      "elapsed_ms": 1008,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/about-us/vision-mission.html",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/about-us/vision-mission.html",
+      "redirects": [],
+      "elapsed_ms": 2037,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/about-us/organization.html",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/about-us/organization.html",
+      "redirects": [],
+      "elapsed_ms": 973,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/about-us/our-operations.html",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/about-us/our-operations.html",
+      "redirects": [],
+      "elapsed_ms": 993,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/about-us/history.html",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/about-us/history.html",
+      "redirects": [],
+      "elapsed_ms": 1443,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "redirects": [],
+      "elapsed_ms": 1053,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "status_code": 200,
+      "final_url": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "redirects": [],
+      "elapsed_ms": 1439,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://navy.lk/",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-01-65be0a7b982e.html",
+      "sha256": "65be0a7b982e2c283c061bed4ef110cec1a9eb6d00bb11a06763802e09dd0f76",
+      "bytes": 159164
+    },
+    {
+      "url": "https://www.navy.lk",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-02-65be0a7b982e.html",
+      "sha256": "65be0a7b982e2c283c061bed4ef110cec1a9eb6d00bb11a06763802e09dd0f76",
+      "bytes": 159164
+    },
+    {
+      "url": "https://navy.lk/",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-03-65be0a7b982e.html",
+      "sha256": "65be0a7b982e2c283c061bed4ef110cec1a9eb6d00bb11a06763802e09dd0f76",
+      "bytes": 159164
+    },
+    {
+      "url": "https://www.navy.lk",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-04-65be0a7b982e.html",
+      "sha256": "65be0a7b982e2c283c061bed4ef110cec1a9eb6d00bb11a06763802e09dd0f76",
+      "bytes": 159164
+    },
+    {
+      "url": "https://www.navy.lk/contact.html",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-05-c9b71e5e04d2.html",
+      "sha256": "c9b71e5e04d24ea8ce6d7d561abe13b8fd61fd4be8b5760b0de9a69020480379",
+      "bytes": 100033
+    },
+    {
+      "url": "https://www.navy.lk/si/",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-06-bca2539b6e6b.html",
+      "sha256": "bca2539b6e6bf8f654e327785d63a94df9f0abb8317f65925c9459f8c394a54b",
+      "bytes": 165739
+    },
+    {
+      "url": "https://www.navy.lk/ta/",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-07-0b20a0a01b3b.html",
+      "sha256": "0b20a0a01b3bed00007d1e49ed2fc060dfd9d16bb975f064ed2210130be80238",
+      "bytes": 166612
+    },
+    {
+      "url": "https://www.navy.lk/",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-08-65be0a7b982e.html",
+      "sha256": "65be0a7b982e2c283c061bed4ef110cec1a9eb6d00bb11a06763802e09dd0f76",
+      "bytes": 159164
+    },
+    {
+      "url": "https://www.navy.lk/about-us/vision-mission.html",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-09-65322754f75a.html",
+      "sha256": "65322754f75a025b945c5e92141a7c15564fa08580074f202e63f13989599f27",
+      "bytes": 75447
+    },
+    {
+      "url": "https://www.navy.lk/about-us/organization.html",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-10-3759dd0771e4.html",
+      "sha256": "3759dd0771e475164a6d10f1ecbe65282b732ea21d997311d5cfa314b3bf7f9f",
+      "bytes": 89457
+    },
+    {
+      "url": "https://www.navy.lk/about-us/our-operations.html",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-11-131780af2a06.html",
+      "sha256": "131780af2a069cc9b9dda967f9dfcf3a47e7520552b1332ead9c06a69abbd391",
+      "bytes": 77416
+    },
+    {
+      "url": "https://www.navy.lk/about-us/history.html",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-12-b754211ed355.html",
+      "sha256": "b754211ed355147202ec65d3ffcd010710d6b0b3aa6acb0cc30f8c81983a8faf",
+      "bytes": 127109
+    },
+    {
+      "url": "https://www.navy.lk/about-us/branches-ranks-uniforms/",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-13-1cc5309f44b7.html",
+      "sha256": "1cc5309f44b7450d8b05bed63910293d33364d7ecef8552a01e8ebece73fc3bc",
+      "bytes": 295441
+    },
+    {
+      "url": "https://www.navy.lk/about-us/volunteer-naval-force.html",
+      "path": "audit.output/navy.lk/20261130.1031/snapshots/page-14-5371e52f5392.html",
+      "sha256": "5371e52f5392ce10ac0da3e12720c96e6bd357894d2faccb659d9de941b94325",
+      "bytes": 166424
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +1216,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; [Errno 111] Connection refused; [Errno 111] Connection refused",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,56 +1229,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 111] Connection refused"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "[Errno 111] Connection refused"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -211,9 +1286,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 117 192 000 (18 phone numbers found); Email: info@navy.lk (9 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -241,7 +1335,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "40.124.102.129",
+    "egress_ip": "20.161.85.194",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
