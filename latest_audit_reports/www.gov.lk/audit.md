@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-11-30 10:35
+- Completed: 2026-12-01 18:31
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.85.194 (US, github-actions)
+- Vantage: 57.151.137.215 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (170 phone numbers found); Email: rg@rgd.gov.lk (67 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (169 phone numbers found); Email: cc@trc.gov.lk (76 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

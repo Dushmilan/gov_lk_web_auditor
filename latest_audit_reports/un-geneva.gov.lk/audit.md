@@ -1,8 +1,8 @@
 # Website Audit: https://un-geneva.gov.lk/
 
-- Completed: 2026-11-30 10:54
+- Completed: 2026-12-01 18:45
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.85.194 (US, github-actions)
+- Vantage: 57.151.137.215 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: new and emerging issues in a timely manner, including by progressively developing the rules of international law applica; Phone: 03.12424167 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found); Published named responsibility: director
+Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo; Phone: 0850899999 (9 phone numbers found); Email: john@example.com (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: new and emerging issues in a timely manner, including by progressively developing the rules of international law applica |
-| reachable_contacts | ✅ | Phone: 03.12424167 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found) |
+| postal_address | ✅ | Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo |
+| reachable_contacts | ✅ | Phone: 0850899999 (9 phone numbers found); Email: john@example.com (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

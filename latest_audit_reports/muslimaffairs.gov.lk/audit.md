@@ -1,8 +1,8 @@
 # Website Audit: https://muslimaffairs.gov.lk/
 
-- Completed: 2026-11-30 10:29
+- Completed: 2026-12-01 18:20
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.85.194 (US, github-actions)
+- Vantage: 57.151.137.215 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,13 +33,13 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: was delivered by Ash Sheikh Nawwaf Ahmad Al Hunaiyn, who shared valuable insights into the Islamic principles of moderat; Phone: 0547332763 (10 phone numbers found); Email: Published email:; Published named responsibility: officer in charge
+Published postal address: those needs. Dr. Ash-Sheikh Rizwi Majidi, Senior Lecturer in the Department of Islamic Studies at Eastern University, Sr; Phone: 023 2023.11.2 (9 phone numbers found); Email: Published email:; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: was delivered by Ash Sheikh Nawwaf Ahmad Al Hunaiyn, who shared valuable insights into the Islamic principles of moderat |
-| reachable_contacts | ✅ | Phone: 0547332763 (10 phone numbers found); Email: Published email: |
-| named_responsibility | ✅ | Published named responsibility: officer in charge |
+| postal_address | ✅ | Published postal address: those needs. Dr. Ash-Sheikh Rizwi Majidi, Senior Lecturer in the Department of Islamic Studies at Eastern University, Sr |
+| reachable_contacts | ✅ | Phone: 023 2023.11.2 (9 phone numbers found); Email: Published email: |
+| named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 

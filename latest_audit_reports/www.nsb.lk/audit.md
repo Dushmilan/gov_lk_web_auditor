@@ -1,8 +1,8 @@
 # Website Audit: https://www.nsb.lk/
 
-- Completed: 2026-11-30 10:45
+- Completed: 2026-12-01 18:36
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.85.194 (US, github-actions)
+- Vantage: 57.151.137.215 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 7 th Floor, “Savings House” National Savings Bank, No.255, Galle Road, Colombo-3. Direct -0112 576 730 General - 0112 37; Phone: 0595629304 (251 phone numbers found); Email: callcentre@nsb.lk (8 email addresses found); Published named responsibility: officer in charge
+Published postal address: 7 th Floor, “Savings House” National Savings Bank, No.255, Galle Road, Colombo-3. Direct -0112 576 730 General - 0112 37; Phone: +94112379379 (251 phone numbers found); Email: Email - ccu@nsb.lk (8 email addresses found); Published named responsibility: officer in charge
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 7 th Floor, “Savings House” National Savings Bank, No.255, Galle Road, Colombo-3. Direct -0112 576 730 General - 0112 37 |
-| reachable_contacts | ✅ | Phone: 0595629304 (251 phone numbers found); Email: callcentre@nsb.lk (8 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94112379379 (251 phone numbers found); Email: Email - ccu@nsb.lk (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: officer in charge |
 
 ## 🟢 Level 3: ❓

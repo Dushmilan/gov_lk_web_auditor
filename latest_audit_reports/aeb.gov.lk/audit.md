@@ -1,8 +1,8 @@
 # Website Audit: https://aeb.gov.lk/
 
-- Completed: 2026-11-30 11:15
+- Completed: 2026-12-01 19:04
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.85.194 (US, github-actions)
+- Vantage: 57.151.137.215 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

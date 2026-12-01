@@ -1,8 +1,8 @@
 # Website Audit: https://www.ayurvedicmedicoun.gov.lk/
 
-- Completed: 2026-11-30 10:58
+- Completed: 2026-12-01 18:48
 - Overall result: ⚫ Level 0
-- Vantage: 20.161.85.194 (US, github-actions)
+- Vantage: 57.151.137.215 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
