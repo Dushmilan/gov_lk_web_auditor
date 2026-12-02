@@ -1,8 +1,8 @@
 # Website Audit: https://www.ips.lk/
 
-- Completed: 2026-12-01 18:38
+- Completed: 2026-12-03 00:44
 - Overall result: 🟠 Level 2
-- Vantage: 57.151.137.215 (US, github-actions)
+- Vantage: 18.233.87.154 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

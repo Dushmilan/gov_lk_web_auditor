@@ -1,8 +1,8 @@
 # Website Audit: http://www.ihra.cmb.ac.lk/
 
-- Completed: 2026-12-01 18:31
+- Completed: 2026-12-03 00:37
 - Overall result: 🟠 Level 2
-- Vantage: 57.151.137.215 (US, github-actions)
+- Vantage: 18.233.87.154 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

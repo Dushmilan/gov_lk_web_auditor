@@ -1,18 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "570ee712-f5c3-4590-953e-8db479f462aa",
+  "audit_id": "dd4732a3-dd56-4c6b-9189-11a299f9d667",
   "url": "https://slpc.lk/",
   "normalized_url": "https://slpc.lk/",
-  "started_at": "2026-12-01T18:50:22.989611+05:30",
-  "completed_at": "2026-12-01T18:50:27.001182+05:30",
+  "started_at": "2026-12-03T00:55:29.145034+05:30",
+  "completed_at": "2026-12-03T00:57:40.070958+05:30",
   "result": {
     "status": "inconclusive",
     "confidence": 0.5,
     "reasons": [
-      "domain_not_parked: Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200",
-      "site_not_defaced: Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200",
-      "content_relevant: Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200",
-      "hosting_configured: Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -20,53 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-01T18:50:23.663417+05:30"
+      "observed_at": "2026-12-03T00:55:29.893981+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-01T18:50:23.663437+05:30"
+      "observed_at": "2026-12-03T00:55:29.893995+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-01T18:50:23.816228+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-03T00:55:39.903820+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://slpc.lk/",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://slpc.lk/",
-      "observed_at": "2026-12-01T18:50:26.999756+05:30"
+      "observed_at": "2026-12-03T00:57:40.070752+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://slpc.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://slpc.lk/",
-      "observed_at": "2026-12-01T18:50:26.999774+05:30"
+      "observed_at": "2026-12-03T00:57:40.070776+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://slpc.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://slpc.lk/",
-      "observed_at": "2026-12-01T18:50:26.999778+05:30"
+      "observed_at": "2026-12-03T00:57:40.070780+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://slpc.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://slpc.lk/",
-      "observed_at": "2026-12-01T18:50:26.999782+05:30"
-    },
-    {
-      "check": "page_text",
-      "status": "fail",
-      "detail": "Only 33 visible characters across 4 pages; below substance threshold 200",
-      "source": "https://slpc.lk/"
+      "observed_at": "2026-12-03T00:57:40.070783+05:30"
     }
   ],
   "observations": [
@@ -86,74 +85,49 @@
     },
     {
       "host": "slpc.lk",
-      "status": "valid",
-      "expires_at": "2026-12-20T09:52:32+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://slpc.lk/",
-      "status_code": 200,
-      "final_url": "https://slpc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 353,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://slpc.lk/",
-      "status_code": 200,
-      "final_url": "http://slpc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 227,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://slpc.lk/",
-      "status_code": 200,
-      "final_url": "https://slpc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 202,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://slpc.lk/",
-      "status_code": 200,
-      "final_url": "http://slpc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 116,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://slpc.lk/",
-      "path": "audit.output/slpc.lk/20261201.1850/snapshots/page-01-301bd9f16f94.html",
-      "sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
-      "bytes": 138
-    },
-    {
-      "url": "http://slpc.lk/",
-      "path": "audit.output/slpc.lk/20261201.1850/snapshots/page-02-301bd9f16f94.html",
-      "sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
-      "bytes": 138
-    },
-    {
-      "url": "https://slpc.lk/",
-      "path": "audit.output/slpc.lk/20261201.1850/snapshots/page-03-301bd9f16f94.html",
-      "sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
-      "bytes": 138
-    },
-    {
-      "url": "http://slpc.lk/",
-      "path": "audit.output/slpc.lk/20261201.1850/snapshots/page-04-301bd9f16f94.html",
-      "sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
-      "bytes": 138
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -168,7 +142,7 @@
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
       "status": "inconclusive",
-      "reason": "Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -181,55 +155,55 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 33 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
@@ -267,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "57.151.137.215",
+    "egress_ip": "18.233.87.154",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

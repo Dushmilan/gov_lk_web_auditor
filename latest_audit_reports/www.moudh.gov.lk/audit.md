@@ -1,8 +1,8 @@
 # Website Audit: https://www.moudh.gov.lk/
 
-- Completed: 2026-12-01 19:14
+- Completed: 2026-12-03 01:14
 - Overall result: ⚫ Level 0
-- Vantage: 57.151.137.215 (US, github-actions)
+- Vantage: 18.233.87.154 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
