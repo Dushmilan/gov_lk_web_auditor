@@ -1,8 +1,8 @@
 # Website Audit: https://emb-kathmandu.gov.lk/
 
-- Completed: 2026-12-03 00:47
+- Completed: 2026-12-04 04:34
 - Overall result: 🟠 Level 2
-- Vantage: 18.233.87.154 (US, github-actions)
+- Vantage: 51.8.190.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Line 2\",\"validation_dob_future\":\"Date of birth cannot be in the future\",\"validation_email_valid\":\"Please enter a; Phone: 0610700000 (13 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found); Published named responsibility: division
+Published postal address: Line 2\",\"validation_dob_future\":\"Date of birth cannot be in the future\",\"validation_email_valid\":\"Please enter a; Phone: +9779851048653 (13 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Line 2\",\"validation_dob_future\":\"Date of birth cannot be in the future\",\"validation_email_valid\":\"Please enter a |
-| reachable_contacts | ✅ | Phone: 0610700000 (13 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +9779851048653 (13 phone numbers found); Email: slemb.kathmandu@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

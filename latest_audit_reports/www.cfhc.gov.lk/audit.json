@@ -1,18 +1,21 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "72bd2d0c-f370-4645-8a82-e7e5d8485ce5",
+  "audit_id": "291957eb-4378-4d59-975b-92f7117ed678",
   "url": "https://www.cfhc.gov.lk/",
   "normalized_url": "https://www.cfhc.gov.lk/",
-  "started_at": "2026-12-03T00:46:11.191289+05:30",
-  "completed_at": "2026-12-03T00:46:14.957241+05:30",
+  "started_at": "2026-12-04T04:33:08.724884+05:30",
+  "completed_at": "2026-12-04T04:33:13.211243+05:30",
   "result": {
     "status": "inconclusive",
     "confidence": 0.5,
     "reasons": [
-      "domain_not_parked: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "site_not_defaced: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "content_relevant: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "hosting_configured: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete"
     ]
   },
   "evidence": [
@@ -20,88 +23,52 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-03T00:46:11.806300+05:30"
+      "observed_at": "2026-12-04T04:33:09.323503+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-03T00:46:11.806323+05:30"
+      "observed_at": "2026-12-04T04:33:09.323524+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-03T00:46:11.873471+05:30"
+      "observed_at": "2026-12-04T04:33:09.634655+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://www.cfhc.gov.lk/",
+      "status": "fail",
+      "detail": "Probe 1: HTTP 403 at https://www.cfhc.gov.lk/",
       "source": "https://www.cfhc.gov.lk/",
-      "observed_at": "2026-12-03T00:46:14.942756+05:30"
+      "observed_at": "2026-12-04T04:33:13.209401+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://www.cfhc.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: Unsafe redirect blocked: [Errno -2] Name or service not known",
       "source": "http://www.cfhc.gov.lk/",
-      "observed_at": "2026-12-03T00:46:14.942779+05:30"
+      "observed_at": "2026-12-04T04:33:13.209421+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://www.cfhc.gov.lk/",
+      "status": "fail",
+      "detail": "Probe 3: HTTP 403 at https://www.cfhc.gov.lk/",
       "source": "https://www.cfhc.gov.lk/",
-      "observed_at": "2026-12-03T00:46:14.942782+05:30"
+      "observed_at": "2026-12-04T04:33:13.209425+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.cfhc.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: Unsafe redirect blocked: [Errno -2] Name or service not known",
       "source": "http://www.cfhc.gov.lk/",
-      "observed_at": "2026-12-03T00:46:14.942784+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "https://www.cfhc.gov.lk/",
-      "data": {
-        "value": "0950635027"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://www.cfhc.gov.lk/",
-      "data": {
-        "value": "0950635027"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "https://www.cfhc.gov.lk/",
-      "data": {
-        "value": "0950635027"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://www.cfhc.gov.lk/",
-      "data": {
-        "value": "0950635027"
-      }
+      "observed_at": "2026-12-04T04:33:13.209428+05:30"
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 258 visible characters across 2 pages",
       "source": "https://www.cfhc.gov.lk/"
     }
   ],
@@ -129,65 +96,53 @@
     },
     {
       "url": "https://www.cfhc.gov.lk/",
-      "status_code": 200,
+      "status_code": 403,
       "final_url": "https://www.cfhc.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 126,
+      "elapsed_ms": 358,
       "content_type": "text/html",
       "error": null
     },
     {
       "url": "http://www.cfhc.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.cfhc.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 63,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "Unsafe redirect blocked: [Errno -2] Name or service not known"
     },
     {
       "url": "https://www.cfhc.gov.lk/",
-      "status_code": 200,
+      "status_code": 403,
       "final_url": "https://www.cfhc.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 127,
+      "elapsed_ms": 399,
       "content_type": "text/html",
       "error": null
     },
     {
       "url": "http://www.cfhc.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.cfhc.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 62,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "Unsafe redirect blocked: [Errno -2] Name or service not known"
     }
   ],
   "snapshots": [
     {
       "url": "https://www.cfhc.gov.lk/",
-      "path": "audit.output/www.cfhc.gov.lk/20261203.0046/snapshots/page-01-a44f4ba7fe39.html",
-      "sha256": "a44f4ba7fe392214d2257dbf106cd197fe9993bbf35e9cccd6831c19de4eaefc",
-      "bytes": 12140
-    },
-    {
-      "url": "http://www.cfhc.gov.lk/",
-      "path": "audit.output/www.cfhc.gov.lk/20261203.0046/snapshots/page-02-f59fc09fb152.html",
-      "sha256": "f59fc09fb152b7fcc3c0c0b308f979cdcc981b7925723d9638290048ac56982a",
-      "bytes": 12129
+      "path": "audit.output/www.cfhc.gov.lk/20261204.0433/snapshots/page-01-7271dd5c11fb.html",
+      "sha256": "7271dd5c11fb9a1052a5e91a09afbe7d148fd3388dc51c338df62a0a16f06739",
+      "bytes": 1242
     },
     {
       "url": "https://www.cfhc.gov.lk/",
-      "path": "audit.output/www.cfhc.gov.lk/20261203.0046/snapshots/page-03-7ad488beead9.html",
-      "sha256": "7ad488beead9973052af69d4affa1f3d29bd2ca3f0577cc77b3f2970adc2d84d",
-      "bytes": 12063
-    },
-    {
-      "url": "http://www.cfhc.gov.lk/",
-      "path": "audit.output/www.cfhc.gov.lk/20261203.0046/snapshots/page-04-c718dbbd9256.html",
-      "sha256": "c718dbbd9256ee583fc3c73ec94273ded0e5f5eae5086a725b1fdab9a1190915",
-      "bytes": 12093
+      "path": "audit.output/www.cfhc.gov.lk/20261204.0433/snapshots/page-02-7271dd5c11fb.html",
+      "sha256": "7271dd5c11fb9a1052a5e91a09afbe7d148fd3388dc51c338df62a0a16f06739",
+      "bytes": 1242
     }
   ],
   "reviewer_decisions": [],
@@ -204,7 +159,7 @@
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
       "status": "inconclusive",
-      "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete",
       "executed": true,
       "checks": [
         {
@@ -217,43 +172,43 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
@@ -303,7 +258,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "18.233.87.154",
+    "egress_ip": "51.8.190.53",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

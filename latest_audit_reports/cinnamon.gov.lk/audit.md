@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-03 00:25
+- Completed: 2026-12-04 04:07
 - Overall result: 🔴 Level 1
-- Vantage: 18.233.87.154 (US, github-actions)
+- Vantage: 51.8.190.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 112 034 300 (35 phone numbers found); Email: dulhani.zoysa@yahoo.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 718125575 (35 phone numbers found); Email: cinnamondept@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

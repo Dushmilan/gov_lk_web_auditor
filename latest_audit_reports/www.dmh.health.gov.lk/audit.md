@@ -1,8 +1,8 @@
 # Website Audit: https://www.dmh.health.gov.lk/
 
-- Completed: 2026-12-03 00:53
+- Completed: 2026-12-04 04:41
 - Overall result: 🟠 Level 2
-- Vantage: 18.233.87.154 (US, github-actions)
+- Vantage: 51.8.190.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: - De Soysa Hospital for Women, Colombo 08. TP - +94112662619-23, +94112696225-26 Fax - +94112697315 Email - directordmh1; Phone: 0927835051 (23 phone numbers found); Email: directordmh1879@gmail.com; Published named responsibility: director
+Published postal address: - De Soysa Hospital for Women, Colombo 08. TP - +94112662619-23, +94112696225-26 Fax - +94112697315 Email - directordmh1; Phone: 0.119999997 (23 phone numbers found); Email: directordmh1879@gmail.com; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: - De Soysa Hospital for Women, Colombo 08. TP - +94112662619-23, +94112696225-26 Fax - +94112697315 Email - directordmh1 |
-| reachable_contacts | ✅ | Phone: 0927835051 (23 phone numbers found); Email: directordmh1879@gmail.com |
+| reachable_contacts | ✅ | Phone: 0.119999997 (23 phone numbers found); Email: directordmh1879@gmail.com |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌

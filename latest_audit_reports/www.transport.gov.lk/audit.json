@@ -1,24 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "b4cb2a62-517f-48d8-9bed-801e8df2ae99",
+  "audit_id": "efb8fc57-1a19-4672-b226-d75f25f80bf8",
   "url": "https://www.transport.gov.lk/",
   "normalized_url": "https://www.transport.gov.lk/",
-  "started_at": "2026-12-03T01:13:16.302899+05:30",
-  "completed_at": "2026-12-03T01:13:31.229428+05:30",
+  "started_at": "2026-12-04T05:06:08.882623+05:30",
+  "completed_at": "2026-12-04T05:08:21.350728+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -26,906 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-03T01:13:17.012660+05:30"
+      "observed_at": "2026-12-04T05:06:09.308313+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-03T01:13:17.012701+05:30"
+      "observed_at": "2026-12-04T05:06:09.308335+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-03T01:13:17.018507+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-04T05:06:19.588136+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://www.transport.gov.lk/",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://www.transport.gov.lk/",
-      "observed_at": "2026-12-03T01:13:31.097190+05:30"
+      "observed_at": "2026-12-04T05:08:21.350556+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://www.transport.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://www.transport.gov.lk/",
-      "observed_at": "2026-12-03T01:13:31.097210+05:30"
+      "observed_at": "2026-12-04T05:08:21.350579+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://www.transport.gov.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://www.transport.gov.lk/",
-      "observed_at": "2026-12-03T01:13:31.097213+05:30"
+      "observed_at": "2026-12-04T05:08:21.350582+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.transport.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://www.transport.gov.lk/",
-      "observed_at": "2026-12-03T01:13:31.097216+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://www.transport.gov.lk/web/index.php?lang=si",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "observed_at": "2026-12-03T01:13:31.097219+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://www.transport.gov.lk/web/index.php?lang=ta",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2026-12-03T01:13:31.097221+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://www.transport.gov.lk/web/index.php?lang=en",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "observed_at": "2026-12-03T01:13:31.097223+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at http://www.transport.gov.lk/web/index.php?lang=si",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "observed_at": "2026-12-03T01:13:31.097225+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at http://www.transport.gov.lk/web/index.php?lang=ta",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "observed_at": "2026-12-03T01:13:31.097227+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at http://www.transport.gov.lk/web/index.php?lang=en",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "observed_at": "2026-12-03T01:13:31.097229+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://www.transport.gov.lk/web/index.php?lang=en",
-      "source": "https://www.transport.gov.lk/web/index.php",
-      "observed_at": "2026-12-03T01:13:31.097231+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "observed_at": "2026-12-03T01:13:31.097233+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "observed_at": "2026-12-03T01:13:31.097235+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "observed_at": "2026-12-03T01:13:31.097238+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: gazette",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "gazette"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: gazette",
-      "source": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "gazette"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: gazette",
-      "source": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "data": {
-        "value": "gazette"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112271037",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "0112271037"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0718757654 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "0718757654 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011-2271037 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "011-2271037 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: iaucomplaints.mothub@gmail.com",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "iaucomplaints.mothub@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "+94 112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "+94 112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0714033788 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0714033788 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0719593829 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0719593829 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0724079508 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0724079508 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0779571520 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0779571520 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 865 093 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "+94 112 865 093 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 200 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0112 187 200 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 187 201 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0112 187 201 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 226 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "+94 112 187 226 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0773525177 ",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "0773525177 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@transport.gov.lk",
-      "source": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "data": {
-        "value": "info@transport.gov.lk"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 6768 visible characters across 14 pages",
-      "source": "https://www.transport.gov.lk/"
+      "observed_at": "2026-12-04T05:08:21.350585+05:30"
     }
   ],
   "observations": [
@@ -945,226 +85,49 @@
     },
     {
       "host": "www.transport.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-01-04T00:41:01+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://www.transport.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 12,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://www.transport.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.transport.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 9,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://www.transport.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 13,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://www.transport.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://www.transport.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 7,
-      "content_type": "text/html",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "redirects": [],
-      "elapsed_ms": 68,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 60,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "redirects": [],
-      "elapsed_ms": 37,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "status_code": 200,
-      "final_url": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "redirects": [],
-      "elapsed_ms": 55,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "status_code": 200,
-      "final_url": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "redirects": [],
-      "elapsed_ms": 54,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "status_code": 200,
-      "final_url": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "redirects": [],
-      "elapsed_ms": 64,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "redirects": [
-        "https://www.transport.gov.lk/web/index.php?lang=en"
-      ],
-      "elapsed_ms": 32,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "redirects": [],
-      "elapsed_ms": 216,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "redirects": [],
-      "elapsed_ms": 64,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "status_code": 200,
-      "final_url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "redirects": [],
-      "elapsed_ms": 68,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://www.transport.gov.lk/",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-01-ba0c45150f88.html",
-      "sha256": "ba0c45150f88b339d17657fb50baa83c37f78b9df8e320d9b6af7953062c53ad",
-      "bytes": 4542
-    },
-    {
-      "url": "http://www.transport.gov.lk/",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-02-ba0c45150f88.html",
-      "sha256": "ba0c45150f88b339d17657fb50baa83c37f78b9df8e320d9b6af7953062c53ad",
-      "bytes": 4542
-    },
-    {
-      "url": "https://www.transport.gov.lk/",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-03-ba0c45150f88.html",
-      "sha256": "ba0c45150f88b339d17657fb50baa83c37f78b9df8e320d9b6af7953062c53ad",
-      "bytes": 4542
-    },
-    {
-      "url": "http://www.transport.gov.lk/",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-04-ba0c45150f88.html",
-      "sha256": "ba0c45150f88b339d17657fb50baa83c37f78b9df8e320d9b6af7953062c53ad",
-      "bytes": 4542
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-05-f3d5b781855e.html",
-      "sha256": "f3d5b781855e3ffad3e72cf659948c5ab0a34a74ff00b7fac655f8c721df570a",
-      "bytes": 45956
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-06-b12a0660ce61.html",
-      "sha256": "b12a0660ce614ec9911b50cdcd86a7e59a3dc20781b495db666e0f8956fd7fe3",
-      "bytes": 43993
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-07-7d3b7bc38fe2.html",
-      "sha256": "7d3b7bc38fe229b7165d6a71aea70bcb05b9d4675927e61e488c41c00f0e490e",
-      "bytes": 43481
-    },
-    {
-      "url": "http://www.transport.gov.lk/web/index.php?lang=si",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-08-9783bb969be5.html",
-      "sha256": "9783bb969be59d083343608d0c49f0e4b0821e5343face112e5974e641895054",
-      "bytes": 45950
-    },
-    {
-      "url": "http://www.transport.gov.lk/web/index.php?lang=ta",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-09-fd46ae565461.html",
-      "sha256": "fd46ae565461e9f83a931609c4e335b3042349303e04755aa077513804a0c77e",
-      "bytes": 43987
-    },
-    {
-      "url": "http://www.transport.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-10-c41763fd5918.html",
-      "sha256": "c41763fd5918e24c9a0a489a0f3f49ac9351be801bff49c00b50a8250f490bbd",
-      "bytes": 43476
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?lang=en",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-11-7d3b7bc38fe2.html",
-      "sha256": "7d3b7bc38fe229b7165d6a71aea70bcb05b9d4675927e61e488c41c00f0e490e",
-      "bytes": 43481
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-12-38e770c51c73.html",
-      "sha256": "38e770c51c732e2b9bc2754bc63367df8e0620e7eb69159b3f1692dbd1ed5c35",
-      "bytes": 97244
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=7&Itemid=119&lang=si",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-13-0a589219234c.html",
-      "sha256": "0a589219234c91d2f018f4c63303a9083d976126e6513aff9b375bfbc59810b2",
-      "bytes": 54420
-    },
-    {
-      "url": "https://www.transport.gov.lk/web/index.php?option=com_content&view=article&id=8&Itemid=121&lang=si",
-      "path": "audit.output/www.transport.gov.lk/20261203.0113/snapshots/page-14-3e39a4d02c71.html",
-      "sha256": "3e39a4d02c71e9abbc7f3e15650823190846fabad6f1c06797113995f9adfe1d",
-      "bytes": 48828
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -1178,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -1191,56 +154,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
@@ -1248,28 +211,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: +94 112 187 200 (14 phone numbers found); Email: info@transport.gov.lk (2 email addresses found)"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: division"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -1297,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "18.233.87.154",
+    "egress_ip": "51.8.190.53",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://childprotection.gov.lk/
 
-- Completed: 2026-12-03 01:10
+- Completed: 2026-12-04 05:02
 - Overall result: 🟠 Level 2
-- Vantage: 18.233.87.154 (US, github-actions)
+- Vantage: 51.8.190.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

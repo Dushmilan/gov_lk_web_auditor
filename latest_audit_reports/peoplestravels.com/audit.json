@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "53737880-1bcd-4efc-b5d0-c4c8c7e6ee85",
+  "audit_id": "345f7051-2cd5-4144-9bec-91b48569a31e",
   "url": "https://peoplestravels.com/",
   "normalized_url": "https://peoplestravels.com/",
-  "started_at": "2026-12-03T00:41:55.353992+05:30",
-  "completed_at": "2026-12-03T00:42:00.761503+05:30",
+  "started_at": "2026-12-04T04:28:01.212394+05:30",
+  "completed_at": "2026-12-04T04:28:34.487678+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [403, 403, 403, 403]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,1446 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-03T00:41:55.696561+05:30"
+      "observed_at": "2026-12-04T04:28:01.636541+05:30"
     },
     {
       "check": "domain_registration",
       "status": "pass",
       "detail": "Domain registered",
-      "observed_at": "2026-12-03T00:41:55.696572+05:30"
+      "observed_at": "2026-12-04T04:28:01.636548+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-03T00:41:55.703690+05:30"
+      "observed_at": "2026-12-04T04:28:01.649761+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 403 at https://peoplestravels.com/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://peoplestravels.com/",
       "source": "https://peoplestravels.com/",
-      "observed_at": "2026-12-03T00:42:00.760498+05:30"
+      "observed_at": "2026-12-04T04:28:26.962049+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 403 at https://peoplestravels.com/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://peoplestravels.com/",
       "source": "http://peoplestravels.com/",
-      "observed_at": "2026-12-03T00:42:00.760520+05:30"
+      "observed_at": "2026-12-04T04:28:26.962077+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 403 at https://peoplestravels.com/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://peoplestravels.com/",
       "source": "https://peoplestravels.com/",
-      "observed_at": "2026-12-03T00:42:00.760523+05:30"
+      "observed_at": "2026-12-04T04:28:26.962082+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 403 at https://peoplestravels.com/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://peoplestravels.com/",
       "source": "http://peoplestravels.com/",
-      "observed_at": "2026-12-03T00:42:00.760525+05:30"
+      "observed_at": "2026-12-04T04:28:26.962085+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://peoplestravels.com/contact/",
+      "source": "https://peoplestravels.com/contact/",
+      "observed_at": "2026-12-04T04:28:26.962089+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://peoplestravels.com/tour/bangkok/",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "observed_at": "2026-12-04T04:28:26.962092+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://peoplestravels.com/tour/cambodia-laos/",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "observed_at": "2026-12-04T04:28:26.962095+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://peoplestravels.com/tour/china/",
+      "source": "https://peoplestravels.com/tour/china/",
+      "observed_at": "2026-12-04T04:28:26.962098+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://peoplestravels.com/tour/dambadiva/",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "observed_at": "2026-12-04T04:28:26.962101+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://peoplestravels.com/tour/england-scotland/",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "observed_at": "2026-12-04T04:28:26.962104+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://peoplestravels.com/tour/europe/",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "observed_at": "2026-12-04T04:28:26.962108+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://peoplestravels.com/tour/japan/",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "observed_at": "2026-12-04T04:28:26.962110+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://peoplestravels.com/tour/myanmar/",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "observed_at": "2026-12-04T04:28:26.962113+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://peoplestravels.com/tour/new-zealand/",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "observed_at": "2026-12-04T04:28:26.962116+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718 693 719 ",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "+94 718 693 719 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 872 9010 ",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "+94 71 872 9010 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 023-11-27-05-2",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "023-11-27-05-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718 693 711 ",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "+94 718 693 711 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs6",
+      "source": "https://peoplestravels.com/contact/",
+      "data": {
+        "value": "rs6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 580 0438",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "+94 71 580 0438"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 724 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "071 86 93 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 702 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "071 86 93 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 709 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "0718 693 709 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 702 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "0718 693 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 86 93 724",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "+94 71 86 93 724"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 6 day",
+      "source": "https://peoplestravels.com/tour/bangkok/",
+      "data": {
+        "value": "6 day"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0031724187",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "0031724187"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 580 0438",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "+94 71 580 0438"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 724 ",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "071 86 93 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 702 ",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "071 86 93 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718 693 701",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "+94 718 693 701"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: LKR 690,000",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "LKR 690,000"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 10 days",
+      "source": "https://peoplestravels.com/tour/cambodia-laos/",
+      "data": {
+        "value": "10 days"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 724 ",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "071 86 93 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 702 ",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "071 86 93 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 86 93 724",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "+94 71 86 93 724"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: LKR 650,000",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "LKR 650,000"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 09 days",
+      "source": "https://peoplestravels.com/tour/china/",
+      "data": {
+        "value": "09 days"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 70 211 6869",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "data": {
+        "value": "+94 70 211 6869"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 709 ",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "data": {
+        "value": "071 86 93 709 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 070 211 68 69 ",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "data": {
+        "value": "070 211 68 69 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: LKR 365,000",
+      "source": "https://peoplestravels.com/tour/dambadiva/",
+      "data": {
+        "value": "LKR 365,000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 724 ",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "0718 693 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 709 ",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "0718 693 709 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718 693 709",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "+94 718 693 709"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 702 ",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "0718 693 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/tour/england-scotland/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 724 ",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "071 86 93 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 702 ",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "071 86 93 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 86 93 724",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "+94 71 86 93 724"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: LKR 1,450,000",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "LKR 1,450,000"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 10 Days",
+      "source": "https://peoplestravels.com/tour/europe/",
+      "data": {
+        "value": "10 Days"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 580 0438",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "+94 71 580 0438"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 702 ",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "0718 693 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718 693 724 ",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "0718 693 724 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 299,000",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "Rs. 299,000"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 09 days",
+      "source": "https://peoplestravels.com/tour/japan/",
+      "data": {
+        "value": "09 days"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 580 0438",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "+94 71 580 0438"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 724 ",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "071 86 93 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 702 ",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "071 86 93 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 86 93 724",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "+94 71 86 93 724"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 6 hours",
+      "source": "https://peoplestravels.com/tour/myanmar/",
+      "data": {
+        "value": "6 hours"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 396 296 ",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "+94 112 396 296 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0147245625",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "0147245625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 470 190 ",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "+94 112 470 190 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0000000000",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "0000000000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 724 ",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "071 86 93 724 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 86 93 702 ",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "071 86 93 702 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 71 86 93 724",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "+94 71 86 93 724"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 434 530 ",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "+94 112 434 530 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ptravel@peoplesbank.lk",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "ptravel@peoplesbank.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@peoplestravels.com",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "info@peoplestravels.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 299,000",
+      "source": "https://peoplestravels.com/tour/new-zealand/",
+      "data": {
+        "value": "Rs. 299,000"
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 56 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 24028 visible characters across 14 pages",
       "source": "https://peoplestravels.com/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [403, 403, 403, 403]",
-      "observed_at": "2026-12-03T00:42:00.761006+05:30"
     }
   ],
   "observations": [
@@ -97,69 +1493,219 @@
     },
     {
       "url": "https://peoplestravels.com/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://peoplestravels.com/",
       "redirects": [],
-      "elapsed_ms": 48,
-      "content_type": "text/html",
+      "elapsed_ms": 288,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://peoplestravels.com/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://peoplestravels.com/",
       "redirects": [
         "https://peoplestravels.com/"
       ],
-      "elapsed_ms": 55,
-      "content_type": "text/html",
+      "elapsed_ms": 207,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://peoplestravels.com/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://peoplestravels.com/",
       "redirects": [],
-      "elapsed_ms": 42,
-      "content_type": "text/html",
+      "elapsed_ms": 242,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://peoplestravels.com/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://peoplestravels.com/",
       "redirects": [
         "https://peoplestravels.com/"
       ],
-      "elapsed_ms": 44,
-      "content_type": "text/html",
+      "elapsed_ms": 160,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/contact/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/contact/",
+      "redirects": [],
+      "elapsed_ms": 207,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/bangkok/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/bangkok/",
+      "redirects": [],
+      "elapsed_ms": 252,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/cambodia-laos/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/cambodia-laos/",
+      "redirects": [],
+      "elapsed_ms": 229,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/china/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/china/",
+      "redirects": [],
+      "elapsed_ms": 11074,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/dambadiva/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/dambadiva/",
+      "redirects": [],
+      "elapsed_ms": 294,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/england-scotland/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/england-scotland/",
+      "redirects": [],
+      "elapsed_ms": 238,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/europe/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/europe/",
+      "redirects": [],
+      "elapsed_ms": 243,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/japan/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/japan/",
+      "redirects": [],
+      "elapsed_ms": 237,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/myanmar/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/myanmar/",
+      "redirects": [],
+      "elapsed_ms": 257,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://peoplestravels.com/tour/new-zealand/",
+      "status_code": 200,
+      "final_url": "https://peoplestravels.com/tour/new-zealand/",
+      "redirects": [],
+      "elapsed_ms": 184,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://peoplestravels.com/",
-      "path": "audit.output/peoplestravels.com/20261203.0041/snapshots/page-01-0d3e98ca727f.html",
-      "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34",
-      "bytes": 93
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-01-d759712f93a8.html",
+      "sha256": "d759712f93a80e0bea1d0de2d99b44bcddb40c129590c0a987dfc006c4ac9afb",
+      "bytes": 752966
     },
     {
       "url": "https://peoplestravels.com/",
-      "path": "audit.output/peoplestravels.com/20261203.0041/snapshots/page-02-0d3e98ca727f.html",
-      "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34",
-      "bytes": 93
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-02-d759712f93a8.html",
+      "sha256": "d759712f93a80e0bea1d0de2d99b44bcddb40c129590c0a987dfc006c4ac9afb",
+      "bytes": 752966
     },
     {
       "url": "https://peoplestravels.com/",
-      "path": "audit.output/peoplestravels.com/20261203.0041/snapshots/page-03-0d3e98ca727f.html",
-      "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34",
-      "bytes": 93
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-03-d759712f93a8.html",
+      "sha256": "d759712f93a80e0bea1d0de2d99b44bcddb40c129590c0a987dfc006c4ac9afb",
+      "bytes": 752966
     },
     {
       "url": "https://peoplestravels.com/",
-      "path": "audit.output/peoplestravels.com/20261203.0041/snapshots/page-04-0d3e98ca727f.html",
-      "sha256": "0d3e98ca727fc1201b436170af5a63f23348aaf146a3ac6234f6c4da283e8b34",
-      "bytes": 93
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-04-d759712f93a8.html",
+      "sha256": "d759712f93a80e0bea1d0de2d99b44bcddb40c129590c0a987dfc006c4ac9afb",
+      "bytes": 752966
+    },
+    {
+      "url": "https://peoplestravels.com/contact/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-05-72f77242278d.html",
+      "sha256": "72f77242278d88bab196ac0916a3eeed363f358c3e0b05ed3aba3650c7a0eff8",
+      "bytes": 552393
+    },
+    {
+      "url": "https://peoplestravels.com/tour/bangkok/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-06-0238d7f2df0a.html",
+      "sha256": "0238d7f2df0a355967ed28a311585953b644042abed59c8d6ba5cea364bdd70e",
+      "bytes": 918537
+    },
+    {
+      "url": "https://peoplestravels.com/tour/cambodia-laos/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-07-22a039af9575.html",
+      "sha256": "22a039af95750d29f6157ddd862723fbd1940adf33b46c15b71c347f6b12df9b",
+      "bytes": 981563
+    },
+    {
+      "url": "https://peoplestravels.com/tour/china/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-08-d4803daba2d0.html",
+      "sha256": "d4803daba2d0f25a6c6d05b0d347899855f6f0e1f72f5e176e6d394f4375b586",
+      "bytes": 699995
+    },
+    {
+      "url": "https://peoplestravels.com/tour/dambadiva/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-09-199b87b979e7.html",
+      "sha256": "199b87b979e70625e75cdf279139d33433ee7a49d8621355ae3b22dbc67b2af9",
+      "bytes": 1000000
+    },
+    {
+      "url": "https://peoplestravels.com/tour/england-scotland/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-10-86764e96482b.html",
+      "sha256": "86764e96482b7aed245475b042ec499a12d3cbd463816b7c153ba563a98c2e27",
+      "bytes": 1000000
+    },
+    {
+      "url": "https://peoplestravels.com/tour/europe/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-11-6d77953aae33.html",
+      "sha256": "6d77953aae33ff2eefc9eb3d6930a39f073613811330726014ccedbeca9980a0",
+      "bytes": 1000000
+    },
+    {
+      "url": "https://peoplestravels.com/tour/japan/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-12-d98b1a28a80f.html",
+      "sha256": "d98b1a28a80f1271ad1f23c9a2413b1938b87f2984bfc7f865962b2af2aee45f",
+      "bytes": 1000000
+    },
+    {
+      "url": "https://peoplestravels.com/tour/myanmar/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-13-bf4c18d9b8e9.html",
+      "sha256": "bf4c18d9b8e9440b138079305758614d5965ec620430bb2e0407294257473a48",
+      "bytes": 958105
+    },
+    {
+      "url": "https://peoplestravels.com/tour/new-zealand/",
+      "path": "audit.output/peoplestravels.com/20261204.0428/snapshots/page-14-e8c1868f9069.html",
+      "sha256": "e8c1868f9069598d077c99cca8e841b3d6e0f5aa89ad2f097948236e19db1939",
+      "bytes": 1000000
     }
   ],
   "reviewer_decisions": [],
@@ -175,8 +1721,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [403, 403, 403, 403]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -188,44 +1734,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 56 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 56 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 56 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 56 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [403, 403, 403, 403]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -245,9 +1791,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing named responsibility evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: and choose a password to book an appointment.\",\"i18n_appt_required_fields_guest\":\"Please fill in all \\\"Information\\\" fie"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 112 396 296 (22 phone numbers found); Email: ptravel@peoplesbank.lk (2 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing named responsibility evidence found"
+        }
+      ]
     },
     {
       "level": 3,
@@ -275,7 +1840,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "18.233.87.154",
+    "egress_ip": "51.8.190.53",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
