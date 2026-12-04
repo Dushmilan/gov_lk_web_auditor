@@ -1,8 +1,8 @@
 # Website Audit: https://www.fisheries.gov.lk/
 
-- Completed: 2026-12-04 05:05
+- Completed: 2026-12-04 18:20
 - Overall result: 🟠 Level 2
-- Vantage: 51.8.190.53 (US, github-actions)
+- Vantage: 13.83.162.39 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: this issue and restore the livelihoods of the affected fishing community.\u003cbr\u003e\u003cbr\u003e\r\nThe Akkaraipatt; Phone: 0 0 0-1.594-1.59 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
+Published postal address: this issue and restore the livelihoods of the affected fishing community.\u003cbr\u003e\u003cbr\u003e\r\nThe Akkaraipatt; Phone: +94112446183 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: this issue and restore the livelihoods of the affected fishing community.\u003cbr\u003e\u003cbr\u003e\r\nThe Akkaraipatt |
-| reachable_contacts | ✅ | Phone: 0 0 0-1.594-1.59 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94112446183 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -52,7 +52,7 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
-| legal_basis | ✅ | Published legal basis: circular |
+| legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 3 December 2026 |
+| published_update_date | ✅ | Published published update date: 4 December 2026 |
