@@ -1,8 +1,8 @@
 # Website Audit: https://www.compensation.gov.lk/
 
-- Completed: 2026-12-04 18:05
+- Completed: 2026-12-05 11:09
 - Overall result: 🔴 Level 1
-- Vantage: 13.83.162.39 (US, github-actions)
+- Vantage: 172.212.167.161 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

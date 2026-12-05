@@ -1,8 +1,8 @@
 # Website Audit: https://un-geneva.gov.lk/
 
-- Completed: 2026-12-04 17:54
+- Completed: 2026-12-05 10:59
 - Overall result: 🟠 Level 2
-- Vantage: 13.83.162.39 (US, github-actions)
+- Vantage: 172.212.167.161 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo; Phone: 0850899999 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found); Published named responsibility: director
+Published postal address: (Optional)\",\"address_line_1_placeholder\":\"Address Line 1\",\"validation_surname_format\":\"Surname should contain on; Phone: 0887277863 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: you as Chair of the Special Committee to Investigate Israeli Practices Affecting the Human Rights of the Palestinian Peo |
-| reachable_contacts | ✅ | Phone: 0850899999 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found) |
+| postal_address | ✅ | Published postal address: (Optional)\",\"address_line_1_placeholder\":\"Address Line 1\",\"validation_surname_format\":\"Surname should contain on |
+| reachable_contacts | ✅ | Phone: 0887277863 (9 phone numbers found); Email: slcgs.geneva@lankamission.org (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -51,7 +51,7 @@ No passing eligibility criteria evidence found; No passing legal basis evidence 
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ✅ | Published required documents: required documents |
-| fees_and_payment | ✅ | Published fees and payment: rS9 |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |

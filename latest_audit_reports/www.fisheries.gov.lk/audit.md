@@ -1,8 +1,8 @@
 # Website Audit: https://www.fisheries.gov.lk/
 
-- Completed: 2026-12-04 18:20
+- Completed: 2026-12-05 11:27
 - Overall result: 🟠 Level 2
-- Vantage: 13.83.162.39 (US, github-actions)
+- Vantage: 172.212.167.161 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: this issue and restore the livelihoods of the affected fishing community.\u003cbr\u003e\u003cbr\u003e\r\nThe Akkaraipatt; Phone: +94112446183 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
+Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka; Phone: 0 0 1-1.265 1.26 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: this issue and restore the livelihoods of the affected fishing community.\u003cbr\u003e\u003cbr\u003e\r\nThe Akkaraipatt |
-| reachable_contacts | ✅ | Phone: +94112446183 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
+| postal_address | ✅ | Published postal address: Contact & Support New Secretariat, Maligawatta, Colombo 10, Sri Lanka |
+| reachable_contacts | ✅ | Phone: 0 0 1-1.265 1.26 (123 phone numbers found); Email: info@fisheries.gov.lk (49 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

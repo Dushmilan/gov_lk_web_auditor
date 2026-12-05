@@ -1,8 +1,8 @@
 # Website Audit: https://lki.lk/
 
-- Completed: 2026-12-04 17:57
+- Completed: 2026-12-05 11:01
 - Overall result: 🔴 Level 1
-- Vantage: 13.83.162.39 (US, github-actions)
+- Vantage: 172.212.167.161 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

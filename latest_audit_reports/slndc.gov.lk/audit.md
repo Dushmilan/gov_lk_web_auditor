@@ -1,8 +1,8 @@
 # Website Audit: https://slndc.gov.lk/
 
-- Completed: 2026-12-04 18:02
+- Completed: 2026-12-05 11:06
 - Overall result: 🟠 Level 2
-- Vantage: 13.83.162.39 (US, github-actions)
+- Vantage: 172.212.167.161 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: the challenges posed by the scarcity of traditional handicraft materials. Elevating Quality Standards in Sri Lanka’s Bat; Phone: +94) 11-2607814 (2 phone numbers found); Email: Info@slndc.gov.lk; Published named responsibility: division
+Published postal address: the challenges posed by the scarcity of traditional handicraft materials. Elevating Quality Standards in Sri Lanka’s Bat; Phone: +94112607814 (2 phone numbers found); Email: Info@slndc.gov.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: the challenges posed by the scarcity of traditional handicraft materials. Elevating Quality Standards in Sri Lanka’s Bat |
-| reachable_contacts | ✅ | Phone: +94) 11-2607814 (2 phone numbers found); Email: Info@slndc.gov.lk |
+| reachable_contacts | ✅ | Phone: +94112607814 (2 phone numbers found); Email: Info@slndc.gov.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

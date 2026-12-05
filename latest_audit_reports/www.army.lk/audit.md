@@ -1,8 +1,8 @@
 # Website Audit: https://www.army.lk/
 
-- Completed: 2026-12-04 17:31
+- Completed: 2026-12-05 10:36
 - Overall result: 🟠 Level 2
-- Vantage: 13.83.162.39 (US, github-actions)
+- Vantage: 172.212.167.161 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,11 +33,11 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC ◆ Commander of the Army Lieutenant General Nilantha Premaratne RSP VSV USP np; Phone: +94 76 690 7749 (18 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director
+Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman; Phone: +94 76 690 7749 (18 phone numbers found); Email: info@army.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC ◆ Commander of the Army Lieutenant General Nilantha Premaratne RSP VSV USP np |
+| postal_address | ✅ | Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 Lieutenant General Nilantha Premaratne RSP VSV USP nps psc, Comman |
 | reachable_contacts | ✅ | Phone: +94 76 690 7749 (18 phone numbers found); Email: info@army.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
