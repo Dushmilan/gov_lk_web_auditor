@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-05 10:38
+- Completed: 2026-12-06 10:24
 - Overall result: 🔴 Level 1
-- Vantage: 172.212.167.161 (US, github-actions)
+- Vantage: 135.18.243.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (176 phone numbers found); Email: info@agd.gov.lk (69 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (244 phone numbers found); Email: hindudir@yahoo.com (103 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

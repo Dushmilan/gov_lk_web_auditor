@@ -1,8 +1,8 @@
 # Website Audit: https://www.ibmbb.cmb.ac.lk/
 
-- Completed: 2026-12-05 10:43
+- Completed: 2026-12-06 10:23
 - Overall result: 🔴 Level 1
-- Vantage: 172.212.167.161 (US, github-actions)
+- Vantage: 135.18.243.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

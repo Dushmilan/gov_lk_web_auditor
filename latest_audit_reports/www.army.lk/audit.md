@@ -1,8 +1,8 @@
 # Website Audit: https://www.army.lk/
 
-- Completed: 2026-12-05 10:36
+- Completed: 2026-12-06 10:16
 - Overall result: 🟠 Level 2
-- Vantage: 172.212.167.161 (US, github-actions)
+- Vantage: 135.18.243.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -45,7 +45,7 @@ Published postal address: on Sri Lanka Army reforms by 2030 at DSCSC 2026-12-03 
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing required documents evidence found; No passing published update date evidence found
+No passing required documents evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ No passing required documents evidence found; No passing published update date e
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 9 DAYS |
 | downloadable_form | ✅ | Published downloadable form: https://www.army.lk/sites/default/files/2026-11/degree_intake_97_applications.pdf |
-| published_update_date | ❓ | No passing published update date evidence found |
+| published_update_date | ✅ | Published published update date: 2026-12-02 |

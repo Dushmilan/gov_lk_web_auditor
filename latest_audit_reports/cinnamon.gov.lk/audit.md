@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-05 10:28
+- Completed: 2026-12-06 10:09
 - Overall result: 🔴 Level 1
-- Vantage: 172.212.167.161 (US, github-actions)
+- Vantage: 135.18.243.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0715883079 (35 phone numbers found); Email: rti.commission16@gmail.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 11-6 0 3 3 0 01 (35 phone numbers found); Email: rti.commission16@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
