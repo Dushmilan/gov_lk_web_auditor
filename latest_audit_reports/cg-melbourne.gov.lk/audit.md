@@ -1,8 +1,8 @@
 # Website Audit: https://cg-melbourne.gov.lk/
 
-- Completed: 2026-12-06 10:35
+- Completed: 2026-12-07 10:55
 - Overall result: 🟠 Level 2
-- Vantage: 135.18.243.107 (US, github-actions)
+- Vantage: 64.236.192.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 432, Level 9, St Kilda Road, Melbourne VIC 3004 Telephone: +61 3 9290 4200 Email: mail@slcgmel.org Website: www.cg-melbo; Phone: 0002589314 (42 phone numbers found); Email: mail@slcgmel.org (7 email addresses found); Published named responsibility: director
+Published postal address: 432, Level 9, St Kilda Road, Melbourne VIC 3004 Telephone: +61 3 9290 4200 Email: mail@slcgmel.org Website: www.cg-melbo; Phone: +61392904200 (41 phone numbers found); Email: john@example.com (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 432, Level 9, St Kilda Road, Melbourne VIC 3004 Telephone: +61 3 9290 4200 Email: mail@slcgmel.org Website: www.cg-melbo |
-| reachable_contacts | ✅ | Phone: 0002589314 (42 phone numbers found); Email: mail@slcgmel.org (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: +61392904200 (41 phone numbers found); Email: john@example.com (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

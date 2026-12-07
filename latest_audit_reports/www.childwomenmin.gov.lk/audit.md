@@ -1,8 +1,8 @@
 # Website Audit: https://www.childwomenmin.gov.lk/
 
-- Completed: 2026-12-06 11:05
+- Completed: 2026-12-07 11:26
 - Overall result: 🟠 Level 2
-- Vantage: 135.18.243.107 (US, github-actions)
+- Vantage: 64.236.192.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Ministry of Women and Child Affairs, 5th Floor, Sethsiripaya Stage II, Battaramulla, Sri Lanka. Phone: +94 11 2186055 Fa; Phone: 011 2187249 (16 phone numbers found); Email: deputyminister@childwomenmin.gov.lk (6 email addresses found); Published named responsibility: department
+Published postal address: sexual and gender based violence, advocacy/ awareness and capacity building programs, and operating the 1938 toll free w; Phone: 0112186057 (338 phone numbers found); Email: sarojasavithrip@gmail.com (8 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Ministry of Women and Child Affairs, 5th Floor, Sethsiripaya Stage II, Battaramulla, Sri Lanka. Phone: +94 11 2186055 Fa |
-| reachable_contacts | ✅ | Phone: 011 2187249 (16 phone numbers found); Email: deputyminister@childwomenmin.gov.lk (6 email addresses found) |
+| postal_address | ✅ | Published postal address: sexual and gender based violence, advocacy/ awareness and capacity building programs, and operating the 1938 toll free w |
+| reachable_contacts | ✅ | Phone: 0112186057 (338 phone numbers found); Email: sarojasavithrip@gmail.com (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

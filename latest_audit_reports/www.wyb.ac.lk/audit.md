@@ -1,8 +1,8 @@
 # Website Audit: http://www.wyb.ac.lk/
 
-- Completed: 2026-12-06 10:21
+- Completed: 2026-12-07 10:40
 - Overall result: 🟠 Level 2
-- Vantage: 135.18.243.107 (US, github-actions)
+- Vantage: 64.236.192.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: is not allowed.","val_number":"Please enter a valid number.","val_number_positive":"Please enter a valid positive number; Phone: 037 2282758 (47 phone numbers found); Email: psvc@wyb.ac.lk (29 email addresses found); Published named responsibility: director
+Published postal address: Lional Jayathilake Mawatha, Kanadulla, Kuliyapitiya, 60200,Sri Lanka. Telephone +(94) 37 22 81412, +(94) 37 22 81414, +(; Phone: 071 494 9770 (66 phone numbers found); Email: psvc@wyb.ac.lk (44 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: is not allowed.","val_number":"Please enter a valid number.","val_number_positive":"Please enter a valid positive number |
-| reachable_contacts | ✅ | Phone: 037 2282758 (47 phone numbers found); Email: psvc@wyb.ac.lk (29 email addresses found) |
+| postal_address | ✅ | Published postal address: Lional Jayathilake Mawatha, Kanadulla, Kuliyapitiya, 60200,Sri Lanka. Telephone +(94) 37 22 81412, +(94) 37 22 81414, +( |
+| reachable_contacts | ✅ | Phone: 071 494 9770 (66 phone numbers found); Email: psvc@wyb.ac.lk (44 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://www.slbc.lk/
 
-- Completed: 2026-12-06 10:44
+- Completed: 2026-12-07 11:04
 - Overall result: ⚫ Level 0
-- Vantage: 135.18.243.107 (US, github-actions)
+- Vantage: 64.236.192.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,16 +14,16 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200; Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200; Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200; Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200
+Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200
 
 | Test | Result | Details |
 | --- | --- | --- |
 | dns_resolves | ✅ | Public DNS resolved |
-| domain_not_parked | ❓ | Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200 |
-| site_not_defaced | ❓ | Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200 |
-| content_relevant | ❓ | Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200 |
-| hosting_configured | ❓ | Insufficient substantive page content: Only 186 visible characters across 3 pages; below substance threshold 200 |
-| http_available | ✅ | HTTPS probes passed; failing variants: https://www.slbc.lk/: Probe 1: timed out; http://www.slbc.lk/: Probe 4: timed out |
+| domain_not_parked | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| site_not_defaced | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| content_relevant | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| hosting_configured | ❓ | Insufficient substantive page content: Only 34 visible characters across 4 pages; below substance threshold 200 |
+| http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |

@@ -1,8 +1,8 @@
 # Website Audit: https://www.srilanka.travel/
 
-- Completed: 2026-12-06 10:40
+- Completed: 2026-12-07 11:01
 - Overall result: ⚫ Level 0
-- Vantage: 135.18.243.107 (US, github-actions)
+- Vantage: 64.236.192.146 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
