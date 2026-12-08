@@ -1,8 +1,8 @@
 # Website Audit: https://www.nitf.lk/
 
-- Completed: 2026-12-07 10:52
+- Completed: 2026-12-08 14:51
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: customer complaints and ensure a resolution at the earliest. Discover More Quick Links About Us Downloads News Help & FA; Phone: +94 112 026 600 (62 phone numbers found); Email: awp@nitf.lk (22 email addresses found); Published named responsibility: director
+Published postal address: customer complaints and ensure a resolution at the earliest. Discover More Quick Links About Us Downloads News Help & FA; Phone: +94 71 178 4547 (105 phone numbers found); Email: awp@nitf.lk (48 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: customer complaints and ensure a resolution at the earliest. Discover More Quick Links About Us Downloads News Help & FA |
-| reachable_contacts | ✅ | Phone: +94 112 026 600 (62 phone numbers found); Email: awp@nitf.lk (22 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 71 178 4547 (105 phone numbers found); Email: awp@nitf.lk (48 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

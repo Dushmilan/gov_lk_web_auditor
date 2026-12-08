@@ -1,8 +1,8 @@
 # Website Audit: https://www.plantation.gov.lk/
 
-- Completed: 2026-12-07 11:29
+- Completed: 2026-12-08 15:21
 - Overall result: ⚫ Level 0
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -10,11 +10,11 @@ A site is classified as `⚫ Level 0` when it is unavailable or unusable, or whe
 
 Baseline website grade
 
-## 🔴 Level 1: ❓
+## 🔴 Level 1: ❌
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out
+Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,20 +23,8 @@ No usable page was inspected; No usable page was inspected; No usable page was i
 | site_not_defaced | ❓ | No usable page was inspected |
 | content_relevant | ❓ | No usable page was inspected |
 | hosting_configured | ❓ | No usable page was inspected |
-| http_available | ❓ | An HTTP probe was transient |
+| http_available | ❓ | HTTP checks did not run |
 | redirect_related | ❓ | No redirect result was available |
-| tls_browser_trusted | ❓ | Browser TLS check did not complete |
+| tls_browser_trusted | ❌ | Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) |
 | tls_not_expired | ❓ | timed out |
 | tls_hostname_matches | ❓ | timed out |
-
-## 🟠 Level 2: ❓
-
-To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
-
-Not run because 🔴 Level 1 did not pass
-
-## 🟢 Level 3: ❓
-
-To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
-
-Not run because 🟠 Level 2 did not pass

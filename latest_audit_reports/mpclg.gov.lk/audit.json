@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "e3f7027d-7dd1-4b7d-a20d-988bb8d776c5",
+  "audit_id": "4e0bc1c8-2a5d-4776-a358-3f11fcddb3ec",
   "url": "https://mpclg.gov.lk/",
   "normalized_url": "https://mpclg.gov.lk/",
-  "started_at": "2026-12-07T11:30:10.247077+05:30",
-  "completed_at": "2026-12-07T11:32:22.512388+05:30",
+  "started_at": "2026-12-08T15:22:39.977464+05:30",
+  "completed_at": "2026-12-08T15:23:25.342647+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,267 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-07T11:30:10.852379+05:30"
+      "observed_at": "2026-12-08T15:22:40.276364+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-07T11:30:10.852400+05:30"
+      "observed_at": "2026-12-08T15:22:40.276379+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-07T11:30:21.126286+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-08T15:22:41.283423+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://mpclg.gov.lk/",
       "source": "https://mpclg.gov.lk/",
-      "observed_at": "2026-12-07T11:32:22.512150+05:30"
+      "observed_at": "2026-12-08T15:23:25.178871+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://mpclg.gov.lk/",
       "source": "http://mpclg.gov.lk/",
-      "observed_at": "2026-12-07T11:32:22.512180+05:30"
+      "observed_at": "2026-12-08T15:23:25.178891+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://mpclg.gov.lk/",
       "source": "https://mpclg.gov.lk/",
-      "observed_at": "2026-12-07T11:32:22.512186+05:30"
+      "observed_at": "2026-12-08T15:23:25.178895+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: timed out",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://mpclg.gov.lk/",
       "source": "http://mpclg.gov.lk/",
-      "observed_at": "2026-12-07T11:32:22.512190+05:30"
+      "observed_at": "2026-12-08T15:23:25.178898+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://mpclg.gov.lk/web/index.php?lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=si",
+      "observed_at": "2026-12-08T15:23:25.178901+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://mpclg.gov.lk/web/index.php?lang=ta",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=ta",
+      "observed_at": "2026-12-08T15:23:25.178903+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://mpclg.gov.lk/web/index.php?lang=en",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "observed_at": "2026-12-08T15:23:25.178906+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178908+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=15&Itemid=103&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=15&Itemid=103&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178911+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=80&Itemid=195&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=80&Itemid=195&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178913+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178916+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178919+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178922+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=19&Itemid=118&lang=si",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=19&Itemid=118&lang=si",
+      "observed_at": "2026-12-08T15:23:25.178924+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2305326 ",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "+94 11 2305326 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2305326 ",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2305326 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2305326 ",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "+94 11 2305326 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2305326 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "data": {
+        "value": "+94 11 2305326 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2699720 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "data": {
+        "value": "+94 11 2699720 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2674115 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "data": {
+        "value": "+94 11 2674115 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak1798029ca9f65930",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak1798029ca9f65930"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 0664 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "data": {
+        "value": "+94 11 244 0664 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 232 6732 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "data": {
+        "value": "+94 11 232 6732 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 232 8098 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "data": {
+        "value": "+94 11 232 8098 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloaked73ba6b43e44097",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloaked73ba6b43e44097"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 399 735 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "data": {
+        "value": "+94 112 399 735 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 329 725 ",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "data": {
+        "value": "+94 112 329 725 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak51253f610a617f63",
+      "source": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak51253f610a617f63"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 5664 visible characters across 14 pages",
+      "source": "https://mpclg.gov.lk/"
     }
   ],
   "observations": [
@@ -85,49 +306,228 @@
     },
     {
       "host": "mpclg.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-01-12T04:18:06+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://mpclg.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1308,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "http://mpclg.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/",
+      "redirects": [
+        "https://mpclg.gov.lk/"
+      ],
+      "elapsed_ms": 1263,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "https://mpclg.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1019,
+      "content_type": "text/html",
+      "error": null
     },
     {
       "url": "http://mpclg.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/",
+      "redirects": [
+        "https://mpclg.gov.lk/"
+      ],
+      "elapsed_ms": 993,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?lang=si",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1267,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?lang=ta",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?lang=ta",
+      "redirects": [],
+      "elapsed_ms": 1212,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "redirects": [],
+      "elapsed_ms": 1523,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "redirects": [],
+      "elapsed_ms": 20588,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=15&Itemid=103&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=15&Itemid=103&lang=si",
+      "redirects": [],
+      "elapsed_ms": 1520,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=80&Itemid=195&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=80&Itemid=195&lang=si",
+      "redirects": [],
+      "elapsed_ms": 1165,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "redirects": [],
+      "elapsed_ms": 1143,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "redirects": [],
+      "elapsed_ms": 2939,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "redirects": [],
+      "elapsed_ms": 1934,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=19&Itemid=118&lang=si",
+      "status_code": 200,
+      "final_url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=19&Itemid=118&lang=si",
+      "redirects": [],
+      "elapsed_ms": 1475,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://mpclg.gov.lk/",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-01-8418732b2418.html",
+      "sha256": "8418732b2418d6d33c2469debf3bbc20a29e19c5c1ea8f879214274076719ebf",
+      "bytes": 3613
+    },
+    {
+      "url": "https://mpclg.gov.lk/",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-02-8418732b2418.html",
+      "sha256": "8418732b2418d6d33c2469debf3bbc20a29e19c5c1ea8f879214274076719ebf",
+      "bytes": 3613
+    },
+    {
+      "url": "https://mpclg.gov.lk/",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-03-8418732b2418.html",
+      "sha256": "8418732b2418d6d33c2469debf3bbc20a29e19c5c1ea8f879214274076719ebf",
+      "bytes": 3613
+    },
+    {
+      "url": "https://mpclg.gov.lk/",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-04-8418732b2418.html",
+      "sha256": "8418732b2418d6d33c2469debf3bbc20a29e19c5c1ea8f879214274076719ebf",
+      "bytes": 3613
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-05-c199c5fb1fb6.html",
+      "sha256": "c199c5fb1fb6c2f6ed2e59369fe378e35e957eecffacb87b8ceba96c6e065708",
+      "bytes": 52147
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?lang=ta",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-06-b8c5a664cd70.html",
+      "sha256": "b8c5a664cd702953cb92d470e73565362192eb06f1da57fd7b78c34a517f190d",
+      "bytes": 53734
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?lang=en",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-07-11d5277e76b7.html",
+      "sha256": "11d5277e76b75085c219c76cfcebbf377fd77d7c81395c481d1c02167f38a6c3",
+      "bytes": 47703
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=featured&Itemid=101&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-08-495fb3ab3746.html",
+      "sha256": "495fb3ab3746f53bf8a5ba3d7b337ee360cfde0b228f20a4e862b3d703568dd6",
+      "bytes": 52487
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=15&Itemid=103&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-09-9c0659601e95.html",
+      "sha256": "9c0659601e95236f67a16f6ac803b569528aa6861a58fb40193626cf6389b101",
+      "bytes": 48520
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=80&Itemid=195&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-10-4a4982504952.html",
+      "sha256": "4a49825049521e067371f6375f2bd5cd858553ba825ed421b947601325161310",
+      "bytes": 49530
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=16&Itemid=104&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-11-9cca852a3330.html",
+      "sha256": "9cca852a33306cb8a8c0395ab1bb935cb59f3f9ec66335f64683b90d848a129e",
+      "bytes": 41441
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=206&Itemid=116&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-12-2e63f550b696.html",
+      "sha256": "2e63f550b696797a771f0899c20c3eb800fecec2bd9c946bb972fa8bcadb5e8c",
+      "bytes": 41505
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=18&Itemid=117&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-13-bc60d0531551.html",
+      "sha256": "bc60d053155125a5aeb19f45add4b3785a85db7d26ef3234930bc4cad6285221",
+      "bytes": 41363
+    },
+    {
+      "url": "https://mpclg.gov.lk/web/index.php?option=com_content&view=article&id=19&Itemid=118&lang=si",
+      "path": "audit.output/mpclg.gov.lk/20261208.1522/snapshots/page-14-060cd6a3e98e.html",
+      "sha256": "060cd6a3e98e21f2db30edfb8fd29b81e6cb8c8289951d5615a0a91b306069d0",
+      "bytes": 42615
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +541,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,56 +554,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -211,9 +611,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak1798029ca9f65930"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: division"
+        }
+      ]
     },
     {
       "level": 3,
@@ -241,7 +660,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "64.236.192.146",
+    "egress_ip": "48.214.54.123",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

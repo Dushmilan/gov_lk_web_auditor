@@ -1,8 +1,8 @@
 # Website Audit: https://pdasl.gov.lk/
 
-- Completed: 2026-12-07 10:46
+- Completed: 2026-12-08 14:40
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 04th Floor, No.609, Dr.Danister de Silva Mawatha, Colombo 09, Sri Lanka © 2026 Petroleum Development Authority of Sri La; Phone: +94(0)112332002 (4 phone numbers found); Email: exploresrilanka@pdasl.gov.lk (2 email addresses found); Published named responsibility: director
+Published postal address: 04th Floor, No.609, Dr.Danister de Silva Mawatha, Colombo 09, Sri Lanka © 2026 Petroleum Development Authority of Sri La; Phone: +94(0)11233200 (4 phone numbers found); Email: exploresrilanka@pdasl.gov.lk (2 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 04th Floor, No.609, Dr.Danister de Silva Mawatha, Colombo 09, Sri Lanka © 2026 Petroleum Development Authority of Sri La |
-| reachable_contacts | ✅ | Phone: +94(0)112332002 (4 phone numbers found); Email: exploresrilanka@pdasl.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94(0)11233200 (4 phone numbers found); Email: exploresrilanka@pdasl.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

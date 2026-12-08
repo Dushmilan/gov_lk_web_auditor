@@ -1,8 +1,8 @@
 # Website Audit: https://ovdc.lk/
 
-- Completed: 2026-12-07 11:05
+- Completed: 2026-12-08 15:00
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s; Phone: 0007844837 (9 phone numbers found); Email: marketing@ovdc.lk (3 email addresses found); Published named responsibility: director
+Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s; Phone: +94 70 499 11 88 (9 phone numbers found); Email: info@ovdc.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: { margin: 0 0 8px 0; font-size: 13px; color: #666; line-height: 1.5; } .map-info-window .description { margin: 0; font-s |
-| reachable_contacts | ✅ | Phone: 0007844837 (9 phone numbers found); Email: marketing@ovdc.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 70 499 11 88 (9 phone numbers found); Email: info@ovdc.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "1d50bee9-9899-4188-a464-4bb36ed1a29c",
+  "audit_id": "a590a9d4-4c79-4337-bfdb-b4ee277d92d3",
   "url": "https://landcom.gov.lk/",
   "normalized_url": "https://landcom.gov.lk/",
-  "started_at": "2026-12-07T10:27:16.726802+05:30",
-  "completed_at": "2026-12-07T10:29:28.441278+05:30",
+  "started_at": "2026-12-08T14:23:02.260871+05:30",
+  "completed_at": "2026-12-08T14:23:26.044875+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,312 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-07T10:27:17.094610+05:30"
+      "observed_at": "2026-12-08T14:23:02.669609+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-07T10:27:17.094632+05:30"
+      "observed_at": "2026-12-08T14:23:02.669629+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-07T10:27:27.355210+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-08T14:23:03.680982+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://landcom.gov.lk/",
       "source": "https://landcom.gov.lk/",
-      "observed_at": "2026-12-07T10:29:28.441106+05:30"
+      "observed_at": "2026-12-08T14:23:25.903174+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://landcom.gov.lk/",
       "source": "http://landcom.gov.lk/",
-      "observed_at": "2026-12-07T10:29:28.441120+05:30"
+      "observed_at": "2026-12-08T14:23:25.903205+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://landcom.gov.lk/",
       "source": "https://landcom.gov.lk/",
-      "observed_at": "2026-12-07T10:29:28.441124+05:30"
+      "observed_at": "2026-12-08T14:23:25.903210+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 4: timed out",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://landcom.gov.lk/",
       "source": "http://landcom.gov.lk/",
-      "observed_at": "2026-12-07T10:29:28.441127+05:30"
+      "observed_at": "2026-12-08T14:23:25.903213+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/home_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/home_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903216+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://landcom.gov.lk/tamilDoc/home_tam.php",
+      "source": "https://landcom.gov.lk/tamilDoc/home_tam.php",
+      "observed_at": "2026-12-08T14:23:25.903219+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://landcom.gov.lk/englishDoc/home_en.php",
+      "source": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "observed_at": "2026-12-08T14:23:25.903222+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/depServices_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/depServices_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903224+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903227+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/mobileServiceInfo_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/mobileServiceInfo_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903230+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/intro_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/intro_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903233+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/history_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/history_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903236+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/depStructure_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/depStructure_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903239+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "source": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "observed_at": "2026-12-08T14:23:25.903241+05:30"
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/home_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/tamilDoc/home_tam.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: circular",
+      "source": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "data": {
+        "value": "circular"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 27 November 2026",
+      "source": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "data": {
+        "value": "27 November 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/depServices_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112864051 ",
+      "source": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "data": {
+        "value": "0112864051 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112797400 ",
+      "source": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "data": {
+        "value": "0112797400 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: lcglandcom@gmail.com",
+      "source": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "data": {
+        "value": "lcglandcom@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/mobileServiceInfo_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/intro_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/history_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/depStructure_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2797401 ",
+      "source": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "data": {
+        "value": "011-2797401 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: lcglandcom@gmail.com",
+      "source": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "data": {
+        "value": "lcglandcom@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 8949 visible characters across 14 pages",
+      "source": "https://landcom.gov.lk/"
     }
   ],
   "observations": [
@@ -85,49 +351,228 @@
     },
     {
       "host": "landcom.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-02T16:10:54+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://landcom.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1286,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://landcom.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/",
+      "redirects": [
+        "https://landcom.gov.lk/"
+      ],
+      "elapsed_ms": 1304,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "https://landcom.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1391,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://landcom.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/",
+      "redirects": [
+        "https://landcom.gov.lk/"
+      ],
+      "elapsed_ms": 1469,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/home_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/home_sin.php",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 1190,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/tamilDoc/home_tam.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/tamilDoc/home_tam.php",
+      "redirects": [],
+      "elapsed_ms": 1034,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "redirects": [],
+      "elapsed_ms": 1281,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/depServices_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/depServices_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1278,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1267,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/mobileServiceInfo_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/mobileServiceInfo_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1078,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/intro_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/intro_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1017,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/history_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/history_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1026,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/depStructure_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/depStructure_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1982,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "status_code": 200,
+      "final_url": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "redirects": [],
+      "elapsed_ms": 1246,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://landcom.gov.lk/",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-01-387a354a71bf.html",
+      "sha256": "387a354a71bf3b3caab85037522f7a6502f85e89e5a8f748ce527203b6b1fa0a",
+      "bytes": 7838
+    },
+    {
+      "url": "https://landcom.gov.lk/",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-02-387a354a71bf.html",
+      "sha256": "387a354a71bf3b3caab85037522f7a6502f85e89e5a8f748ce527203b6b1fa0a",
+      "bytes": 7838
+    },
+    {
+      "url": "https://landcom.gov.lk/",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-03-387a354a71bf.html",
+      "sha256": "387a354a71bf3b3caab85037522f7a6502f85e89e5a8f748ce527203b6b1fa0a",
+      "bytes": 7838
+    },
+    {
+      "url": "https://landcom.gov.lk/",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-04-387a354a71bf.html",
+      "sha256": "387a354a71bf3b3caab85037522f7a6502f85e89e5a8f748ce527203b6b1fa0a",
+      "bytes": 7838
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/home_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-05-8e5936fcfae9.html",
+      "sha256": "8e5936fcfae919c8ec2ccb31282d87e622255b84967861ebfc588622df7417c0",
+      "bytes": 68438
+    },
+    {
+      "url": "https://landcom.gov.lk/tamilDoc/home_tam.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-06-71be2a2a2ff7.html",
+      "sha256": "71be2a2a2ff70d617153c2e30407816a6a1e77ca9461a1132f67b46a8de161eb",
+      "bytes": 71716
+    },
+    {
+      "url": "https://landcom.gov.lk/englishDoc/home_en.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-07-aba38e8ba093.html",
+      "sha256": "aba38e8ba093607a74fddabe0c675871a31301ddef254ba1feb1ff5a6545f344",
+      "bytes": 60096
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/depServices_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-08-f7b1820841a8.html",
+      "sha256": "f7b1820841a8d259644e6e453c91afa4d8516169bf2dd339b663edcd6fad224c",
+      "bytes": 65317
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/contactUs_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-09-f04dfb9df084.html",
+      "sha256": "f04dfb9df084f06025bf7a3088d0bb274a6f369e65b097a2532979631b5bebbd",
+      "bytes": 25390
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/mobileServiceInfo_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-10-49283948e6cd.html",
+      "sha256": "49283948e6cdf863567d224512dbfc7050cdc3f125c7356ddd83d87ac50d16b7",
+      "bytes": 69217
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/intro_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-11-c99be13930d9.html",
+      "sha256": "c99be13930d98baa5cb18ac793c8cc4de329a156b8575abb06122c3df0ce5a72",
+      "bytes": 42277
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/history_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-12-99021f0f12bc.html",
+      "sha256": "99021f0f12bce7dc83e822433eb9c98cc175d5abe2d5cb6d75df6b757942d81f",
+      "bytes": 33977
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/depStructure_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-13-d3a9f0197b6b.html",
+      "sha256": "d3a9f0197b6bf3aaa6952a7dfac9a68403618725cbc0319e686d2a0a0e371dec",
+      "bytes": 14797
+    },
+    {
+      "url": "https://landcom.gov.lk/sinhalaDoc/lcg_sin.php",
+      "path": "audit.output/landcom.gov.lk/20261208.1423/snapshots/page-14-0ce5a630995b.html",
+      "sha256": "0ce5a630995b8a874d8031bc518cd60df070dce1aca8b12015f6260f0e55779d",
+      "bytes": 26200
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +586,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,56 +599,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -211,9 +656,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0112864051 (3 phone numbers found); Email: lcglandcom@gmail.com"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
@@ -241,7 +705,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "64.236.192.146",
+    "egress_ip": "48.214.54.123",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

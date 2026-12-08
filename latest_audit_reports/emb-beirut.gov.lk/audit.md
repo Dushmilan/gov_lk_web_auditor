@@ -1,8 +1,8 @@
 # Website Audit: https://emb-beirut.gov.lk/
 
-- Completed: 2026-12-07 11:01
+- Completed: 2026-12-08 14:55
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: for further\\ninformation regarding the vehicle.\"},\"tunes\":{\"alignment\":{\"alignment\":\"left\"}}},{\"id\":\"757qk1; Phone: +9615457226 (10 phone numbers found); Email: john@example.com (2 email addresses found); Published named responsibility: department
+Published postal address: Line 2\",\"validation_dob_future\":\"Date of birth cannot be in the future\",\"validation_email_valid\":\"Please enter a; Phone: 00 961 54572 (10 phone numbers found); Email: slemb.beirut@mfa.gov.lk (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: for further\\ninformation regarding the vehicle.\"},\"tunes\":{\"alignment\":{\"alignment\":\"left\"}}},{\"id\":\"757qk1 |
-| reachable_contacts | ✅ | Phone: +9615457226 (10 phone numbers found); Email: john@example.com (2 email addresses found) |
+| postal_address | ✅ | Published postal address: Line 2\",\"validation_dob_future\":\"Date of birth cannot be in the future\",\"validation_email_valid\":\"Please enter a |
+| reachable_contacts | ✅ | Phone: 00 961 54572 (10 phone numbers found); Email: slemb.beirut@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

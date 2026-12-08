@@ -1,23 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "edc741d4-f103-4473-870b-19312899ad6f",
+  "audit_id": "89d0a746-ffb1-4fad-a66c-cf795f3c7dcc",
   "url": "https://slic.gov.lk/",
   "normalized_url": "https://slic.gov.lk/",
-  "started_at": "2026-12-07T11:17:54.854276+05:30",
-  "completed_at": "2026-12-07T11:20:07.010035+05:30",
+  "started_at": "2026-12-08T15:12:51.810560+05:30",
+  "completed_at": "2026-12-08T15:15:16.077510+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: No usable page was inspected",
-      "site_not_defaced: No usable page was inspected",
-      "content_relevant: No usable page was inspected",
-      "hosting_configured: No usable page was inspected",
-      "http_available: An HTTP probe was transient",
-      "redirect_related: No redirect result was available",
-      "tls_browser_trusted: Browser TLS check did not complete",
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTPS probes passed; failing variants: http://slic.gov.lk/: Probe 2: timed out; http://slic.gov.lk/: Probe 4: timed out",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -25,47 +26,1635 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-07T11:17:55.420923+05:30"
+      "observed_at": "2026-12-08T15:12:52.120554+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-07T11:17:55.420945+05:30"
+      "observed_at": "2026-12-08T15:12:52.120574+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-07T11:18:05.675120+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-08T15:12:53.208761+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: timed out",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://slic.gov.lk/",
       "source": "https://slic.gov.lk/",
-      "observed_at": "2026-12-07T11:20:07.009834+05:30"
+      "observed_at": "2026-12-08T15:15:15.740828+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 2: timed out",
       "source": "http://slic.gov.lk/",
-      "observed_at": "2026-12-07T11:20:07.009861+05:30"
+      "observed_at": "2026-12-08T15:15:15.740846+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 3: timed out",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://slic.gov.lk/",
       "source": "https://slic.gov.lk/",
-      "observed_at": "2026-12-07T11:20:07.009866+05:30"
+      "observed_at": "2026-12-08T15:15:15.740851+05:30"
     },
     {
       "check": "http",
       "status": "error",
       "detail": "Probe 4: timed out",
       "source": "http://slic.gov.lk/",
-      "observed_at": "2026-12-07T11:20:07.009869+05:30"
+      "observed_at": "2026-12-08T15:15:15.740854+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "observed_at": "2026-12-08T15:15:15.740858+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://slic.gov.lk/our-team/",
+      "source": "https://slic.gov.lk/our-team/",
+      "observed_at": "2026-12-08T15:15:15.740860+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://slic.gov.lk/background/",
+      "source": "https://slic.gov.lk/background/",
+      "observed_at": "2026-12-08T15:15:15.740863+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://slic.gov.lk/organizational-structure/",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "observed_at": "2026-12-08T15:15:15.740866+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://slic.gov.lk/history/",
+      "source": "https://slic.gov.lk/history/",
+      "observed_at": "2026-12-08T15:15:15.740868+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://slic.gov.lk/contact-us/",
+      "source": "https://slic.gov.lk/?page_id=198",
+      "observed_at": "2026-12-08T15:15:15.740871+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "observed_at": "2026-12-08T15:15:15.740874+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "observed_at": "2026-12-08T15:15:15.740876+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://slic.gov.lk/sn2024/",
+      "source": "https://slic.gov.lk/sn2024/",
+      "observed_at": "2026-12-08T15:15:15.740879+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://slic.gov.lk/pe2024/",
+      "source": "https://slic.gov.lk/pe2024/",
+      "observed_at": "2026-12-08T15:15:15.740882+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0022031931",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0022031931"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-03-12 9.00 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "024-03-12 9.00 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11-2676650 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "+94 11-2676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645. ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676645. "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676650 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0281624194",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0281624194"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sahasaknimavum@gmail.com",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "sahasaknimavum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: projects@slic.gov.lk",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "projects@slic.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Read More Uncategorized Sahasak Nimavum 2021 Award Ceremony ජාතික නව නිපැයුම්කරුවන්ගේ දිනය පාදක කර ගනිමින්, ශ්‍රී ලංකා න",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "Read More Uncategorized Sahasak Nimavum 2021 Award Ceremony ජාතික නව නිපැයුම්කරුවන්ගේ දිනය පාදක කර ගනිමින්, ශ්‍රී ලංකා න"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 1 Day",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "1 Day"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0022031931",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0022031931"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-03-12 9.00 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "024-03-12 9.00 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11-2676650 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "+94 11-2676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645. ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676645. "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676650 ",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0281624194",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "0281624194"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sahasaknimavum@gmail.com",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "sahasaknimavum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: projects@slic.gov.lk",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "projects@slic.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Read More Uncategorized Sahasak Nimavum 2021 Award Ceremony ජාතික නව නිපැයුම්කරුවන්ගේ දිනය පාදක කර ගනිමින්, ශ්‍රී ලංකා න",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "Read More Uncategorized Sahasak Nimavum 2021 Award Ceremony ජාතික නව නිපැයුම්කරුවන්ගේ දිනය පාදක කර ගනිමින්, ශ්‍රී ලංකා න"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 1 Day",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "1 Day"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 024-03-12 9.00 ",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "024-03-12 9.00 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714447393 ",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "+94 714447393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 719507132 ",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "+94 719507132 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718382714 ",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "+94 718382714 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/our-team/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/background/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/organizational-structure/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/history/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650 ",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "011-2676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645 ",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "011-2676645 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, ” Mehewara Piyesa” Building, Colombo 05. Phone : 011-2676645 / 011-2676650 / 011-2676647-9 Fax : 011-2676646 ",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "5th Floor, ” Mehewara Piyesa” Building, Colombo 05. Phone : 011-2676645 / 011-2676650 / 011-2676647-9 Fax : 011-2676646 "
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/contact-us/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0331001017",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "0331001017"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Free of charge",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "Free of charge"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/sn2024/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112676650",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "+94112676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676650",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "011-2676650"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676645",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "011-2676645"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676646 ",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "011-2676646 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676646",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "0112676646"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645. ",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "0112676645. "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676650 ",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "0112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112676650 ",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "+94 112676650 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676645011267665001126766479",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "0112676645011267665001126766479"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676647-",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "011-2676647-"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slic.gov.lk",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "info@slic.gov.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: 5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 ",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "5th Floor, \" Mehewara Piyesa\" Building, Colombo 05, Sri Lanka. 011-2676645, 011-2676650, 011-2676647-9 Fax: 011-2676646 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf",
+      "source": "https://slic.gov.lk/pe2024/",
+      "data": {
+        "value": "https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 25286 visible characters across 12 pages",
+      "source": "https://slic.gov.lk/"
     }
   ],
   "observations": [
@@ -85,19 +1674,19 @@
     },
     {
       "host": "slic.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-02T16:51:25+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://slic.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 4423,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://slic.gov.lk/",
@@ -110,12 +1699,12 @@
     },
     {
       "url": "https://slic.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "elapsed_ms": 2756,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     },
     {
       "url": "http://slic.gov.lk/",
@@ -125,9 +1714,174 @@
       "elapsed_ms": null,
       "content_type": null,
       "error": "timed out"
+    },
+    {
+      "url": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "redirects": [],
+      "elapsed_ms": 2474,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/our-team/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/our-team/",
+      "redirects": [],
+      "elapsed_ms": 1441,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/background/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/background/",
+      "redirects": [],
+      "elapsed_ms": 21137,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/organizational-structure/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/organizational-structure/",
+      "redirects": [],
+      "elapsed_ms": 1172,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/history/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/history/",
+      "redirects": [],
+      "elapsed_ms": 1435,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/?page_id=198",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/contact-us/",
+      "redirects": [
+        "https://slic.gov.lk/contact-us/"
+      ],
+      "elapsed_ms": 2159,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "redirects": [],
+      "elapsed_ms": 1392,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "redirects": [],
+      "elapsed_ms": 1440,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/sn2024/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/sn2024/",
+      "redirects": [],
+      "elapsed_ms": 1221,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://slic.gov.lk/pe2024/",
+      "status_code": 200,
+      "final_url": "https://slic.gov.lk/pe2024/",
+      "redirects": [],
+      "elapsed_ms": 1707,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://slic.gov.lk/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-01-5352193a73bb.html",
+      "sha256": "5352193a73bbedb115a546bece7c28751c4822a1f5ad719dfe7fa38177ba249a",
+      "bytes": 159408
+    },
+    {
+      "url": "https://slic.gov.lk/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-02-88fc49b2828e.html",
+      "sha256": "88fc49b2828ed0365da91dcdf9b200a6c9702701f9630e5fb6ecc31cd28433ba",
+      "bytes": 159408
+    },
+    {
+      "url": "https://slic.gov.lk/si/home-%e0%b7%83%e0%b7%92%e0%b6%82%e0%b7%84%e0%b6%bd/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-03-f54082495e59.html",
+      "sha256": "f54082495e597d54601ab83835e88bd70c46b78a804c4d002e0f2e6ff85897c2",
+      "bytes": 48590
+    },
+    {
+      "url": "https://slic.gov.lk/our-team/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-04-62bb680709aa.html",
+      "sha256": "62bb680709aa81fd5436eb518bcd35c2e1101d0b8429b38f0dfc940f0cc976cb",
+      "bytes": 72102
+    },
+    {
+      "url": "https://slic.gov.lk/background/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-05-94269bc5e434.html",
+      "sha256": "94269bc5e4347e24f081acfce51be23f65c714ba9eaac5087fad4c664fe5abf4",
+      "bytes": 49402
+    },
+    {
+      "url": "https://slic.gov.lk/organizational-structure/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-06-11b794ae6935.html",
+      "sha256": "11b794ae693569aca63cb94a83198424de1a065b2e9a9197deaecdcfe7cb41c8",
+      "bytes": 45942
+    },
+    {
+      "url": "https://slic.gov.lk/history/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-07-86ad1b0a7f22.html",
+      "sha256": "86ad1b0a7f22aa8dcab80aa8a7baa39c30c43c404482880a496e52164d118f45",
+      "bytes": 50032
+    },
+    {
+      "url": "https://slic.gov.lk/contact-us/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-08-03383137c574.html",
+      "sha256": "03383137c574be84209fa0dafa43f5208ae27029b015ac6cdc69defafeb6f4a0",
+      "bytes": 47341
+    },
+    {
+      "url": "https://slic.gov.lk/sahasak-nimavum-2024-winners/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-09-10aaf9d4f929.html",
+      "sha256": "10aaf9d4f92934829eb768bd0d9292bace47ec1c4934601617024a9e39d4fdc3",
+      "bytes": 50202
+    },
+    {
+      "url": "https://slic.gov.lk/sahasak-nimavum-2023-award-winners/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-10-6508733ec0df.html",
+      "sha256": "6508733ec0df304317c78c99c763753bebd95f1fd52c914985b48dca0afd78e2",
+      "bytes": 50444
+    },
+    {
+      "url": "https://slic.gov.lk/sn2024/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-11-d55524f8e067.html",
+      "sha256": "d55524f8e067c9fb27a81425b7424cc0e8abaa244d3f97f98553bf89db3ddc43",
+      "bytes": 55317
+    },
+    {
+      "url": "https://slic.gov.lk/pe2024/",
+      "path": "audit.output/slic.gov.lk/20261208.1512/snapshots/page-12-40a3b296a9e3.html",
+      "sha256": "40a3b296a9e3dc0ce149b20502a50d5c4b851efb10158a77236ef7a7438aecff",
+      "bytes": 53445
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -141,8 +1895,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: http://slic.gov.lk/: Probe 2: timed out; http://slic.gov.lk/: Probe 4: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -154,74 +1908,136 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "An HTTP probe was transient"
+          "status": "pass",
+          "reason": "HTTPS probes passed; failing variants: http://slic.gov.lk/: Probe 2: timed out; http://slic.gov.lk/: Probe 4: timed out"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: Read More Uncategorized Sahasak Nimavum 2021 Award Ceremony ජාතික නව නිපැයුම්කරුවන්ගේ දිනය පාදක කර ගනිමින්, ශ්‍රී ලංකා න; Phone: +94112676650 (18 phone numbers found); Email: sahasaknimavum@gmail.com (3 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Read More Uncategorized Sahasak Nimavum 2021 Award Ceremony ජාතික නව නිපැයුම්කරුවන්ගේ දිනය පාදක කර ගනිමින්, ශ්‍රී ලංකා න"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94112676650 (18 phone numbers found); Email: sahasaknimavum@gmail.com (3 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: free of charge"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing legal basis evidence found"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published processing time: 1 Day"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published downloadable form: https://slic.gov.lk/wp-content/uploads/2024/03/Provincial-Invention-Evaluation-2024-Sinhala-Application.pdf"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -241,7 +2057,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "64.236.192.146",
+    "egress_ip": "48.214.54.123",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

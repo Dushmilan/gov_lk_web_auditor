@@ -1,8 +1,8 @@
 # Website Audit: https://www.mahapola.lk/
 
-- Completed: 2026-12-07 11:21
+- Completed: 2026-12-08 15:15
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p; Phone: 011 268 5548 (9 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found); Published named responsibility: department
+Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p; Phone: 078 180 0888 ( (9 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: a search engine that has an out-of-date listing for this site you have no access to this page If difficulties persist, p |
-| reachable_contacts | ✅ | Phone: 011 268 5548 (9 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 078 180 0888 ( (9 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

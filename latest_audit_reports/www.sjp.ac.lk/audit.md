@@ -1,8 +1,8 @@
 # Website Audit: http://www.sjp.ac.lk/
 
-- Completed: 2026-12-07 10:38
+- Completed: 2026-12-08 14:37
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
+Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: http://www.sjp.ac.lk/: Probe 2: The read operation timed out; https://www.sjp.ac.lk/: Probe 3: The read operation timed out; http://www.sjp.ac.lk/: Probe 4: The read operation timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTP probes did not all fail |
+| http_available | ✅ | HTTPS probes passed; failing variants: http://www.sjp.ac.lk/: Probe 2: The read operation timed out; https://www.sjp.ac.lk/: Probe 3: The read operation timed out; http://www.sjp.ac.lk/: Probe 4: The read operation timed out |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an er; Phone: +94 11 2758000 (23 phone numbers found); Email: registrar@sjp.ac.lk (40 email addresses found); Published named responsibility: division
+Published postal address: to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an er; Phone: +94 11 2758000 (23 phone numbers found); Email: rti@sjp.ac.lk (39 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: to comment.","no_comment_author":"Please provide your name to comment.","comment_post_error":"Sorry, but there was an er |
-| reachable_contacts | ✅ | Phone: +94 11 2758000 (23 phone numbers found); Email: registrar@sjp.ac.lk (40 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2758000 (23 phone numbers found); Email: rti@sjp.ac.lk (39 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

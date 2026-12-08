@@ -1,8 +1,8 @@
 # Website Audit: https://www.deckeppetipola.com/
 
-- Completed: 2026-12-07 11:21
+- Completed: 2026-12-08 15:15
 - Overall result: 🔴 Level 1
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing named responsibility evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Business Category: Select Category ddd/Vegetable Wholesale Supplier සිල්ලර බඩු /Groceries Search document.addEventListen |
-| reachable_contacts | ✅ | Phone: 057 2280208. (14 phone numbers found); Email: Info@deckeppetipola.com |
+| reachable_contacts | ✅ | Phone: 057 228 0208 (14 phone numbers found); Email: Info@deckeppetipola.com |
 | named_responsibility | ❓ | No passing named responsibility evidence found |
 
 ## 🟢 Level 3: ❓

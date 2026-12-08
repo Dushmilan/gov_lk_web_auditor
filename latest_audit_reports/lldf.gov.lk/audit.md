@@ -1,8 +1,8 @@
 # Website Audit: https://lldf.gov.lk/
 
-- Completed: 2026-12-07 11:13
+- Completed: 2026-12-08 15:07
 - Overall result: 🟠 Level 2
-- Vantage: 64.236.192.146 (US, github-actions)
+- Vantage: 48.214.54.123 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: lldf1916@gmail.com Fax : 0112691261 Downloads Loan Application E Loan Application S Leaflet Sample Project Report E - Su; Phone: 0112687514 (5 phone numbers found); Email: lldf1916@gmail.com (2 email addresses found); Published named responsibility: department
+Published postal address: lldf1916@gmail.com Fax : 0112691261 Downloads Loan Application E Loan Application S Leaflet Sample Project Report E - Su; Phone: 0112691261 (5 phone numbers found); Email: lldf1916@gmail.com (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: lldf1916@gmail.com Fax : 0112691261 Downloads Loan Application E Loan Application S Leaflet Sample Project Report E - Su |
-| reachable_contacts | ✅ | Phone: 0112687514 (5 phone numbers found); Email: lldf1916@gmail.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0112691261 (5 phone numbers found); Email: lldf1916@gmail.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
