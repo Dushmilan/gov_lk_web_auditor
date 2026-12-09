@@ -1,8 +1,8 @@
 # Website Audit: https://www.dwc.gov.lk/
 
-- Completed: 2026-12-08 14:46
+- Completed: 2026-12-09 14:09
 - Overall result: 🟠 Level 2
-- Vantage: 48.214.54.123 (US, github-actions)
+- Vantage: 20.81.230.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

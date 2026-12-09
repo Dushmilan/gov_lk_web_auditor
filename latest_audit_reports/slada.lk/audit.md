@@ -1,8 +1,8 @@
 # Website Audit: https://slada.lk/
 
-- Completed: 2026-12-08 15:19
+- Completed: 2026-12-09 14:47
 - Overall result: 🟠 Level 2
-- Vantage: 48.214.54.123 (US, github-actions)
+- Vantage: 20.81.230.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 363/12 Sugathadasa Stadium Block D, Stadium Parking Road, Sirimavo Bandaranaike Mawatha, 01400 Phone 0112 328 366 Email ; Phone: 0112 328 366 (2 phone numbers found); Email: info@slada.lk; Published named responsibility: director
+Published postal address: 363/12 Sugathadasa Stadium Block D, Stadium Parking Road, Sirimavo Bandaranaike Mawatha, 01400 Phone 0112 328 366 Email ; Phone: 0384615385 (4 phone numbers found); Email: info@slada.lk; Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 363/12 Sugathadasa Stadium Block D, Stadium Parking Road, Sirimavo Bandaranaike Mawatha, 01400 Phone 0112 328 366 Email  |
-| reachable_contacts | ✅ | Phone: 0112 328 366 (2 phone numbers found); Email: info@slada.lk |
+| reachable_contacts | ✅ | Phone: 0384615385 (4 phone numbers found); Email: info@slada.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

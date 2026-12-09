@@ -1,8 +1,8 @@
 # Website Audit: https://www.stc.lk/
 
-- Completed: 2026-12-08 15:16
+- Completed: 2026-12-09 14:44
 - Overall result: 🔴 Level 1
-- Vantage: 48.214.54.123 (US, github-actions)
+- Vantage: 20.81.230.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

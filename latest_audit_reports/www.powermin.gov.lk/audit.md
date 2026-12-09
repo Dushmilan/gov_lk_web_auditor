@@ -1,8 +1,8 @@
 # Website Audit: https://www.powermin.gov.lk/
 
-- Completed: 2026-12-08 15:26
+- Completed: 2026-12-09 14:55
 - Overall result: ⚫ Level 0
-- Vantage: 48.214.54.123 (US, github-actions)
+- Vantage: 20.81.230.129 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
