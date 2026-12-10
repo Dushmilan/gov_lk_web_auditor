@@ -1,8 +1,8 @@
 # Website Audit: https://nimh.health.gov.lk/
 
-- Completed: 2026-12-09 14:24
+- Completed: 2026-12-10 17:58
 - Overall result: 🟠 Level 2
-- Vantage: 20.81.230.129 (US, github-actions)
+- Vantage: 172.182.195.226 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
