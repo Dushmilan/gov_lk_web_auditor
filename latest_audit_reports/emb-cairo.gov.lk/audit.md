@@ -1,8 +1,8 @@
 # Website Audit: https://emb-cairo.gov.lk/
 
-- Completed: 2026-12-10 17:57
+- Completed: 2026-12-11 18:41
 - Overall result: 🟠 Level 2
-- Vantage: 172.182.195.226 (US, github-actions)
+- Vantage: 52.154.133.17 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: (Optional)\",\"select_gender_option\":\"Select Gender\",\"passport_id_label\":\"Passport ID (Optional)\",\"profession_la; Phone: 0070199368 (14 phone numbers found); Email: slemb.cairo@mfa.gov.lk (3 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code H.E. the President of Sri Lanka Hon. Prime Minister of Sri Lanka Hon. Minister of; Phone: 00 202 2735 0 (14 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: (Optional)\",\"select_gender_option\":\"Select Gender\",\"passport_id_label\":\"Passport ID (Optional)\",\"profession_la |
-| reachable_contacts | ✅ | Phone: 0070199368 (14 phone numbers found); Email: slemb.cairo@mfa.gov.lk (3 email addresses found) |
+| postal_address | ✅ | Published postal address: on the booking. Send verification code H.E. the President of Sri Lanka Hon. Prime Minister of Sri Lanka Hon. Minister of |
+| reachable_contacts | ✅ | Phone: 00 202 2735 0 (14 phone numbers found); Email: john@example.com (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

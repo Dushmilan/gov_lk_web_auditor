@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "224559f3-7916-43b3-82fb-8315dd2295aa",
+  "audit_id": "5aa7e8e5-4d6e-49ff-8571-d0a4574f84b2",
   "url": "https://slpc.lk/",
   "normalized_url": "https://slpc.lk/",
-  "started_at": "2026-12-10T18:00:13.056669+05:30",
-  "completed_at": "2026-12-10T18:00:24.287943+05:30",
+  "started_at": "2026-12-11T18:43:54.081501+05:30",
+  "completed_at": "2026-12-11T18:44:17.770355+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [404, 404, 404, 404]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,95 +26,960 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-10T18:00:13.371810+05:30"
+      "observed_at": "2026-12-11T18:43:55.498574+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-10T18:00:13.371827+05:30"
+      "observed_at": "2026-12-11T18:43:55.498582+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-10T18:00:14.109044+05:30"
+      "observed_at": "2026-12-11T18:43:55.724149+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 404 at https://slpc.lk/english/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://slpc.lk/english/",
       "source": "https://slpc.lk/",
-      "observed_at": "2026-12-10T18:00:24.285328+05:30"
+      "observed_at": "2026-12-11T18:44:17.322626+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 404 at https://slpc.lk/english/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://slpc.lk/english/",
       "source": "http://slpc.lk/",
-      "observed_at": "2026-12-10T18:00:24.285346+05:30"
+      "observed_at": "2026-12-11T18:44:17.322642+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 404 at https://slpc.lk/english/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://slpc.lk/english/",
       "source": "https://slpc.lk/",
-      "observed_at": "2026-12-10T18:00:24.285351+05:30"
+      "observed_at": "2026-12-11T18:44:17.322645+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 404 at https://slpc.lk/english/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://slpc.lk/english/",
       "source": "http://slpc.lk/",
-      "observed_at": "2026-12-10T18:00:24.285355+05:30"
+      "observed_at": "2026-12-11T18:44:17.322646+05:30"
     },
     {
-      "check": "postal_address",
+      "check": "http",
       "status": "pass",
-      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "detail": "Probe 5: HTTP 200 at https://slpc.lk/english/about/senior-officers",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "observed_at": "2026-12-11T18:44:17.322648+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://slpc.lk/english/services/news-paper-registrations",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "observed_at": "2026-12-11T18:44:17.322650+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://slpc.lk/english/services/courses-seminars",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "observed_at": "2026-12-11T18:44:17.322651+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://slpc.lk/english/services/workshops/school-workshops",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "observed_at": "2026-12-11T18:44:17.322653+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://slpc.lk/english/services/workshops/media-workshops",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "observed_at": "2026-12-11T18:44:17.322654+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://slpc.lk/english/services/workshops/other",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "observed_at": "2026-12-11T18:44:17.322656+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "source": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "observed_at": "2026-12-11T18:44:17.322657+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://slpc.lk/english/services/kaleena-kathikawa",
+      "source": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "observed_at": "2026-12-11T18:44:17.322659+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "observed_at": "2026-12-11T18:44:17.322660+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://slpc.lk/english/services/special-events",
+      "source": "https://slpc.lk/english/services/special-events",
+      "observed_at": "2026-12-11T18:44:17.322662+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0269462854 ",
       "source": "https://slpc.lk/english/",
       "data": {
-        "value": "Apache Server at slpc.lk Port 443"
+        "value": "0269462854 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
       }
     },
     {
       "check": "postal_address",
       "status": "pass",
-      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
       "source": "https://slpc.lk/english/",
       "data": {
-        "value": "Apache Server at slpc.lk Port 443"
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0269462854 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0269462854 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
       }
     },
     {
       "check": "postal_address",
       "status": "pass",
-      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
       "source": "https://slpc.lk/english/",
       "data": {
-        "value": "Apache Server at slpc.lk Port 443"
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0269462854 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0269462854 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
       }
     },
     {
       "check": "postal_address",
       "status": "pass",
-      "detail": "Published postal address: Apache Server at slpc.lk Port 443",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
       "source": "https://slpc.lk/english/",
       "data": {
-        "value": "Apache Server at slpc.lk Port 443"
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0269462854 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0269462854 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 4413371 ",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "071 4413371 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 269 3267",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "011 269 3267"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 693274 ",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "0112 693274 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 269 3268",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "011 269 3268"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/about/senior-officers",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://slpc.lk/media/attachments/2024/02/08/newspaper_registration_application_english1.pdf",
+      "source": "https://slpc.lk/english/services/news-paper-registrations",
+      "data": {
+        "value": "https://slpc.lk/media/attachments/2024/02/08/newspaper_registration_application_english1.pdf"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693268 ",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "0112693268 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/courses-seminars",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/workshops/school-workshops",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/workshops/media-workshops",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/workshops/other",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0067799417",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "0067799417"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0067799420 ",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "0067799420 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0067799416",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "0067799416"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2693272 ",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "011-2693272 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0781001422",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "0781001422"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693271 ",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "0112693271 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112693272 ",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "0112693272 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: slpresscouncil@gmail.com",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "slpresscouncil@gmail.com"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak5a638d6bd66ce32d",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. document.getElementById('cloak5a638d6bd66ce32d"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: රු. 200",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "රු. 200"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 23 May 2026",
+      "source": "https://slpc.lk/english/services/special-events",
+      "data": {
+        "value": "23 May 2026"
       }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 115 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 14473 visible characters across 14 pages",
       "source": "https://slpc.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [404, 404, 404, 404]",
-      "observed_at": "2026-12-10T18:00:24.286789+05:30"
     }
   ],
   "observations": [
@@ -132,75 +1006,225 @@
     },
     {
       "url": "https://slpc.lk/",
-      "status_code": 404,
+      "status_code": 200,
       "final_url": "https://slpc.lk/english/",
       "redirects": [
         "https://slpc.lk/english/"
       ],
-      "elapsed_ms": 276,
-      "content_type": "text/html; charset=iso-8859-1",
+      "elapsed_ms": 524,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     },
     {
       "url": "http://slpc.lk/",
-      "status_code": 404,
+      "status_code": 200,
       "final_url": "https://slpc.lk/english/",
       "redirects": [
         "https://slpc.lk/",
         "https://slpc.lk/english/"
       ],
-      "elapsed_ms": 291,
-      "content_type": "text/html; charset=iso-8859-1",
+      "elapsed_ms": 192,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     },
     {
       "url": "https://slpc.lk/",
-      "status_code": 404,
+      "status_code": 200,
       "final_url": "https://slpc.lk/english/",
       "redirects": [
         "https://slpc.lk/english/"
       ],
-      "elapsed_ms": 287,
-      "content_type": "text/html; charset=iso-8859-1",
+      "elapsed_ms": 210,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     },
     {
       "url": "http://slpc.lk/",
-      "status_code": 404,
+      "status_code": 200,
       "final_url": "https://slpc.lk/english/",
       "redirects": [
         "https://slpc.lk/",
         "https://slpc.lk/english/"
       ],
+      "elapsed_ms": 794,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/about/senior-officers",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/about/senior-officers",
+      "redirects": [],
+      "elapsed_ms": 217,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/news-paper-registrations",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/news-paper-registrations",
+      "redirects": [],
       "elapsed_ms": 277,
-      "content_type": "text/html; charset=iso-8859-1",
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/courses-seminars",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/courses-seminars",
+      "redirects": [],
+      "elapsed_ms": 229,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/school-workshops",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/workshops/school-workshops",
+      "redirects": [],
+      "elapsed_ms": 525,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/media-workshops",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/workshops/media-workshops",
+      "redirects": [],
+      "elapsed_ms": 250,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/other",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/workshops/other",
+      "redirects": [],
+      "elapsed_ms": 1228,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "redirects": [],
+      "elapsed_ms": 266,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "redirects": [],
+      "elapsed_ms": 478,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "redirects": [],
+      "elapsed_ms": 828,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://slpc.lk/english/services/special-events",
+      "status_code": 200,
+      "final_url": "https://slpc.lk/english/services/special-events",
+      "redirects": [],
+      "elapsed_ms": 1239,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://slpc.lk/english/",
-      "path": "audit.output/slpc.lk/20261210.1800/snapshots/page-01-28a46841ba9d.html",
-      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
-      "bytes": 264
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-01-211ebbd6794f.html",
+      "sha256": "211ebbd6794fd80db5dd7a5bf639415b3ca100ca83970666025226a4228a8698",
+      "bytes": 114769
     },
     {
       "url": "https://slpc.lk/english/",
-      "path": "audit.output/slpc.lk/20261210.1800/snapshots/page-02-28a46841ba9d.html",
-      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
-      "bytes": 264
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-02-211ebbd6794f.html",
+      "sha256": "211ebbd6794fd80db5dd7a5bf639415b3ca100ca83970666025226a4228a8698",
+      "bytes": 114769
     },
     {
       "url": "https://slpc.lk/english/",
-      "path": "audit.output/slpc.lk/20261210.1800/snapshots/page-03-28a46841ba9d.html",
-      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
-      "bytes": 264
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-03-211ebbd6794f.html",
+      "sha256": "211ebbd6794fd80db5dd7a5bf639415b3ca100ca83970666025226a4228a8698",
+      "bytes": 114769
     },
     {
       "url": "https://slpc.lk/english/",
-      "path": "audit.output/slpc.lk/20261210.1800/snapshots/page-04-28a46841ba9d.html",
-      "sha256": "28a46841ba9da123fcb69106d8da7f1eca6577d077eaa9b715efb7fd34bdb073",
-      "bytes": 264
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-04-211ebbd6794f.html",
+      "sha256": "211ebbd6794fd80db5dd7a5bf639415b3ca100ca83970666025226a4228a8698",
+      "bytes": 114769
+    },
+    {
+      "url": "https://slpc.lk/english/about/senior-officers",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-05-a63eeeafc59d.html",
+      "sha256": "a63eeeafc59d45405c55ba7f01617eee2b0ffdc0ab43dcc5fa4dac3836eb6a47",
+      "bytes": 37860
+    },
+    {
+      "url": "https://slpc.lk/english/services/news-paper-registrations",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-06-9f53fbf7e29c.html",
+      "sha256": "9f53fbf7e29c93caa5dd4336de6b7ec0e98516f305f9cd268c78ff9661a32771",
+      "bytes": 60329
+    },
+    {
+      "url": "https://slpc.lk/english/services/courses-seminars",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-07-bf1ed95274b1.html",
+      "sha256": "bf1ed95274b13a510469c25f12ebe6a470d0f3cba24cb865cf5973d36eada10d",
+      "bytes": 71819
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/school-workshops",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-08-e80b78ad7adb.html",
+      "sha256": "e80b78ad7adb49f2d7fa04a9e7ac4015a09187f9538dbc50dac9a08c559f1e77",
+      "bytes": 106682
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/media-workshops",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-09-1147ac97a48d.html",
+      "sha256": "1147ac97a48df7991b5728db25863e5648b59a077f0c91941fd20e9094736e7d",
+      "bytes": 144985
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/other",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-10-2e5584a2454c.html",
+      "sha256": "2e5584a2454ccb2fb17d234dbcc2ec29c9751f3c2110cedfa7cb38d69cd6d34b",
+      "bytes": 145125
+    },
+    {
+      "url": "https://slpc.lk/english/services/workshops/teacher-training-workshops",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-11-040c11b24808.html",
+      "sha256": "040c11b248084214e2020b5bf870d92a4986caa92c2f39700b3b8dc088fec4dd",
+      "bytes": 60970
+    },
+    {
+      "url": "https://slpc.lk/english/services/kaleena-kathikawa",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-12-cf988a27328a.html",
+      "sha256": "cf988a27328af9d1eb5d8c33ef2be1aa5d961c248357d629f54f6a7240e51c42",
+      "bytes": 64438
+    },
+    {
+      "url": "https://slpc.lk/english/services/sanniwedana-kathikawatha",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-13-94e0cdd246cd.html",
+      "sha256": "94e0cdd246cd6735dcd132cd36cca85f5a48ca3a773658d1576f8eb3d58623a3",
+      "bytes": 65665
+    },
+    {
+      "url": "https://slpc.lk/english/services/special-events",
+      "path": "audit.output/slpc.lk/20261211.1843/snapshots/page-14-a9692b58a915.html",
+      "sha256": "a9692b58a91582ef045cc564a966349482988569d3c05521a830ff9f067917ba",
+      "bytes": 263216
     }
   ],
   "reviewer_decisions": [],
@@ -216,8 +1240,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [404, 404, 404, 404]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -229,44 +1253,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 115 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [404, 404, 404, 404]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -285,18 +1309,80 @@
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc; Phone: 0269462854 (13 phone numbers found); Email: slpresscouncil@gmail.com; Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Sri Lanka Press Council, No. 325, Bauddhaloka Mawatha, Colombo 07 Tel : 0112693272 | Fax: 0112693271 Email- slpresscounc"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0269462854 (13 phone numbers found); Email: slpresscouncil@gmail.com"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing processing time evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: රු. 200"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published legal basis: regulations"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published downloadable form: https://slpc.lk/media/attachments/2024/02/08/newspaper_registration_application_english1.pdf"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published published update date: 23 May 2026"
+        }
+      ]
     },
     {
       "level": 4,
@@ -316,7 +1402,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "172.182.195.226",
+    "egress_ip": "52.154.133.17",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
