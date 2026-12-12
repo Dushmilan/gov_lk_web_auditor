@@ -1,8 +1,8 @@
 # Website Audit: https://www.moys.gov.lk/
 
-- Completed: 2026-12-11 19:09
+- Completed: 2026-12-12 19:17
 - Overall result: ⚫ Level 0
-- Vantage: 52.154.133.17 (US, github-actions)
+- Vantage: 20.161.47.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

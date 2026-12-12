@@ -1,8 +1,8 @@
 # Website Audit: https://nisd.ac.lk/
 
-- Completed: 2026-12-11 18:55
+- Completed: 2026-12-12 19:04
 - Overall result: 🟠 Level 2
-- Vantage: 52.154.133.17 (US, github-actions)
+- Vantage: 20.161.47.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Liyanagemulla, Seeduwa, Sri Lanka Contact info Telephone :+94 112 882 506 / 07 Fax: +94 112 882 502 Mail: info@nisd.ac.l; Phone: 0.59 15.59 7 17 (41 phone numbers found); Email: info@nisd.ac.lk (23 email addresses found); Published named responsibility: director
+Published postal address: Liyanagemulla, Seeduwa, Sri Lanka Contact info Telephone :+94 112 882 506 / 07 Fax: +94 112 882 502 Mail: info@nisd.ac.l; Phone: 0 10 10 10-4.47 (41 phone numbers found); Email: info@nisd.ac.lk (23 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Liyanagemulla, Seeduwa, Sri Lanka Contact info Telephone :+94 112 882 506 / 07 Fax: +94 112 882 502 Mail: info@nisd.ac.l |
-| reachable_contacts | ✅ | Phone: 0.59 15.59 7 17 (41 phone numbers found); Email: info@nisd.ac.lk (23 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 10 10 10-4.47 (41 phone numbers found); Email: info@nisd.ac.lk (23 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

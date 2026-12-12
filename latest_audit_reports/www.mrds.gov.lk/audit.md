@@ -1,8 +1,8 @@
 # Website Audit: https://www.mrds.gov.lk/
 
-- Completed: 2026-12-11 19:12
+- Completed: 2026-12-12 19:19
 - Overall result: ⚫ Level 0
-- Vantage: 52.154.133.17 (US, github-actions)
+- Vantage: 20.161.47.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

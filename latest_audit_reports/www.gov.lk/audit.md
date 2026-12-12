@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-11 18:20
+- Completed: 2026-12-12 18:29
 - Overall result: 🔴 Level 1
-- Vantage: 52.154.133.17 (US, github-actions)
+- Vantage: 20.161.47.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (169 phone numbers found); Email: info@cse.lk (68 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (153 phone numbers found); Email: rardcnr@yahoo.com (61 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "aff33697-84db-42dc-a24c-3a8ebeacfb66",
+  "audit_id": "53045b9a-475c-4123-b85c-1cb6d771b460",
   "url": "https://egl.lk/",
   "normalized_url": "https://egl.lk/",
-  "started_at": "2026-12-11T18:24:21.885933+05:30",
-  "completed_at": "2026-12-11T18:25:52.631455+05:30",
+  "started_at": "2026-12-12T18:35:42.706879+05:30",
+  "completed_at": "2026-12-12T18:36:11.397059+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [522, 522, 522, 522]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,53 +26,501 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-11T18:24:31.963822+05:30"
+      "observed_at": "2026-12-12T18:35:43.610513+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "The read operation timed out",
-      "observed_at": "2026-12-11T18:24:31.963838+05:30"
+      "detail": "Domain is absent from RDAP",
+      "observed_at": "2026-12-12T18:35:43.610532+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-11T18:24:31.988891+05:30"
+      "observed_at": "2026-12-12T18:35:43.631689+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 522 at https://egl.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://egl.lk/",
       "source": "https://egl.lk/",
-      "observed_at": "2026-12-11T18:25:52.631325+05:30"
+      "observed_at": "2026-12-12T18:36:11.073329+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 522 at https://egl.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://egl.lk/",
       "source": "http://egl.lk/",
-      "observed_at": "2026-12-11T18:25:52.631338+05:30"
+      "observed_at": "2026-12-12T18:36:11.073349+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 522 at https://egl.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://egl.lk/",
       "source": "https://egl.lk/",
-      "observed_at": "2026-12-11T18:25:52.631340+05:30"
+      "observed_at": "2026-12-12T18:36:11.073352+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 522 at https://egl.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://egl.lk/",
       "source": "http://egl.lk/",
-      "observed_at": "2026-12-11T18:25:52.631342+05:30"
+      "observed_at": "2026-12-12T18:36:11.073354+05:30"
     },
     {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [522, 522, 522, 522]",
-      "observed_at": "2026-12-11T18:25:52.631350+05:30"
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://egl.lk/expert-services",
+      "source": "https://egl.lk/expert-services",
+      "observed_at": "2026-12-12T18:36:11.073356+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://egl.lk/procurement/tender-notices",
+      "source": "https://egl.lk/procurement/tender-notices",
+      "observed_at": "2026-12-12T18:36:11.073358+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://egl.lk/procurement/tender-awards",
+      "source": "https://egl.lk/procurement/tender-awards",
+      "observed_at": "2026-12-12T18:36:11.073359+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://egl.lk/careers",
+      "source": "https://egl.lk/careers",
+      "observed_at": "2026-12-12T18:36:11.073361+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://egl.lk/renewable-energy",
+      "source": "https://egl.lk/renewable-energy",
+      "observed_at": "2026-12-12T18:36:11.073363+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://egl.lk/thermal-power-generation",
+      "source": "https://egl.lk/thermal-power-generation",
+      "observed_at": "2026-12-12T18:36:11.073365+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://egl.lk/news",
+      "source": "https://egl.lk/news",
+      "observed_at": "2026-12-12T18:36:11.073367+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://egl.lk/power-plants-map",
+      "source": "https://egl.lk/power-plants-map",
+      "observed_at": "2026-12-12T18:36:11.073369+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://egl.lk",
+      "source": "https://egl.lk",
+      "observed_at": "2026-12-12T18:36:11.073371+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://egl.lk/team",
+      "source": "https://egl.lk/team",
+      "observed_at": "2026-12-12T18:36:11.073373+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 4197 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 243 4197 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 214 7202 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 214 7202 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 5266 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 244 5266 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 09 March 2026",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "09 March 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 4197 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 243 4197 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 214 7202 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 214 7202 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 5266 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 244 5266 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 09 March 2026",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "09 March 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 4197 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 243 4197 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 214 7202 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 214 7202 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 5266 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 244 5266 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 09 March 2026",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "09 March 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 4197 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 243 4197 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 214 7202 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 214 7202 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 5266 ",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "+94 11 244 5266 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 09 March 2026",
+      "source": "https://egl.lk/",
+      "data": {
+        "value": "09 March 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/expert-services",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/procurement/tender-notices",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/procurement/tender-awards",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/careers",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/renewable-energy",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/thermal-power-generation",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://egl.lk/news",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://egl.lk/news",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://egl.lk/news",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 09 March 2026",
+      "source": "https://egl.lk/news",
+      "data": {
+        "value": "09 March 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://egl.lk/power-plants-map",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 4197 ",
+      "source": "https://egl.lk",
+      "data": {
+        "value": "+94 11 243 4197 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 214 7202 ",
+      "source": "https://egl.lk",
+      "data": {
+        "value": "+94 11 214 7202 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 5266 ",
+      "source": "https://egl.lk",
+      "data": {
+        "value": "+94 11 244 5266 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr",
+      "source": "https://egl.lk",
+      "data": {
+        "value": "EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://egl.lk",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 09 March 2026",
+      "source": "https://egl.lk",
+      "data": {
+        "value": "09 March 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://egl.lk/team",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 12970 visible characters across 14 pages",
+      "source": "https://egl.lk/"
     }
   ],
   "observations": [
@@ -82,7 +539,7 @@
       "domain": "egl.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "The read operation timed out"
+      "detail": "Domain is absent from RDAP"
     },
     {
       "host": "egl.lk",
@@ -93,46 +550,221 @@
     },
     {
       "url": "https://egl.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://egl.lk/",
       "redirects": [],
-      "elapsed_ms": 19721,
-      "content_type": null,
+      "elapsed_ms": 2009,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://egl.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://egl.lk/",
       "redirects": [
         "https://egl.lk/"
       ],
-      "elapsed_ms": 19949,
-      "content_type": null,
+      "elapsed_ms": 2082,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://egl.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://egl.lk/",
       "redirects": [],
-      "elapsed_ms": 19516,
-      "content_type": null,
+      "elapsed_ms": 1929,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://egl.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://egl.lk/",
       "redirects": [
         "https://egl.lk/"
       ],
-      "elapsed_ms": 19424,
-      "content_type": null,
+      "elapsed_ms": 1883,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/expert-services",
+      "status_code": 200,
+      "final_url": "https://egl.lk/expert-services",
+      "redirects": [],
+      "elapsed_ms": 854,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/procurement/tender-notices",
+      "status_code": 200,
+      "final_url": "https://egl.lk/procurement/tender-notices",
+      "redirects": [],
+      "elapsed_ms": 1958,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/procurement/tender-awards",
+      "status_code": 200,
+      "final_url": "https://egl.lk/procurement/tender-awards",
+      "redirects": [],
+      "elapsed_ms": 1817,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/careers",
+      "status_code": 200,
+      "final_url": "https://egl.lk/careers",
+      "redirects": [],
+      "elapsed_ms": 1735,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/renewable-energy",
+      "status_code": 200,
+      "final_url": "https://egl.lk/renewable-energy",
+      "redirects": [],
+      "elapsed_ms": 1706,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/thermal-power-generation",
+      "status_code": 200,
+      "final_url": "https://egl.lk/thermal-power-generation",
+      "redirects": [],
+      "elapsed_ms": 1719,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/news",
+      "status_code": 200,
+      "final_url": "https://egl.lk/news",
+      "redirects": [],
+      "elapsed_ms": 1644,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/power-plants-map",
+      "status_code": 200,
+      "final_url": "https://egl.lk/power-plants-map",
+      "redirects": [],
+      "elapsed_ms": 585,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk",
+      "status_code": 200,
+      "final_url": "https://egl.lk",
+      "redirects": [],
+      "elapsed_ms": 1981,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://egl.lk/team",
+      "status_code": 200,
+      "final_url": "https://egl.lk/team",
+      "redirects": [],
+      "elapsed_ms": 1896,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://egl.lk/",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-01-e9a7620f9ce2.html",
+      "sha256": "e9a7620f9ce2e673009c1bb44b37961b8de54349073b43f48e1a5283f7a62db7",
+      "bytes": 151584
+    },
+    {
+      "url": "https://egl.lk/",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-02-beb79d639beb.html",
+      "sha256": "beb79d639beb71f469e36d17d1aec1a8fc7322c5c2dfa6229838372b086b9a98",
+      "bytes": 151584
+    },
+    {
+      "url": "https://egl.lk/",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-03-a102408bb0e7.html",
+      "sha256": "a102408bb0e7c786ff8e3b04ddbf502e589ae6ab1293f1dd90bd862d413e54a9",
+      "bytes": 151584
+    },
+    {
+      "url": "https://egl.lk/",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-04-f01f436a08e8.html",
+      "sha256": "f01f436a08e8126245e610bbefc711626dd684b14438466fd6cbf3873571a0aa",
+      "bytes": 151584
+    },
+    {
+      "url": "https://egl.lk/expert-services",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-05-576fdbe5a47a.html",
+      "sha256": "576fdbe5a47a219d473861a9b93aa278418156520f4374df375bce05a51551bd",
+      "bytes": 60321
+    },
+    {
+      "url": "https://egl.lk/procurement/tender-notices",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-06-5edf351e996b.html",
+      "sha256": "5edf351e996bc63f4caa39d265c859d577bf77e458b34d8a230a1e4ddef3330b",
+      "bytes": 102136
+    },
+    {
+      "url": "https://egl.lk/procurement/tender-awards",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-07-d5e58d075483.html",
+      "sha256": "d5e58d075483270af452fd6413f8d57f1e3d5c0a773c2b3ad4e56abcde19b864",
+      "bytes": 54961
+    },
+    {
+      "url": "https://egl.lk/careers",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-08-1b6a9f693bd0.html",
+      "sha256": "1b6a9f693bd064c0a1ee19be16d7906dba00997b54840a20bbe2fccf588f98a2",
+      "bytes": 54354
+    },
+    {
+      "url": "https://egl.lk/renewable-energy",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-09-8c607f2a18ba.html",
+      "sha256": "8c607f2a18ba6a7e4e5a9c49f53411cb07e2589ed087dbcf6d8d901c82e38415",
+      "bytes": 73325
+    },
+    {
+      "url": "https://egl.lk/thermal-power-generation",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-10-c5572e8158e2.html",
+      "sha256": "c5572e8158e206cc9095fde269bf49c41897a7cab6f07ebc73610c30cd0167c8",
+      "bytes": 63893
+    },
+    {
+      "url": "https://egl.lk/news",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-11-561451e8d830.html",
+      "sha256": "561451e8d8304e55ecc2981853bbd3dafd3c91b383bdc542b53022e40e0c1c17",
+      "bytes": 69304
+    },
+    {
+      "url": "https://egl.lk/power-plants-map",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-12-7a13745f307b.html",
+      "sha256": "7a13745f307b7038f9ac6b0661977f1f83b103a7da98d60a2943bbbad5abd0dd",
+      "bytes": 92597
+    },
+    {
+      "url": "https://egl.lk",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-13-a8b8f669ee28.html",
+      "sha256": "a8b8f669ee28dda570f43d1fdcf33c10758ec56d7eb54f0c6235efebb450d861",
+      "bytes": 151584
+    },
+    {
+      "url": "https://egl.lk/team",
+      "path": "audit.output/egl.lk/20261212.1835/snapshots/page-14-af9d9823e90a.html",
+      "sha256": "af9d9823e90a1c2a5ba04633b91e8b0333b1a1140fd4de6c79d34fcac4646e44",
+      "bytes": 98488
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -146,8 +778,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [522, 522, 522, 522]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -159,44 +791,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [522, 522, 522, 522]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -216,9 +848,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: EMAIL EGL Headquarters +94 11 243 4197 +94 11 214 7202 FAX +94 11 244 5266 20 New Kelanibridge Road, Kolonnawa, 10600 Sr"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
@@ -246,7 +897,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "52.154.133.17",
+    "egress_ip": "20.161.47.107",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

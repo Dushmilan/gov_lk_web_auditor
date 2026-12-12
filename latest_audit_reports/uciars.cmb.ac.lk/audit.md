@@ -1,8 +1,8 @@
 # Website Audit: https://uciars.cmb.ac.lk/
 
-- Completed: 2026-12-11 18:20
+- Completed: 2026-12-12 18:31
 - Overall result: 🟠 Level 2
-- Vantage: 52.154.133.17 (US, github-actions)
+- Vantage: 20.161.47.107 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Department of Agro-Technology Institute for Agro-Technology and Rural Sciences University of Colombo Weligatta-New Town ; Phone: +94 711050716 (26 phone numbers found); Email: gayathri@uciars.cmb.ac.lk (26 email addresses found); Published named responsibility: department
+Published postal address: Department of Agro-Technology Institute for Agro-Technology and Rural Sciences University of Colombo Weligatta-New Town ; Phone: +94 701256247 (26 phone numbers found); Email: Ilmi@uciars.cmb.ac.lk (26 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Department of Agro-Technology Institute for Agro-Technology and Rural Sciences University of Colombo Weligatta-New Town  |
-| reachable_contacts | ✅ | Phone: +94 711050716 (26 phone numbers found); Email: gayathri@uciars.cmb.ac.lk (26 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 701256247 (26 phone numbers found); Email: Ilmi@uciars.cmb.ac.lk (26 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

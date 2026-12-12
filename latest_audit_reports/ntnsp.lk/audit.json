@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "b3b7d7e5-1ce2-452f-baf3-ad7188e40b1e",
+  "audit_id": "ebdce6fd-d872-49e3-9781-7e7daebf30d1",
   "url": "https://ntnsp.lk/",
   "normalized_url": "https://ntnsp.lk/",
-  "started_at": "2026-12-11T18:25:14.381119+05:30",
-  "completed_at": "2026-12-11T18:26:35.566286+05:30",
+  "started_at": "2026-12-12T18:36:12.005739+05:30",
+  "completed_at": "2026-12-12T18:36:37.853304+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [522, 522, 522, 522]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,53 +26,2112 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-11T18:25:14.678285+05:30"
+      "observed_at": "2026-12-12T18:36:12.732073+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-11T18:25:14.678296+05:30"
+      "observed_at": "2026-12-12T18:36:12.732092+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-11T18:25:14.696838+05:30"
+      "observed_at": "2026-12-12T18:36:12.749511+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 522 at https://ntnsp.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://ntnsp.lk/",
       "source": "https://ntnsp.lk/",
-      "observed_at": "2026-12-11T18:26:35.566156+05:30"
+      "observed_at": "2026-12-12T18:36:37.355147+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 522 at https://ntnsp.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://ntnsp.lk/",
       "source": "http://ntnsp.lk/",
-      "observed_at": "2026-12-11T18:26:35.566171+05:30"
+      "observed_at": "2026-12-12T18:36:37.355169+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 522 at https://ntnsp.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://ntnsp.lk/",
       "source": "https://ntnsp.lk/",
-      "observed_at": "2026-12-11T18:26:35.566173+05:30"
+      "observed_at": "2026-12-12T18:36:37.355172+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 522 at https://ntnsp.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://ntnsp.lk/",
       "source": "http://ntnsp.lk/",
-      "observed_at": "2026-12-11T18:26:35.566175+05:30"
+      "observed_at": "2026-12-12T18:36:37.355174+05:30"
     },
     {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [522, 522, 522, 522]",
-      "observed_at": "2026-12-11T18:26:35.566183+05:30"
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://ntnsp.lk/contact",
+      "source": "https://ntnsp.lk/contact",
+      "observed_at": "2026-12-12T18:36:37.355176+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://ntnsp.lk/ceylon-grid",
+      "source": "https://ntnsp.lk/ceylon-grid",
+      "observed_at": "2026-12-12T18:36:37.355178+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://ntnsp.lk/team",
+      "source": "https://ntnsp.lk/team",
+      "observed_at": "2026-12-12T18:36:37.355180+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://ntnsp.lk/team/directors",
+      "source": "https://ntnsp.lk/team/directors",
+      "observed_at": "2026-12-12T18:36:37.355182+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://ntnsp.lk/investors",
+      "source": "https://ntnsp.lk/investors",
+      "observed_at": "2026-12-12T18:36:37.355184+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://ntnsp.lk/procurement/tender-notices",
+      "source": "https://ntnsp.lk/procurement/tender-notices",
+      "observed_at": "2026-12-12T18:36:37.355185+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://ntnsp.lk/procurement/tender-awards",
+      "source": "https://ntnsp.lk/procurement/tender-awards",
+      "observed_at": "2026-12-12T18:36:37.355187+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://ntnsp.lk/procurement/standard-specifications",
+      "source": "https://ntnsp.lk/procurement/standard-specifications",
+      "observed_at": "2026-12-12T18:36:37.355189+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://ntnsp.lk/careers",
+      "source": "https://ntnsp.lk/careers",
+      "observed_at": "2026-12-12T18:36:37.355190+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://ntnsp.lk/latest-news",
+      "source": "https://ntnsp.lk/latest-news",
+      "observed_at": "2026-12-12T18:36:37.355191+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://ntnsp.lk/",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2301677",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2301677"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2836052",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2836052"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2614468",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2614468"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2421245",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2421245"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2669738",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2669738"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2301273",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2301273"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2058898",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2058898"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2682449",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2682449"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-2388944",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "081-2388944"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2690393",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2690393"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2399895",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2399895"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2144988",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2144988"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 081-2085565",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "081-2085565"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2441935",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2441935"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2081461",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2081461"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2836051",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2836051"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2027277",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2027277"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2399896",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2399896"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2058143",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2058143"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2321597",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2321597"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2441556",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2441556"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2301661",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "011-2301661"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/contact",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/ceylon-grid",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/ceylon-grid",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/ceylon-grid",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/ceylon-grid",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/ceylon-grid",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/team",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/team",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/team",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/team",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/team",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0773308245 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0773308245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112614468",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112614468"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112144989 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112144989 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714298164",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714298164"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112081690 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112081690 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0634 011232",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0634 011232"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714172257",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714172257"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03 01124415",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "03 01124415"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112669823 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112669823 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07142",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07142"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714297748 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714297748 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07193",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07193"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112676307",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112676307"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07149",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07149"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112441935 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112441935 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112081461",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112081461"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 07168767",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "09 07168767"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150634",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150634"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0719348306",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0719348306"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0500 071411",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0500 071411"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0703601430",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0703601430"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112301275 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112301275 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112301679 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112301679 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150585",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150585"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714926000 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714926000 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714053935 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714053935 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713991727",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0713991727"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112301678 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112301678 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112399896 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112399896 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812353018 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0812353018 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112690393",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112690393"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0716876711",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0716876711"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0773308245",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0773308245"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 01123998",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "06 01123998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718731103",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0718731103"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714241629 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714241629 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714053935",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714053935"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0719318011",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0719318011"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112836051 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112836051 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07141",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07141"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0719318011 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0719318011 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713991727 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0713991727 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712309717 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0712309717 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2676307 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "011-2676307 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112144988 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112144988 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 08245 01123",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "08245 01123"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112399894 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112399894 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07143",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07143"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112380468 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112380468 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112301273 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112301273 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0703601430 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0703601430 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112690393 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112690393 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150634 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150634 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714115587",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714115587"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07036",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07036"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09. 07141155",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "09. 07141155"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712309746 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0712309746 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112320012 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112320012 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112395725 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112395725 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714123050",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714123050"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0719348306 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0719348306 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812388944 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0812388944 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112669738 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112669738 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714297725",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714297725"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112441556 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112441556 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150628 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150628 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112399894",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112399894"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714298164 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714298164 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112614469 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112614469 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112320012",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112320012"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112441935",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112441935"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 07140539",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "09 07140539"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0716876711 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0716876711 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812085565 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0812085565 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112327028 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112327028 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812388944",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0812388944"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112434017 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112434017 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150628",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150628"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714241629",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714241629"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07123",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07123"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150556 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150556 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112836053 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112836053 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718731103 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0718731103 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112682449 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112682449 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714115586",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714115586"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714553887",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714553887"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112301273",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112301273"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0812085565",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0812085565"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112395725",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112395725"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112441556",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112441556"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714297748",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714297748"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112081461 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112081461 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112836051",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112836051"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09746 01124",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "09746 01124"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112669738",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112669738"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714926000",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714926000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712309746",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0712309746"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112058143 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112058143 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112682449",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112682449"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150556",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150556"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112431440 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112431440 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112327028",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112327028"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2058083 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "011-2058083 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714172257 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714172257 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112614468 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112614468 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714150585 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714150585 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112445580 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112445580 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714362637",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714362637"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714362637 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714362637 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112690394 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112690394 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714115586 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714115586 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112301679",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112301679"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714123050 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714123050 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112434017",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112434017"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 07123097",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "09 07123097"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07733",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07733"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 01430 01123",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "01430 01123"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112144988",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112144988"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714297725 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714297725 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00200. 07187",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "00200. 07187"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714115587 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714115587 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112058143",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0112058143"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714553887 ",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0714553887 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712309717",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "0712309717"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: { margin-top: auto; background: #f8fafc; border-radius: 10px; padding: 10px 14px; font-size: 0.82rem; color: #64748b; li",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "{ margin-top: auto; background: #f8fafc; border-radius: 10px; padding: 10px 14px; font-size: 0.82rem; color: #64748b; li"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/team/directors",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/investors",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/investors",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/investors",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/investors",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/investors",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/procurement/tender-notices",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/procurement/tender-notices",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/procurement/tender-notices",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/procurement/tender-notices",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/procurement/tender-notices",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/procurement/tender-awards",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/procurement/tender-awards",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/procurement/tender-awards",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/procurement/tender-awards",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/procurement/tender-awards",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/procurement/standard-specifications",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/procurement/standard-specifications",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/procurement/standard-specifications",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/procurement/standard-specifications",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/procurement/standard-specifications",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/careers",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/careers",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/careers",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/careers",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/careers",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2421245 ",
+      "source": "https://ntnsp.lk/latest-news",
+      "data": {
+        "value": "+94 11 2421245 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2454479 ",
+      "source": "https://ntnsp.lk/latest-news",
+      "data": {
+        "value": "+94 11 2454479 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112147202",
+      "source": "https://ntnsp.lk/latest-news",
+      "data": {
+        "value": "+94112147202"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka",
+      "source": "https://ntnsp.lk/latest-news",
+      "data": {
+        "value": "excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://ntnsp.lk/latest-news",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://ntnsp.lk/latest-news",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 11127 visible characters across 14 pages",
+      "source": "https://ntnsp.lk/"
     }
   ],
   "observations": [
@@ -93,46 +2161,221 @@
     },
     {
       "url": "https://ntnsp.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://ntnsp.lk/",
       "redirects": [],
-      "elapsed_ms": 19541,
-      "content_type": null,
+      "elapsed_ms": 1965,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://ntnsp.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://ntnsp.lk/",
       "redirects": [
         "https://ntnsp.lk/"
       ],
-      "elapsed_ms": 19886,
-      "content_type": null,
+      "elapsed_ms": 2053,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://ntnsp.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://ntnsp.lk/",
       "redirects": [],
-      "elapsed_ms": 19552,
-      "content_type": null,
+      "elapsed_ms": 1961,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://ntnsp.lk/",
-      "status_code": 522,
+      "status_code": 200,
       "final_url": "https://ntnsp.lk/",
       "redirects": [
         "https://ntnsp.lk/"
       ],
-      "elapsed_ms": 19874,
-      "content_type": null,
+      "elapsed_ms": 1202,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/contact",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/contact",
+      "redirects": [],
+      "elapsed_ms": 1940,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/ceylon-grid",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/ceylon-grid",
+      "redirects": [],
+      "elapsed_ms": 1633,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/team",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/team",
+      "redirects": [],
+      "elapsed_ms": 1123,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/team/directors",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/team/directors",
+      "redirects": [],
+      "elapsed_ms": 1109,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/investors",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/investors",
+      "redirects": [],
+      "elapsed_ms": 1927,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/procurement/tender-notices",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/procurement/tender-notices",
+      "redirects": [],
+      "elapsed_ms": 1958,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/procurement/tender-awards",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/procurement/tender-awards",
+      "redirects": [],
+      "elapsed_ms": 1750,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/procurement/standard-specifications",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/procurement/standard-specifications",
+      "redirects": [],
+      "elapsed_ms": 886,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/careers",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/careers",
+      "redirects": [],
+      "elapsed_ms": 1119,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://ntnsp.lk/latest-news",
+      "status_code": 200,
+      "final_url": "https://ntnsp.lk/latest-news",
+      "redirects": [],
+      "elapsed_ms": 1762,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://ntnsp.lk/",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-01-f4f61312d3f5.html",
+      "sha256": "f4f61312d3f5698eacf7ea10b0a790d7d50cecd8ef785421406cbc9f18512457",
+      "bytes": 172264
+    },
+    {
+      "url": "https://ntnsp.lk/",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-02-cce2e8e7be2f.html",
+      "sha256": "cce2e8e7be2fd9f9ba5f96e617513fdec42c964f2dbba3f1d0656a6d4f92bd5c",
+      "bytes": 172264
+    },
+    {
+      "url": "https://ntnsp.lk/",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-03-0675cbf5aaeb.html",
+      "sha256": "0675cbf5aaeb9ffdbde5847635a80d8eea37b81d9e8a7fcc033f1f8ac15bafbb",
+      "bytes": 172264
+    },
+    {
+      "url": "https://ntnsp.lk/",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-04-000d092a4ffc.html",
+      "sha256": "000d092a4ffcd717339cd648dccbb5dbdca3efa6d7f389ad59328bce9e719363",
+      "bytes": 172264
+    },
+    {
+      "url": "https://ntnsp.lk/contact",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-05-9f2f67a524c6.html",
+      "sha256": "9f2f67a524c6a79a42263be7aaf31bf269e2ac3d4d75851c63faa0722df1f9bc",
+      "bytes": 114116
+    },
+    {
+      "url": "https://ntnsp.lk/ceylon-grid",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-06-10a67d51d407.html",
+      "sha256": "10a67d51d4071bb36be2c795e102fe29be55b5533062e478a698ca76dd382319",
+      "bytes": 92397
+    },
+    {
+      "url": "https://ntnsp.lk/team",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-07-5d6944ee1e83.html",
+      "sha256": "5d6944ee1e833af570826a95bb0225ec67154604ad33c64ec74eaebacfaa3ce1",
+      "bytes": 108314
+    },
+    {
+      "url": "https://ntnsp.lk/team/directors",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-08-1a166e369b8a.html",
+      "sha256": "1a166e369b8aaeaa25336dd5318ea7c1afc8667dd5a588e583f73aade165cb95",
+      "bytes": 263613
+    },
+    {
+      "url": "https://ntnsp.lk/investors",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-09-4f85ff2ed6e2.html",
+      "sha256": "4f85ff2ed6e2ce3715ecfdb1f97150623bbbaec9e70162d634d8087f4b24c4f4",
+      "bytes": 105960
+    },
+    {
+      "url": "https://ntnsp.lk/procurement/tender-notices",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-10-84f2458059ad.html",
+      "sha256": "84f2458059ad9bc594bc8b0805ae3197e40881aface391db41ede8714ca729bd",
+      "bytes": 173143
+    },
+    {
+      "url": "https://ntnsp.lk/procurement/tender-awards",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-11-2b4d6ebb2b8c.html",
+      "sha256": "2b4d6ebb2b8c83f7f786a7df9afc7ebb1775f6e5155265b31967c5bf02f46059",
+      "bytes": 93130
+    },
+    {
+      "url": "https://ntnsp.lk/procurement/standard-specifications",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-12-9d6769136139.html",
+      "sha256": "9d6769136139258268b203e422b79f3c04ce47fb461eb9ee39f3fe650bf8d2b3",
+      "bytes": 83698
+    },
+    {
+      "url": "https://ntnsp.lk/careers",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-13-3ed5596ea7bb.html",
+      "sha256": "3ed5596ea7bbbc0514779147d6c5d58fd7463065eccdd6da60d0f967c2b35513",
+      "bytes": 101341
+    },
+    {
+      "url": "https://ntnsp.lk/latest-news",
+      "path": "audit.output/ntnsp.lk/20261212.1836/snapshots/page-14-17bfa8db22c3.html",
+      "sha256": "17bfa8db22c389314486ffe8d4dcbc11136e6fe53054d902d970acad0afe1286",
+      "bytes": 72917
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -146,8 +2389,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [522, 522, 522, 522]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -159,44 +2402,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [522, 522, 522, 522]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -216,9 +2459,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: excellence. No. 50, Sri Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -246,7 +2508,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "52.154.133.17",
+    "egress_ip": "20.161.47.107",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
