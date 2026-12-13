@@ -1,8 +1,8 @@
 # Website Audit: https://www.natlib.lk/
 
-- Completed: 2026-12-12 18:23
+- Completed: 2026-12-13 16:14
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.47.107 (US, github-actions)
+- Vantage: 172.200.223.114 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: & Documentation Services Board, No 14, Independence Avenue, Colombo 07, Sri Lanka; Phone: +94 11 2698847 (28 phone numbers found); Email: info@mail.natlib.lk (21 email addresses found); Published named responsibility: director
+Published postal address: & Documentation Services Board, No 14, Independence Avenue, Colombo 07, Sri Lanka; Phone: +94 11 2698847 (28 phone numbers found); Email: editornlr@mail.natlib.lk (21 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: & Documentation Services Board, No 14, Independence Avenue, Colombo 07, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 11 2698847 (28 phone numbers found); Email: info@mail.natlib.lk (21 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 2698847 (28 phone numbers found); Email: editornlr@mail.natlib.lk (21 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

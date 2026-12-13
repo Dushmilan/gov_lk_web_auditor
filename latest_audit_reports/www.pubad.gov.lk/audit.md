@@ -1,8 +1,8 @@
 # Website Audit: https://www.pubad.gov.lk/
 
-- Completed: 2026-12-12 19:19
+- Completed: 2026-12-13 17:13
 - Overall result: ⚫ Level 0
-- Vantage: 20.161.47.107 (US, github-actions)
+- Vantage: 172.200.223.114 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: https://idb.gov.lk/
 
-- Completed: 2026-12-12 18:54
+- Completed: 2026-12-13 16:47
 - Overall result: 🔴 Level 1
-- Vantage: 20.161.47.107 (US, github-actions)
+- Vantage: 172.200.223.114 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 011 2 624 846- (19 phone numbers found); Email: info@idb.gov.lk (14 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011 2 605 394 (19 phone numbers found); Email: info@idb.gov.lk (14 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

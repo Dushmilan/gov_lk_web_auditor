@@ -1,8 +1,8 @@
 # Website Audit: https://documents.gov.lk/
 
-- Completed: 2026-12-12 18:51
+- Completed: 2026-12-13 16:45
 - Overall result: ⚫ Level 0
-- Vantage: 20.161.47.107 (US, github-actions)
+- Vantage: 172.200.223.114 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200
+Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 142 visible characters across 4 pages; below substance threshold 200; timed out; timed out
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -26,8 +26,8 @@ Insufficient substantive page content: Only 142 visible characters across 4 page
 | http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
-| tls_not_expired | ✅ | TLS certificate valid |
-| tls_hostname_matches | ✅ | TLS certificate valid |
+| tls_not_expired | ❓ | timed out |
+| tls_hostname_matches | ❓ | timed out |
 
 ## 🟠 Level 2: ❓
 

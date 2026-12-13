@@ -1,8 +1,8 @@
 # Website Audit: https://itn.lk/
 
-- Completed: 2026-12-12 18:52
+- Completed: 2026-12-13 16:45
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.47.107 (US, github-actions)
+- Vantage: 172.200.223.114 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ❓ | No passing fees and payment evidence found |
 | legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ✅ | Published processing time: 6 hours |
+| processing_time | ✅ | Published processing time: 17 hours |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

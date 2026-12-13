@@ -1,8 +1,8 @@
 # Website Audit: https://etfb.lk/
 
-- Completed: 2026-12-12 18:42
+- Completed: 2026-12-13 16:34
 - Overall result: 🟠 Level 2
-- Vantage: 20.161.47.107 (US, github-actions)
+- Vantage: 172.200.223.114 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 22nd Floor, “Mehewara Piyasa”, Narahenpita, Colombo 05, Sri Lanka Telephone: +94 71 141 8071 WhatsApp: +94 71 141 8071 E; Phone: +94-11-7747200 (167 phone numbers found); Email: rojaff@etfb.lk (68 email addresses found); Published named responsibility: director
+Published postal address: 22nd Floor, “Mehewara Piyasa”, Narahenpita, Colombo 05, Sri Lanka Telephone: +94 71 141 8071 WhatsApp: +94 71 141 8071 E; Phone: 0-12.8 6.4-12.8 1 (167 phone numbers found); Email: chairman@etfb.lk (68 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 22nd Floor, “Mehewara Piyasa”, Narahenpita, Colombo 05, Sri Lanka Telephone: +94 71 141 8071 WhatsApp: +94 71 141 8071 E |
-| reachable_contacts | ✅ | Phone: +94-11-7747200 (167 phone numbers found); Email: rojaff@etfb.lk (68 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0-12.8 6.4-12.8 1 (167 phone numbers found); Email: chairman@etfb.lk (68 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
