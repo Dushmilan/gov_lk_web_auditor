@@ -1,8 +1,8 @@
 # Website Audit: https://www.mlfe.gov.lk/
 
-- Completed: 2026-12-13 17:09
+- Completed: 2026-12-14 17:49
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.223.114 (US, github-actions)
+- Vantage: 20.165.109.2 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

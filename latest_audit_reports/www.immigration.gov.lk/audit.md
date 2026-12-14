@@ -1,8 +1,8 @@
 # Website Audit: https://www.immigration.gov.lk/
 
-- Completed: 2026-12-13 16:59
+- Completed: 2026-12-14 17:45
 - Overall result: 🔴 Level 1
-- Vantage: 172.200.223.114 (US, github-actions)
+- Vantage: 20.165.109.2 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 112 101 500 (8 phone numbers found); Email: ccom@immigration.gov.lk (9 email addresses found) |
+| reachable_contacts | ✅ | Phone: 04 03 2026 - 12 (10 phone numbers found); Email: ccom@immigration.gov.lk (8 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

@@ -1,24 +1,21 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "66126b42-4df5-456e-a963-195bfc309233",
+  "audit_id": "394734c3-e799-470e-8120-d9e3066eaf7b",
   "url": "https://archives.gov.lk/",
   "normalized_url": "https://archives.gov.lk/",
-  "started_at": "2026-12-13T16:10:39.720171+05:30",
-  "completed_at": "2026-12-13T16:10:54.328696+05:30",
+  "started_at": "2026-12-14T16:54:20.305658+05:30",
+  "completed_at": "2026-12-14T16:56:27.981506+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete"
     ]
   },
   "evidence": [
@@ -26,121 +23,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-13T16:10:40.509152+05:30"
+      "observed_at": "2026-12-14T16:54:21.344867+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-13T16:10:40.509171+05:30"
+      "observed_at": "2026-12-14T16:54:21.344889+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-13T16:10:41.754260+05:30"
+      "observed_at": "2026-12-14T16:54:22.562308+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://archives.gov.lk/",
+      "status": "error",
+      "detail": "Probe 1: The read operation timed out",
       "source": "https://archives.gov.lk/",
-      "observed_at": "2026-12-13T16:10:54.004759+05:30"
+      "observed_at": "2026-12-14T16:56:27.981358+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://archives.gov.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://archives.gov.lk/",
-      "observed_at": "2026-12-13T16:10:54.004779+05:30"
+      "observed_at": "2026-12-14T16:56:27.981383+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://archives.gov.lk/",
+      "status": "error",
+      "detail": "Probe 3: The read operation timed out",
       "source": "https://archives.gov.lk/",
-      "observed_at": "2026-12-13T16:10:54.004782+05:30"
+      "observed_at": "2026-12-14T16:56:27.981386+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://archives.gov.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://archives.gov.lk/",
-      "observed_at": "2026-12-13T16:10:54.004784+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://archives.gov.lk/index.php",
-      "source": "https://archives.gov.lk/index.php",
-      "observed_at": "2026-12-13T16:10:54.004787+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at http://archives.gov.lk/index.php",
-      "source": "http://archives.gov.lk/index.php",
-      "observed_at": "2026-12-13T16:10:54.004790+05:30"
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://archives.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "http://archives.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://archives.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "http://archives.gov.lk/",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "https://archives.gov.lk/index.php",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: department",
-      "source": "http://archives.gov.lk/index.php",
-      "data": {
-        "value": "department"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 399 visible characters across 6 pages",
-      "source": "https://archives.gov.lk/"
+      "observed_at": "2026-12-14T16:56:27.981387+05:30"
     }
   ],
   "observations": [
@@ -167,97 +90,42 @@
     },
     {
       "url": "https://archives.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://archives.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 2771,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "The read operation timed out"
     },
     {
       "url": "http://archives.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://archives.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1813,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://archives.gov.lk/",
-      "status_code": 200,
-      "final_url": "https://archives.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1264,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "The read operation timed out"
     },
     {
       "url": "http://archives.gov.lk/",
-      "status_code": 200,
-      "final_url": "http://archives.gov.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1808,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "https://archives.gov.lk/index.php",
-      "status_code": 200,
-      "final_url": "https://archives.gov.lk/index.php",
-      "redirects": [],
-      "elapsed_ms": 1251,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
-    },
-    {
-      "url": "http://archives.gov.lk/index.php",
-      "status_code": 200,
-      "final_url": "http://archives.gov.lk/index.php",
-      "redirects": [],
-      "elapsed_ms": 1795,
-      "content_type": "text/html; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://archives.gov.lk/",
-      "path": "audit.output/archives.gov.lk/20261213.1610/snapshots/page-01-94ebe1e8d734.html",
-      "sha256": "94ebe1e8d7342c9507a543f5a55e9a72704058ef036ca923c4027a5ec1e14fb7",
-      "bytes": 106027
-    },
-    {
-      "url": "http://archives.gov.lk/",
-      "path": "audit.output/archives.gov.lk/20261213.1610/snapshots/page-02-94ebe1e8d734.html",
-      "sha256": "94ebe1e8d7342c9507a543f5a55e9a72704058ef036ca923c4027a5ec1e14fb7",
-      "bytes": 106027
-    },
-    {
-      "url": "https://archives.gov.lk/",
-      "path": "audit.output/archives.gov.lk/20261213.1610/snapshots/page-03-94ebe1e8d734.html",
-      "sha256": "94ebe1e8d7342c9507a543f5a55e9a72704058ef036ca923c4027a5ec1e14fb7",
-      "bytes": 106027
-    },
-    {
-      "url": "http://archives.gov.lk/",
-      "path": "audit.output/archives.gov.lk/20261213.1610/snapshots/page-04-94ebe1e8d734.html",
-      "sha256": "94ebe1e8d7342c9507a543f5a55e9a72704058ef036ca923c4027a5ec1e14fb7",
-      "bytes": 106027
-    },
-    {
-      "url": "https://archives.gov.lk/index.php",
-      "path": "audit.output/archives.gov.lk/20261213.1610/snapshots/page-05-dd74c44bb968.html",
-      "sha256": "dd74c44bb96840096b661806bb317fe2716b344971477f187fb65aaa41b56e11",
-      "bytes": 106045
-    },
-    {
-      "url": "http://archives.gov.lk/index.php",
-      "path": "audit.output/archives.gov.lk/20261213.1610/snapshots/page-06-dd74c44bb968.html",
-      "sha256": "dd74c44bb96840096b661806bb317fe2716b344971477f187fb65aaa41b56e11",
-      "bytes": 106045
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -271,8 +139,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete",
       "executed": true,
       "checks": [
         {
@@ -284,44 +152,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
@@ -341,28 +209,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found; No phone or email evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No phone or email evidence found"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: department"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -390,7 +239,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "172.200.223.114",
+    "egress_ip": "20.165.109.2",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

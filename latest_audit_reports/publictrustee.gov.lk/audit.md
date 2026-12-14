@@ -1,8 +1,8 @@
 # Website Audit: https://publictrustee.gov.lk/
 
-- Completed: 2026-12-13 16:12
+- Completed: 2026-12-14 16:55
 - Overall result: 🟠 Level 2
-- Vantage: 172.200.223.114 (US, github-actions)
+- Vantage: 20.165.109.2 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 02, Bullers Lane, Colombo 07 Sri Lanka; Phone: +94 112 581 690 (2340 phone numbers found); Email: publictrusteesl@gmail.com (2 email addresses found); Published named responsibility: division
+Published postal address: 02, Bullers Lane, Colombo 07 Sri Lanka; Phone: +94 112 581 690 (12 phone numbers found); Email: publictrustee@publictrustee.gov.lk (3 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 02, Bullers Lane, Colombo 07 Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 112 581 690 (2340 phone numbers found); Email: publictrusteesl@gmail.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 112 581 690 (12 phone numbers found); Email: publictrustee@publictrustee.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❌
@@ -51,8 +51,8 @@ Published published update date: 2021-05-18
 | --- | --- | --- |
 | eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
 | required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ❓ | No passing fees and payment evidence found |
-| legal_basis | ❓ | No passing legal basis evidence found |
+| fees_and_payment | ✅ | Published fees and payment: rs, |
+| legal_basis | ✅ | Published legal basis: gazette |
 | processing_time | ❓ | No passing processing time evidence found |
-| downloadable_form | ❓ | No passing downloadable form evidence found |
+| downloadable_form | ✅ | Published downloadable form: https://publictrustee.gov.lk/wp-content/uploads/2024/06/Application-for-Bursary.pdf |
 | published_update_date | ❌ | Published published update date: 2021-05-18 |
