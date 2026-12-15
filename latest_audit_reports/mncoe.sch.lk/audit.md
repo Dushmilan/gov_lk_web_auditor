@@ -1,8 +1,8 @@
 # Website Audit: https://mncoe.sch.lk/index.htm
 
-- Completed: 2026-12-14 17:08
+- Completed: 2026-12-15 23:15
 - Overall result: ⚫ Level 0
-- Vantage: 20.165.109.2 (US, github-actions)
+- Vantage: 134.33.81.179 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Detected generic hosting marker: under construction; Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired
+Detected generic hosting marker: under construction; Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,8 +23,8 @@ Detected generic hosting marker: under construction; Probe 1: [SSL: CERTIFICATE_
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ❌ | Detected generic hosting marker: under construction |
-| http_available | ❓ | An HTTP probe was transient |
+| http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ❌ | Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) |
-| tls_not_expired | ❌ | TLS certificate has expired |
-| tls_hostname_matches | ❓ | TLS hostname check did not run |
+| tls_not_expired | ❓ | timed out |
+| tls_hostname_matches | ❓ | timed out |

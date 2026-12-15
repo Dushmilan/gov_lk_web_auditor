@@ -1,8 +1,8 @@
 # Website Audit: https://defencesc.lk/
 
-- Completed: 2026-12-14 16:57
+- Completed: 2026-12-15 23:00
 - Overall result: ⚫ Level 0
-- Vantage: 20.165.109.2 (US, github-actions)
+- Vantage: 134.33.81.179 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,8 +1,8 @@
 # Website Audit: https://elections.gov.lk/
 
-- Completed: 2026-12-14 17:55
+- Completed: 2026-12-16 00:07
 - Overall result: 🔴 Level 1
-- Vantage: 20.165.109.2 (US, github-actions)
+- Vantage: 134.33.81.179 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

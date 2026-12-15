@@ -1,8 +1,8 @@
 # Website Audit: https://www.agrarian.lk/
 
-- Completed: 2026-12-14 16:50
+- Completed: 2026-12-15 22:53
 - Overall result: 🔴 Level 1
-- Vantage: 20.165.109.2 (US, github-actions)
+- Vantage: 134.33.81.179 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

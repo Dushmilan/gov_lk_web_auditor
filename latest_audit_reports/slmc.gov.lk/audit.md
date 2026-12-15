@@ -1,8 +1,8 @@
 # Website Audit: https://slmc.gov.lk/
 
-- Completed: 2026-12-14 17:26
+- Completed: 2026-12-15 23:37
 - Overall result: 🟠 Level 2
-- Vantage: 20.165.109.2 (US, github-actions)
+- Vantage: 134.33.81.179 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Instructions for Photograph Contact 31, Norris Canal Road, Colombo 10, Sri Lanka; Phone: +94112693218 (7 phone numbers found); Email: da@slmc.gov.lk (3 email addresses found); Published named responsibility: department
+Published postal address: Instructions for Photograph Contact 31, Norris Canal Road, Colombo 10, Sri Lanka; Phone: +94717412222 (7 phone numbers found); Email: da@slmc.gov.lk (3 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Instructions for Photograph Contact 31, Norris Canal Road, Colombo 10, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94112693218 (7 phone numbers found); Email: da@slmc.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94717412222 (7 phone numbers found); Email: da@slmc.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-riyadh.gov.lk/
 
-- Completed: 2026-12-14 17:22
+- Completed: 2026-12-15 23:33
 - Overall result: 🟠 Level 2
-- Vantage: 20.165.109.2 (US, github-actions)
+- Vantage: 134.33.81.179 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment We serve the large Sri Lankan community in Saudi Arabia through co; Phone: +966115189333 (16 phone numbers found); Email: john@example.com (7 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment We serve the large Sri Lankan community in Saudi Arabia through co; Phone: 0772820333 (16 phone numbers found); Email: slemb.riyadh@mfa.gov.lk (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment We serve the large Sri Lankan community in Saudi Arabia through co |
-| reachable_contacts | ✅ | Phone: +966115189333 (16 phone numbers found); Email: john@example.com (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0772820333 (16 phone numbers found); Email: slemb.riyadh@mfa.gov.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 08 December 2026 |
+| published_update_date | ✅ | Published published update date: 2 December 2026 |
