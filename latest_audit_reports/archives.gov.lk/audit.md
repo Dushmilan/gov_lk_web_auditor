@@ -1,8 +1,8 @@
 # Website Audit: https://archives.gov.lk/
 
-- Completed: 2026-12-15 22:58
+- Completed: 2026-12-16 16:02
 - Overall result: 🔴 Level 1
-- Vantage: 134.33.81.179 (US, github-actions)
+- Vantage: 3.41.210.138 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

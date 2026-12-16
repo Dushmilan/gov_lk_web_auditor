@@ -1,8 +1,8 @@
 # Website Audit: https://www.rrisl.gov.lk/
 
-- Completed: 2026-12-15 23:44
+- Completed: 2026-12-16 16:40
 - Overall result: 🟠 Level 2
-- Vantage: 134.33.81.179 (US, github-actions)
+- Vantage: 3.41.210.138 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Submit Submit Quick Links Action Plan Human Resource Development Plan Annual Reports Annual Reviews Board of Management ; Phone: 0 0 1 .709-1.528 (134 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found); Published named responsibility: director
+Published postal address: Submit Submit Quick Links Action Plan Human Resource Development Plan Annual Reports Annual Reviews Board of Management ; Phone: 0 0 1 .709-1.528 (137 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Submit Submit Quick Links Action Plan Human Resource Development Plan Annual Reports Annual Reviews Board of Management  |
-| reachable_contacts | ✅ | Phone: 0 0 1 .709-1.528 (134 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 0 1 .709-1.528 (137 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌

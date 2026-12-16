@@ -1,8 +1,8 @@
 # Website Audit: https://www.bankofceylon.co.uk/
 
-- Completed: 2026-12-15 23:18
+- Completed: 2026-12-16 16:18
 - Overall result: 🟠 Level 2
-- Vantage: 134.33.81.179 (US, github-actions)
+- Vantage: 3.41.210.138 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,26 +33,26 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: and Head Office: 1 Devonshire Square, London EC2M 4WD Our Products Deposits Treasury Trade Services Loan & Advances Mone; Phone: +442073771888 (5 phone numbers found); Email: info@bankofceylon.co.uk (3 email addresses found); Published named responsibility: department
+Published postal address: and Head Office: 1 Devonshire Square, London EC2M 4WD Our Products Deposits Treasury Trade Services Loan & Advances Mone; Phone: +447350840624 (5 phone numbers found); Email: info@bankofceylon.co.uk (3 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: and Head Office: 1 Devonshire Square, London EC2M 4WD Our Products Deposits Treasury Trade Services Loan & Advances Mone |
-| reachable_contacts | ✅ | Phone: +442073771888 (5 phone numbers found); Email: info@bankofceylon.co.uk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +447350840624 (5 phone numbers found); Email: info@bankofceylon.co.uk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found
+No passing required documents evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
+| eligibility_criteria | ✅ | Published eligibility criteria: eligibility |
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ✅ | Published fees and payment: No fee |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ❓ | No passing processing time evidence found |
-| downloadable_form | ❓ | No passing downloadable form evidence found |
+| processing_time | ✅ | Published processing time: 3 months |
+| downloadable_form | ✅ | Published downloadable form: https://bankofceylon.co.uk/downloads/ACCOUNT%20OPENING%20APPLICATION%20(Junior%20Saver)_Fillable.pdf |
 | published_update_date | ❓ | No passing published update date evidence found |

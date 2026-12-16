@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "7cb6ac08-215a-4235-aaca-12ea89e78e68",
+  "audit_id": "4c32a0ed-fa37-42b1-8379-d8e7c5f784dd",
   "url": "https://www.boc.lk/",
   "normalized_url": "https://www.boc.lk/",
-  "started_at": "2026-12-15T23:17:12.112665+05:30",
-  "completed_at": "2026-12-15T23:17:27.598594+05:30",
+  "started_at": "2026-12-16T16:17:46.706656+05:30",
+  "completed_at": "2026-12-16T16:18:21.775678+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [403, 403, 403, 403]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,69 +26,1546 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-15T23:17:12.964243+05:30"
+      "observed_at": "2026-12-16T16:17:57.047232+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-15T23:17:12.964262+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-16T16:17:57.047262+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-15T23:17:13.290684+05:30"
+      "observed_at": "2026-12-16T16:17:57.055988+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 403 at https://www.boc.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.boc.lk/",
       "source": "https://www.boc.lk/",
-      "observed_at": "2026-12-15T23:17:27.594757+05:30"
+      "observed_at": "2026-12-16T16:18:21.015524+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 403 at https://www.boc.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.boc.lk/",
       "source": "http://www.boc.lk/",
-      "observed_at": "2026-12-15T23:17:27.594772+05:30"
+      "observed_at": "2026-12-16T16:18:21.015547+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 403 at https://www.boc.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.boc.lk/",
       "source": "https://www.boc.lk/",
-      "observed_at": "2026-12-15T23:17:27.594776+05:30"
+      "observed_at": "2026-12-16T16:18:21.015550+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 403 at https://www.boc.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.boc.lk/",
       "source": "http://www.boc.lk/",
-      "observed_at": "2026-12-15T23:17:27.594779+05:30"
+      "observed_at": "2026-12-16T16:18:21.015553+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.boc.lk/contact",
+      "source": "https://www.boc.lk/contact",
+      "observed_at": "2026-12-16T16:18:21.015555+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.boc.lk/personal-banking/other-services",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "observed_at": "2026-12-16T16:18:21.015557+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "observed_at": "2026-12-16T16:18:21.015559+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "observed_at": "2026-12-16T16:18:21.015561+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "observed_at": "2026-12-16T16:18:21.015563+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "observed_at": "2026-12-16T16:18:21.015565+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "observed_at": "2026-12-16T16:18:21.015567+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "observed_at": "2026-12-16T16:18:21.015569+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.boc.lk/personal-banking/other-services/special-1",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "observed_at": "2026-12-16T16:18:21.015570+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "observed_at": "2026-12-16T16:18:21.015572+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00 12 18 24 30 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "00 12 18 24 30 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 0",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "Rs. 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00 12 18 24 30 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "00 12 18 24 30 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 0",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "Rs. 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00 12 18 24 30 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "00 12 18 24 30 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 0",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "Rs. 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 00 12 18 24 30 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "00 12 18 24 30 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 0",
+      "source": "https://www.boc.lk/",
+      "data": {
+        "value": "Rs. 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2338749",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "011-2338749"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4750",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 220 4750"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 5814",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 243 5814"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2338750 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "011-2338750 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112338741",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94112338741"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 233 8741 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 233 8741 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 232 1160 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 232 1160 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 220 4444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112446811",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94112446811"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 6790 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 244 6790 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2204928 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "011-2204928 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 4444 (",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "011 220 4444 ("
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112321160",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94112321160"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112338755",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94112338755"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4750 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 220 4750 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 5815 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 243 5815 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112446790",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94112446790"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 1975",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2204922 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "011-2204922 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 243 5814 ",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "+94 11 243 5814 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cmisa@boc.lk",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "cmisa@boc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: bocexmgt@boc.lk",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "bocexmgt@boc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@boc.lk",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "info@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No. 1, BOC Square, Bank of Ceylon Mawatha, Colombo 1, Sri Lanka",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "No. 1, BOC Square, Bank of Ceylon Mawatha, Colombo 1, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 600 Days",
+      "source": "https://www.boc.lk/contact",
+      "data": {
+        "value": "600 Days"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 066 9333 ",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "071 066 9333 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 031 3616 ",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "071 031 3616 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5621 ",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "011 220 5621 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5610",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "011 220 5610"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2204444 ",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "+94 11 2204444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5610 ",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "011 220 5610 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5621",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "011 220 5621"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 1975",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "1975"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: gazette",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "gazette"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2204444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "+94 11 2204444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "1975"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2204444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "+94 11 2204444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "1975"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 1,000",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "data": {
+        "value": "Rs. 1,000"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2204444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "+94 11 2204444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444. ",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "+94 11 220 4444. "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "1975"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112205030",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "0112205030"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5033 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5033 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5030 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5030 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2204444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "+94 11 2204444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5035",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5035"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112205039",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "0112205039"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5033",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5033"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5038",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5038"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5031",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5031"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5014",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5014"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 220 5014 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "011 220 5014 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "1975"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ibu@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "ibu@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 066 9333 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "071 066 9333 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 031 3616 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "071 031 3616 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 066 9333 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "071 066 9333 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 031 3616 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "071 031 3616 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +1975",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "+1975"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 220 4444 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "+94 11 220 4444 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 066 9333 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "071 066 9333 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112204444",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "+94112204444"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071 031 3616 ",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "071 031 3616 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: boc@boc.lk",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "boc@boc.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "data": {
+        "value": "division"
+      }
     },
     {
       "check": "page_text",
       "status": "pass",
-      "detail": "Substantive page content: 553 visible characters across 4 pages",
+      "detail": "Substantive page content: 16881 visible characters across 14 pages",
       "source": "https://www.boc.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [403, 403, 403, 403]",
-      "observed_at": "2026-12-15T23:17:27.597993+05:30"
     }
   ],
   "observations": [
     {
       "host": "www.boc.lk",
       "addresses": [
-        "65.8.20.122",
-        "65.8.20.25",
-        "65.8.20.59",
-        "65.8.20.97"
+        "3.171.85.107",
+        "3.171.85.126",
+        "3.171.85.69",
+        "3.171.85.98"
       ],
       "status": "resolved",
       "detail": "Public DNS resolved"
@@ -88,7 +1574,7 @@
       "domain": "boc.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "www.boc.lk",
@@ -99,69 +1585,219 @@
     },
     {
       "url": "https://www.boc.lk/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://www.boc.lk/",
       "redirects": [],
-      "elapsed_ms": 455,
-      "content_type": "text/html",
+      "elapsed_ms": 1764,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.boc.lk/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://www.boc.lk/",
       "redirects": [
         "https://www.boc.lk/"
       ],
-      "elapsed_ms": 820,
-      "content_type": "text/html",
+      "elapsed_ms": 2027,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://www.boc.lk/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://www.boc.lk/",
       "redirects": [],
-      "elapsed_ms": 4150,
-      "content_type": "text/html",
+      "elapsed_ms": 1795,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.boc.lk/",
-      "status_code": 403,
+      "status_code": 200,
       "final_url": "https://www.boc.lk/",
       "redirects": [
         "https://www.boc.lk/"
       ],
-      "elapsed_ms": 820,
-      "content_type": "text/html",
+      "elapsed_ms": 1848,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/contact",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/contact",
+      "redirects": [],
+      "elapsed_ms": 1729,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services",
+      "redirects": [],
+      "elapsed_ms": 1697,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "redirects": [],
+      "elapsed_ms": 1621,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "redirects": [],
+      "elapsed_ms": 636,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "redirects": [],
+      "elapsed_ms": 751,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "redirects": [],
+      "elapsed_ms": 617,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "redirects": [],
+      "elapsed_ms": 1654,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "redirects": [],
+      "elapsed_ms": 560,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "redirects": [],
+      "elapsed_ms": 1750,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "status_code": 200,
+      "final_url": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "redirects": [],
+      "elapsed_ms": 1834,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://www.boc.lk/",
-      "path": "audit.output/www.boc.lk/20261215.2317/snapshots/page-01-98e5d103ae3c.html",
-      "sha256": "98e5d103ae3c2d2a2743e1f65cb5025a5e2dd6b5c0b735ac618c8ca85487da15",
-      "bytes": 919
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-01-a68f6c199c43.html",
+      "sha256": "a68f6c199c430751b1f33e6318f4036935802312817f0b9b3e4222a8072131cb",
+      "bytes": 297345
     },
     {
       "url": "https://www.boc.lk/",
-      "path": "audit.output/www.boc.lk/20261215.2317/snapshots/page-02-215612bba5c8.html",
-      "sha256": "215612bba5c8946f77664b09c4504056fd58d74eb9852d0711bba3c3fd306ef3",
-      "bytes": 919
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-02-6fa66f04a95f.html",
+      "sha256": "6fa66f04a95fd488be032bcf233fc464d3486018e22ab67b8a5d675cf7c54874",
+      "bytes": 297345
     },
     {
       "url": "https://www.boc.lk/",
-      "path": "audit.output/www.boc.lk/20261215.2317/snapshots/page-03-37ab9a8bd225.html",
-      "sha256": "37ab9a8bd225e9394213258d0085fcb274ed4bf0468d4bf805e7b86f33c207d7",
-      "bytes": 919
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-03-5361dbaa6016.html",
+      "sha256": "5361dbaa6016416c316420ac1bf5767fd368817f8891d148122327edb6e01b7e",
+      "bytes": 297345
     },
     {
       "url": "https://www.boc.lk/",
-      "path": "audit.output/www.boc.lk/20261215.2317/snapshots/page-04-8c2cee64c7bc.html",
-      "sha256": "8c2cee64c7bc09c705af9068d2881c40d4b18e5fcbde1a19dca5534c49ab6da8",
-      "bytes": 919
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-04-d21b3ca1edfe.html",
+      "sha256": "d21b3ca1edfe49a86fc98189164fed3705543837aa118446f4bf42daeaddd083",
+      "bytes": 297345
+    },
+    {
+      "url": "https://www.boc.lk/contact",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-05-90cc1ef337d8.html",
+      "sha256": "90cc1ef337d866cc04a741a20d3bfbdf237b33f25f9db801b2080f9912df48cf",
+      "bytes": 218345
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-06-677d72841040.html",
+      "sha256": "677d72841040fdce8b997f48ba7164f7745d0bfb13b09e38b381285feca8145c",
+      "bytes": 225860
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/cards/information/merchants-services",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-07-156e7337287f.html",
+      "sha256": "156e7337287fe80ecc0f136d7f8f5b181b169272e15d6d34bc34c72464a04b90",
+      "bytes": 218500
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts/boc-sansadha",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-08-7a8fb7dd7357.html",
+      "sha256": "7a8fb7dd7357cdf45210925bc05ce506bf0b94aa26b4a2842df8183dd54b1d77",
+      "bytes": 214019
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/special-1/thilinapath",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-09-bc8e6842a443.html",
+      "sha256": "bc8e6842a443fe8343fb5e574eff650bf6e6271c1332bbc45a72164d6eed40d1",
+      "bytes": 211429
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers/safe-deposit-lockers",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-10-6ab1de2c6a30.html",
+      "sha256": "6ab1de2c6a30a56004e26bb9207ad1aca9d68864583b743eb4522a6a8f411627",
+      "bytes": 216682
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/islamic-banking/an-noor",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-11-c1274c918d18.html",
+      "sha256": "c1274c918d185b20d89f1c738da57f566438587c806e98a2d8c5d8b94ba3a577",
+      "bytes": 220244
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/clubs-and-societies-accounts",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-12-7ca403176893.html",
+      "sha256": "7ca403176893c1a6bbe3a0523bee6644bad7d14a8a9c0bdf82e7a43edde87720",
+      "bytes": 222147
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/special-1",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-13-4b6217da751a.html",
+      "sha256": "4b6217da751a09bf3662203cadb1e542bb4c44e5c95afcd47a3bdf74952c0135",
+      "bytes": 222913
+    },
+    {
+      "url": "https://www.boc.lk/personal-banking/other-services/safe-deposit-lockers",
+      "path": "audit.output/www.boc.lk/20261216.1617/snapshots/page-14-b04362a4acbe.html",
+      "sha256": "b04362a4acbeff3d44d70cadbed40fd17974f170e2b5482fdaa0c205a58ea11b",
+      "bytes": 222105
     }
   ],
   "reviewer_decisions": [],
@@ -177,8 +1813,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [403, 403, 403, 403]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -190,44 +1826,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [403, 403, 403, 403]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -246,18 +1882,80 @@
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka; Phone: 00 12 18 24 30 (35 phone numbers found); Email: boc@boc.lk (5 email addresses found); Published named responsibility: division",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: No 1, BOC Square, Bank of Ceylon Mawatha, Colombo 01, Sri Lanka"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 00 12 18 24 30 (35 phone numbers found); Email: boc@boc.lk (5 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: division"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing downloadable form evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published eligibility criteria: eligibility"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published required documents: required documents"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: Rs. 0"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published legal basis: gazette"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published processing time: 600 Days"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing downloadable form evidence found"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -277,7 +1975,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "134.33.81.179",
+    "egress_ip": "3.41.210.138",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

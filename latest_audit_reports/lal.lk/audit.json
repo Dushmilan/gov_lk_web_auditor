@@ -1,24 +1,23 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "1aea3cfd-79e4-4e70-a1ac-16d4fb0f97b6",
+  "audit_id": "18ea7c0f-01b6-4e72-bc69-3e0e0fe2b4a7",
   "url": "https://lal.lk/",
   "normalized_url": "https://lal.lk/",
-  "started_at": "2026-12-15T23:38:36.597709+05:30",
-  "completed_at": "2026-12-15T23:39:19.506276+05:30",
+  "started_at": "2026-12-16T16:34:17.815718+05:30",
+  "completed_at": "2026-12-16T16:36:28.155302+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "domain_not_parked: No usable page was inspected",
+      "site_not_defaced: No usable page was inspected",
+      "content_relevant: No usable page was inspected",
+      "hosting_configured: No usable page was inspected",
+      "http_available: An HTTP probe was transient",
+      "redirect_related: No redirect result was available",
+      "tls_browser_trusted: Browser TLS check did not complete",
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -26,1050 +25,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-15T23:38:41.900205+05:30"
+      "observed_at": "2026-12-16T16:34:17.996130+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-15T23:38:41.900227+05:30"
+      "observed_at": "2026-12-16T16:34:17.996158+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-15T23:38:42.400326+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-16T16:34:28.007330+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 1: HTTP 200 at https://lal.lk/",
+      "status": "error",
+      "detail": "Probe 1: timed out",
       "source": "https://lal.lk/",
-      "observed_at": "2026-12-15T23:39:17.371518+05:30"
+      "observed_at": "2026-12-16T16:36:28.155089+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at https://lal.lk/",
+      "status": "error",
+      "detail": "Probe 2: timed out",
       "source": "http://lal.lk/",
-      "observed_at": "2026-12-15T23:39:17.371537+05:30"
+      "observed_at": "2026-12-16T16:36:28.155147+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://lal.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://lal.lk/",
-      "observed_at": "2026-12-15T23:39:17.371541+05:30"
+      "observed_at": "2026-12-16T16:36:28.155152+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at https://lal.lk/",
+      "status": "error",
+      "detail": "Probe 4: timed out",
       "source": "http://lal.lk/",
-      "observed_at": "2026-12-15T23:39:17.371544+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://lal.lk/services/",
-      "source": "https://lal.lk/services/",
-      "observed_at": "2026-12-15T23:39:17.371546+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://lal.lk/contact-us/",
-      "source": "https://lal.lk/contact-us/",
-      "observed_at": "2026-12-15T23:39:17.371549+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://lal.lk/services/",
-      "source": "https://lal.lk/services",
-      "observed_at": "2026-12-15T23:39:17.371551+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://lal.lk/evs/",
-      "source": "https://lal.lk/evs/",
-      "observed_at": "2026-12-15T23:39:17.371553+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://lal.lk/bus/",
-      "source": "https://lal.lk/bus/",
-      "observed_at": "2026-12-15T23:39:17.371555+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://lal.lk/specials/",
-      "source": "https://lal.lk/specials/",
-      "observed_at": "2026-12-15T23:39:17.371557+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://lal.lk/leyparts/",
-      "source": "https://lal.lk/leyparts/",
-      "observed_at": "2026-12-15T23:39:17.371559+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://lal.lk/trucks/",
-      "source": "https://lal.lk/trucks/",
-      "observed_at": "2026-12-15T23:39:17.371561+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://lal.lk/learning-center/",
-      "source": "https://lal.lk/learning-center/",
-      "observed_at": "2026-12-15T23:39:17.371563+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://lal.lk/news/",
-      "source": "https://lal.lk/news/",
-      "observed_at": "2026-12-15T23:39:17.371565+05:30"
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94742000790",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "+94742000790"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: mktinfo@lal.lk",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "mktinfo@lal.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94742000790",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "+94742000790"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: mktinfo@lal.lk",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "mktinfo@lal.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94742000790",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "+94742000790"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: mktinfo@lal.lk",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "mktinfo@lal.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94742000790",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "+94742000790"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: mktinfo@lal.lk",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "mktinfo@lal.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://lal.lk/",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/services/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/services/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://lal.lk/services/",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 07777 30 786 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "07777 30 786 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 50 22 86 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112 50 22 86 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0812223296",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0812223296"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777 122 939 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777 122 939 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777668648",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777668648"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 275 0232 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "011 275 0232 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777883880",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777883880"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0472262802",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0472262802"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0773488557",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0773488557"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 081 242 49 85 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "081 242 49 85 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112502532",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112502532"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 514 39 52 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 514 39 52 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 325 996 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112 325 996 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0716907009",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0716907009"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 77 30 789 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 77 30 789 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 026 22344 19 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "026 22344 19 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 055 22766 72 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "055 22766 72 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 076 287 42 59 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "076 287 42 59 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777730785",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777730785"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0767889341",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0767889341"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 066 228 55 90 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "066 228 55 90 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777 32 39 31 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777 32 39 31 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 071 47 400 30 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "071 47 400 30 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0773572521",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0773572521"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112325996",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112325996"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 076 788 93 41 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "076 788 93 41 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112502286",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112502286"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 34 88 557 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 34 88 557 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112 50 25 32 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112 50 25 32 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 034 72 00 872 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "034 72 00 872 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 35 31 426 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 35 31 426 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 081 222 32 96 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "081 222 32 96 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0773531426",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0773531426"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 011 271 92 57 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "011 271 92 57 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0766606524",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0766606524"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0112719257",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0112719257"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 357 25 21 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 357 25 21 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0212057060",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0212057060"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777 883 880 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777 883 880 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 076 625 63 25 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "076 625 63 25 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 091 2260 998 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "091 2260 998 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777323931",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777323931"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 047 226 28 02 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "047 226 28 02 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 031 2277 582 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "031 2277 582 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 076 37188 93 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "076 37188 93 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 021 205 70 60 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "021 205 70 60 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 48 48 049 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 48 48 049 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777 668 648 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777 668 648 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0662285590",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0662285590"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 076 660 65 24 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "076 660 65 24 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0762874259",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0762874259"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 60 15 20 4 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 60 15 20 4 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0766256325",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0766256325"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0777730786",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0777730786"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0775143952",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0775143952"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 041 22 22 367 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "041 22 22 367 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0812424985",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "0812424985"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 071 690 7009 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "071 690 7009 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 07777 30 785 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "07777 30 785 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 077 820 4361 ",
-      "source": "https://lal.lk/contact-us/",
-      "data": {
-        "value": "077 820 4361 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/services/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/services/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: division",
-      "source": "https://lal.lk/services/",
-      "data": {
-        "value": "division"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/evs/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/evs/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/bus/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/bus/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/specials/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/specials/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/leyparts/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/leyparts/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/trucks/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/trucks/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/learning-center/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/learning-center/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "fees_and_payment",
-      "status": "pass",
-      "detail": "Published fees and payment: free of charge",
-      "source": "https://lal.lk/learning-center/",
-      "data": {
-        "value": "free of charge"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.777777777",
-      "source": "https://lal.lk/news/",
-      "data": {
-        "value": "0.777777777"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0.833333333",
-      "source": "https://lal.lk/news/",
-      "data": {
-        "value": "0.833333333"
-      }
-    },
-    {
-      "check": "page_text",
-      "status": "pass",
-      "detail": "Substantive page content: 7795 visible characters across 14 pages",
-      "source": "https://lal.lk/"
+      "observed_at": "2026-12-16T16:36:28.155156+05:30"
     }
   ],
   "observations": [
@@ -1089,230 +85,49 @@
     },
     {
       "host": "lal.lk",
-      "status": "valid",
-      "expires_at": "2027-02-22T05:32:33+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://lal.lk/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1264,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://lal.lk/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/",
-      "redirects": [
-        "https://lal.lk/"
-      ],
-      "elapsed_ms": 1234,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "status_code": null,
+      "final_url": null,
+      "redirects": [],
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "https://lal.lk/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1256,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://lal.lk/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/",
-      "redirects": [
-        "https://lal.lk/"
-      ],
-      "elapsed_ms": 1306,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/services/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/services/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 1907,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/contact-us/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/contact-us/",
-      "redirects": [],
-      "elapsed_ms": 7346,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/services",
-      "status_code": 200,
-      "final_url": "https://lal.lk/services/",
-      "redirects": [
-        "https://lal.lk/services/"
-      ],
-      "elapsed_ms": 1118,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/evs/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/evs/",
-      "redirects": [],
-      "elapsed_ms": 2019,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/bus/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/bus/",
-      "redirects": [],
-      "elapsed_ms": 1114,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/specials/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/specials/",
-      "redirects": [],
-      "elapsed_ms": 2247,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/leyparts/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/leyparts/",
-      "redirects": [],
-      "elapsed_ms": 1531,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/trucks/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/trucks/",
-      "redirects": [],
-      "elapsed_ms": 1153,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/learning-center/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/learning-center/",
-      "redirects": [],
-      "elapsed_ms": 2262,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://lal.lk/news/",
-      "status_code": 200,
-      "final_url": "https://lal.lk/news/",
-      "redirects": [],
-      "elapsed_ms": 2104,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     }
   ],
-  "snapshots": [
-    {
-      "url": "https://lal.lk/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-01-f8b867f3095e.html",
-      "sha256": "f8b867f3095ecfabf7a79b0b6c73f2557796ec01a783afebf935eae0900050e1",
-      "bytes": 440848
-    },
-    {
-      "url": "https://lal.lk/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-02-f8b867f3095e.html",
-      "sha256": "f8b867f3095ecfabf7a79b0b6c73f2557796ec01a783afebf935eae0900050e1",
-      "bytes": 440848
-    },
-    {
-      "url": "https://lal.lk/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-03-f8b867f3095e.html",
-      "sha256": "f8b867f3095ecfabf7a79b0b6c73f2557796ec01a783afebf935eae0900050e1",
-      "bytes": 440848
-    },
-    {
-      "url": "https://lal.lk/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-04-f8b867f3095e.html",
-      "sha256": "f8b867f3095ecfabf7a79b0b6c73f2557796ec01a783afebf935eae0900050e1",
-      "bytes": 440848
-    },
-    {
-      "url": "https://lal.lk/services/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-05-4ce866f7cdf2.html",
-      "sha256": "4ce866f7cdf25100ab63950161276a1fb212f4cb2f58d0d6f7ec745da4ce2def",
-      "bytes": 237275
-    },
-    {
-      "url": "https://lal.lk/contact-us/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-06-a3252de4f2ed.html",
-      "sha256": "a3252de4f2ed6efec0ded49c6c3cf8672a25acae7917efbc9f91c152511a1007",
-      "bytes": 485303
-    },
-    {
-      "url": "https://lal.lk/services/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-07-4ce866f7cdf2.html",
-      "sha256": "4ce866f7cdf25100ab63950161276a1fb212f4cb2f58d0d6f7ec745da4ce2def",
-      "bytes": 237275
-    },
-    {
-      "url": "https://lal.lk/evs/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-08-81b895bafb20.html",
-      "sha256": "81b895bafb20e2d96f37c257529286f7f7ac967a974399e40c3287cf70a068c0",
-      "bytes": 244449
-    },
-    {
-      "url": "https://lal.lk/bus/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-09-51240886f31d.html",
-      "sha256": "51240886f31d0282bb3a34a77c0068a6644ecb9c6c18fc4e58270d76ab887672",
-      "bytes": 265797
-    },
-    {
-      "url": "https://lal.lk/specials/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-10-c9252764d4ca.html",
-      "sha256": "c9252764d4ca799851398c0a94b4bd827dd73d8c9c4228096e65224afd05c72f",
-      "bytes": 250347
-    },
-    {
-      "url": "https://lal.lk/leyparts/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-11-d92de7d07ae9.html",
-      "sha256": "d92de7d07ae9e77d23c1b74a5cc05253d8fcab3f8c9160eafe218d7752576f10",
-      "bytes": 247660
-    },
-    {
-      "url": "https://lal.lk/trucks/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-12-45d92c8a3bac.html",
-      "sha256": "45d92c8a3bac9b7dae71d4f23380c7d651a5eba0e56c8af42210dfe4a59a876a",
-      "bytes": 279912
-    },
-    {
-      "url": "https://lal.lk/learning-center/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-13-5d7085147306.html",
-      "sha256": "5d7085147306620f00652d92fb9d81581a38cde878b239eac499cd8c9e29e602",
-      "bytes": 219478
-    },
-    {
-      "url": "https://lal.lk/news/",
-      "path": "audit.output/lal.lk/20261215.2338/snapshots/page-14-f027e77eed33.html",
-      "sha256": "f027e77eed336de31429150e7f0f29d08991703da029b7f4e5ab8ce3cf562312",
-      "bytes": 230943
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -1326,8 +141,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "No usable page was inspected; No usable page was inspected; No usable page was inspected; No usable page was inspected; An HTTP probe was transient; No redirect result was available; Browser TLS check did not complete; timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -1339,56 +154,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "pass",
-          "reason": "No parked-domain marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "pass",
-          "reason": "No defacement marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated-content marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "pass",
-          "reason": "No generic-hosting marker found"
+          "status": "inconclusive",
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "pass",
-          "reason": "No browser-blocking TLS error found"
+          "status": "inconclusive",
+          "reason": "Browser TLS check did not complete"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
@@ -1396,28 +211,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: 0.777777777 (63 phone numbers found); Email: mktinfo@lal.lk"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: division"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -1445,7 +241,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "134.33.81.179",
+    "egress_ip": "3.41.210.138",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

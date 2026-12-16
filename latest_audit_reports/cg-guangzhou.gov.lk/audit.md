@@ -1,8 +1,8 @@
 # Website Audit: https://cg-guangzhou.gov.lk/
 
-- Completed: 2026-12-15 23:28
+- Completed: 2026-12-16 16:25
 - Overall result: 🟠 Level 2
-- Vantage: 134.33.81.179 (US, github-actions)
+- Vantage: 3.41.210.138 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

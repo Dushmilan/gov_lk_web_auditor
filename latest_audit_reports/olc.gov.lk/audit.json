@@ -1,10 +1,10 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "588cf531-02d6-4410-87b2-8595401d3fad",
+  "audit_id": "a952b6c7-f95c-4ec2-9c9a-e4a1bad22742",
   "url": "https://olc.gov.lk/",
   "normalized_url": "https://olc.gov.lk/",
-  "started_at": "2026-12-15T23:42:16.835484+05:30",
-  "completed_at": "2026-12-15T23:42:23.874731+05:30",
+  "started_at": "2026-12-16T16:38:11.332702+05:30",
+  "completed_at": "2026-12-16T16:38:16.919646+05:30",
   "result": {
     "status": "fail",
     "confidence": 1.0,
@@ -18,47 +18,71 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-15T23:42:17.524754+05:30"
+      "observed_at": "2026-12-16T16:38:13.531905+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-15T23:42:17.524780+05:30"
+      "observed_at": "2026-12-16T16:38:13.531933+05:30"
     },
     {
       "check": "tls_expired",
       "status": "fail",
       "detail": "TLS certificate has expired",
-      "observed_at": "2026-12-15T23:42:18.059855+05:30"
+      "observed_at": "2026-12-16T16:38:13.713685+05:30"
     },
     {
       "check": "tls_browser_error",
       "status": "fail",
       "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
       "source": "https://olc.gov.lk/",
-      "observed_at": "2026-12-15T23:42:23.874575+05:30"
+      "observed_at": "2026-12-16T16:38:16.911992+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 2: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at http://olc.gov.lk/",
       "source": "http://olc.gov.lk/",
-      "observed_at": "2026-12-15T23:42:23.874593+05:30"
+      "observed_at": "2026-12-16T16:38:16.912015+05:30"
     },
     {
       "check": "tls_browser_error",
       "status": "fail",
       "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
       "source": "https://olc.gov.lk/",
-      "observed_at": "2026-12-15T23:42:23.874597+05:30"
+      "observed_at": "2026-12-16T16:38:16.912019+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 4: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at http://olc.gov.lk/",
       "source": "http://olc.gov.lk/",
-      "observed_at": "2026-12-15T23:42:23.874600+05:30"
+      "observed_at": "2026-12-16T16:38:16.912022+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0950635027",
+      "source": "http://olc.gov.lk/",
+      "data": {
+        "value": "0950635027"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0950635027",
+      "source": "http://olc.gov.lk/",
+      "data": {
+        "value": "0950635027"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "fail",
+      "detail": "Only 73 visible characters across 2 pages; below substance threshold 200",
+      "source": "https://olc.gov.lk/"
     }
   ],
   "observations": [
@@ -94,12 +118,12 @@
     },
     {
       "url": "http://olc.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "http://olc.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 174,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "https://olc.gov.lk/",
@@ -112,15 +136,28 @@
     },
     {
       "url": "http://olc.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "http://olc.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 192,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "http://olc.gov.lk/",
+      "path": "audit.output/olc.gov.lk/20261216.1638/snapshots/page-01-b4286813ab86.html",
+      "sha256": "b4286813ab86c38a16f5c95aa5a38bd57fbb3fb39ea015b9a1f2435cbe8703a1",
+      "bytes": 7362
+    },
+    {
+      "url": "http://olc.gov.lk/",
+      "path": "audit.output/olc.gov.lk/20261216.1638/snapshots/page-02-4c3662d46c6d.html",
+      "sha256": "4c3662d46c6d25007ec5d7bbe40feaae12368120f010526b9dbcd82d90854bb1",
+      "bytes": 7327
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -148,37 +185,37 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 73 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 73 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 73 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "reason": "Insufficient substantive page content: Only 73 visible characters across 2 pages; below substance threshold 200"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "HTTP checks did not run"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
@@ -234,7 +271,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "134.33.81.179",
+    "egress_ip": "3.41.210.138",
     "country": "US",
     "runner": "github-actions",
     "proxy": false
