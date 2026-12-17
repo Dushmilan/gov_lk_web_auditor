@@ -1,8 +1,8 @@
 # Website Audit: https://dsd.samurdhi.gov.lk/
 
-- Completed: 2026-12-16 16:43
+- Completed: 2026-12-17 10:01
 - Overall result: 🟠 Level 2
-- Vantage: 3.41.210.138 (US, github-actions)
+- Vantage: 172.170.47.218 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

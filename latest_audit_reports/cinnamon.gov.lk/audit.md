@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-16 15:58
+- Completed: 2026-12-17 09:15
 - Overall result: 🔴 Level 1
-- Vantage: 3.41.210.138 (US, github-actions)
+- Vantage: 172.170.47.218 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0714484490 (35 phone numbers found); Email: secretary@agrimin.gov.lk (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0714484490 (35 phone numbers found); Email: deshapriya15@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
