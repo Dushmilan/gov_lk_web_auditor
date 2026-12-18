@@ -1,8 +1,8 @@
 # Website Audit: https://fiusrilanka.gov.lk/
 
-- Completed: 2026-12-17 10:18
+- Completed: 2026-12-18 09:38
 - Overall result: 🟠 Level 2
-- Vantage: 172.170.47.218 (US, github-actions)
+- Vantage: 48.217.148.184 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

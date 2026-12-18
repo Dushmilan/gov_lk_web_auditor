@@ -1,8 +1,8 @@
 # Website Audit: https://nata.gov.lk/
 
-- Completed: 2026-12-17 09:51
+- Completed: 2026-12-18 09:07
 - Overall result: 🟠 Level 2
-- Vantage: 172.170.47.218 (US, github-actions)
+- Vantage: 48.217.148.184 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

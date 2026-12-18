@@ -1,8 +1,8 @@
 # Website Audit: https://www.mahapola.lk/
 
-- Completed: 2026-12-17 10:05
+- Completed: 2026-12-18 09:25
 - Overall result: 🟠 Level 2
-- Vantage: 172.170.47.218 (US, github-actions)
+- Vantage: 48.217.148.184 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka; Phone: 011 268 5548 (9 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found); Published named responsibility: department
+Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka; Phone: 011 268 5011 (10 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found); Published named responsibility: department
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 8th Floor, CWE Secretariat Building 27, Vauxhall Street, Colombo 02, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 011 268 5548 (9 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011 268 5011 (10 phone numbers found); Email: anujamtf@gmail.com (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓
@@ -54,5 +54,5 @@ No passing required documents evidence found; No passing legal basis evidence fo
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ❓ | No passing processing time evidence found |
-| downloadable_form | ✅ | Published downloadable form: https://www.mahapola.lk/images/pdf/2026/Payment_Status/Oct2026/UVPA_OCT_2026.pdf |
+| downloadable_form | ✅ | Published downloadable form: https://www.mahapola.lk/images/pdf/2026/Payment_Status/Nov2026/UVPA_NOV_2026.pdf |
 | published_update_date | ❓ | No passing published update date evidence found |

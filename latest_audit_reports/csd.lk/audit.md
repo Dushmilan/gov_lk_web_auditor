@@ -1,8 +1,8 @@
 # Website Audit: https://csd.lk/
 
-- Completed: 2026-12-17 10:00
+- Completed: 2026-12-18 09:18
 - Overall result: 🔴 Level 1
-- Vantage: 172.170.47.218 (US, github-actions)
+- Vantage: 48.217.148.184 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

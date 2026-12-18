@@ -1,8 +1,8 @@
 # Website Audit: http://www.pgia.ac.lk/
 
-- Completed: 2026-12-17 09:28
+- Completed: 2026-12-18 08:42
 - Overall result: 🟠 Level 2
-- Vantage: 172.170.47.218 (US, github-actions)
+- Vantage: 48.217.148.184 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -51,7 +51,7 @@ No passing required documents evidence found; No passing processing time evidenc
 | --- | --- | --- |
 | eligibility_criteria | ✅ | Published eligibility criteria: eligibility |
 | required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ✅ | Published fees and payment: Rs. 2000 |
+| fees_and_payment | ✅ | Published fees and payment: rs 1 |
 | legal_basis | ✅ | Published legal basis: circular |
 | processing_time | ❓ | No passing processing time evidence found |
 | downloadable_form | ✅ | Published downloadable form: https://www.pgia.ac.lk/files/Student_Information/2019/paying_voucher.pdf |
