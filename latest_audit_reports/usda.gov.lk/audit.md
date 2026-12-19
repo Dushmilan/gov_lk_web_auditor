@@ -1,8 +1,8 @@
 # Website Audit: https://usda.gov.lk/
 
-- Completed: 2026-12-18 09:27
+- Completed: 2026-12-19 09:23
 - Overall result: 🔴 Level 1
-- Vantage: 48.217.148.184 (US, github-actions)
+- Vantage: 20.97.191.102 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

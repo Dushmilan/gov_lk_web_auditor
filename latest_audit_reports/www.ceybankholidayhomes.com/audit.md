@@ -1,8 +1,8 @@
 # Website Audit: https://www.ceybankholidayhomes.com/
 
-- Completed: 2026-12-18 08:51
+- Completed: 2026-12-19 08:48
 - Overall result: ⚫ Level 0
-- Vantage: 48.217.148.184 (US, github-actions)
+- Vantage: 20.97.191.102 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "7314227f-c986-424b-97aa-0553a45138a2",
+  "audit_id": "a7bc48e4-699a-4731-bfbb-ba3dc821a056",
   "url": "https://rupavahini.lk/",
   "normalized_url": "https://rupavahini.lk/",
-  "started_at": "2026-12-18T09:07:46.671119+05:30",
-  "completed_at": "2026-12-18T09:07:50.028036+05:30",
+  "started_at": "2026-12-19T09:05:04.482372+05:30",
+  "completed_at": "2026-12-19T09:05:24.784394+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [521, 521, 521, 521]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,456 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-18T09:07:46.734738+05:30"
+      "observed_at": "2026-12-19T09:05:04.956919+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-18T09:07:46.734756+05:30"
+      "observed_at": "2026-12-19T09:05:04.956941+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-18T09:07:46.746158+05:30"
+      "observed_at": "2026-12-19T09:05:04.979287+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 521 at https://rupavahini.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://rupavahini.lk/",
       "source": "https://rupavahini.lk/",
-      "observed_at": "2026-12-18T09:07:50.016187+05:30"
+      "observed_at": "2026-12-19T09:05:24.335736+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 521 at http://rupavahini.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://rupavahini.lk/",
       "source": "http://rupavahini.lk/",
-      "observed_at": "2026-12-18T09:07:50.016207+05:30"
+      "observed_at": "2026-12-19T09:05:24.335755+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 521 at https://rupavahini.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://rupavahini.lk/",
       "source": "https://rupavahini.lk/",
-      "observed_at": "2026-12-18T09:07:50.016211+05:30"
+      "observed_at": "2026-12-19T09:05:24.335759+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 521 at http://rupavahini.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://rupavahini.lk/",
       "source": "http://rupavahini.lk/",
-      "observed_at": "2026-12-18T09:07:50.016214+05:30"
+      "observed_at": "2026-12-19T09:05:24.335761+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://rupavahini.lk/contact/",
+      "source": "https://rupavahini.lk/contact/",
+      "observed_at": "2026-12-19T09:05:24.335764+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://rupavahini.lk",
+      "source": "https://rupavahini.lk",
+      "observed_at": "2026-12-19T09:05:24.335766+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://rupavahini.lk/about/",
+      "source": "https://rupavahini.lk/about/",
+      "observed_at": "2026-12-19T09:05:24.335768+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://rupavahini.lk/training/",
+      "source": "https://rupavahini.lk/training/",
+      "observed_at": "2026-12-19T09:05:24.335770+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://rupavahini.lk/careers/",
+      "source": "https://rupavahini.lk/careers/",
+      "observed_at": "2026-12-19T09:05:24.335772+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://rupavahini.lk/tender/",
+      "source": "https://rupavahini.lk/tender",
+      "observed_at": "2026-12-19T09:05:24.335774+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://rupavahini.lk/registrations/",
+      "source": "https://rupavahini.lk/registrations",
+      "observed_at": "2026-12-19T09:05:24.335776+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://rupavahini.lk/training/",
+      "source": "https://rupavahini.lk/training",
+      "observed_at": "2026-12-19T09:05:24.335778+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://rupavahini.lk/tender/",
+      "source": "https://rupavahini.lk/tender/",
+      "observed_at": "2026-12-19T09:05:24.335780+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://rupavahini.lk/wp-content/uploads/2026/12/Rupervahini-1.webp",
+      "source": "https://rupavahini.lk/wp-content/uploads/2026/12/Rupervahini-1.webp",
+      "observed_at": "2026-12-19T09:05:24.335783+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 698187 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0112 698187 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0774660588 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0774660588 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 698187 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0112 698187 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0774660588 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0774660588 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 698187 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0112 698187 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0774660588 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0774660588 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 698187 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0112 698187 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0774660588 ",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "0774660588 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://rupavahini.lk/",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112580929",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "0112580929"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112587722",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "0112587722"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 258 7352 ",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "011 258 7352 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0777700054",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "0777700054"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112587352",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "0112587352"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2587 722 ",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "011 2587 722 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2580 929 ",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "011 2580 929 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 258 0131 ",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "011 258 0131 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 077 770 0054 ",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "077 770 0054 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112580131",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "0112580131"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: * Phone Number Message 0 / 180 Submit Please do not fill in this field. Mr. Sanjaya Indrakumara Director(Channel Eye) In",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "* Phone Number Message 0 / 180 Submit Please do not fill in this field. Mr. Sanjaya Indrakumara Director(Channel Eye) In"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://rupavahini.lk/contact/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 698187 ",
+      "source": "https://rupavahini.lk",
+      "data": {
+        "value": "0112 698187 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0774660588 ",
+      "source": "https://rupavahini.lk",
+      "data": {
+        "value": "0774660588 "
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818",
+      "source": "https://rupavahini.lk",
+      "data": {
+        "value": "Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://rupavahini.lk",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://rupavahini.lk",
+      "data": {
+        "value": "regulations"
+      }
     },
     {
       "check": "page_text",
       "status": "pass",
-      "detail": "Substantive page content: 685 visible characters across 4 pages",
+      "detail": "Substantive page content: 50544 visible characters across 14 pages",
       "source": "https://rupavahini.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [521, 521, 521, 521]",
-      "observed_at": "2026-12-18T09:07:50.027347+05:30"
     }
   ],
   "observations": [
@@ -99,65 +505,225 @@
     },
     {
       "url": "https://rupavahini.lk/",
-      "status_code": 521,
+      "status_code": 200,
       "final_url": "https://rupavahini.lk/",
       "redirects": [],
-      "elapsed_ms": 260,
+      "elapsed_ms": 690,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://rupavahini.lk/",
-      "status_code": 521,
-      "final_url": "http://rupavahini.lk/",
-      "redirects": [],
-      "elapsed_ms": 264,
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/",
+      "redirects": [
+        "https://rupavahini.lk/"
+      ],
+      "elapsed_ms": 649,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://rupavahini.lk/",
-      "status_code": 521,
+      "status_code": 200,
       "final_url": "https://rupavahini.lk/",
       "redirects": [],
-      "elapsed_ms": 301,
+      "elapsed_ms": 850,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://rupavahini.lk/",
-      "status_code": 521,
-      "final_url": "http://rupavahini.lk/",
-      "redirects": [],
-      "elapsed_ms": 257,
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/",
+      "redirects": [
+        "https://rupavahini.lk/"
+      ],
+      "elapsed_ms": 586,
       "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/contact/",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/contact/",
+      "redirects": [],
+      "elapsed_ms": 831,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk",
+      "redirects": [],
+      "elapsed_ms": 679,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/about/",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/about/",
+      "redirects": [],
+      "elapsed_ms": 1022,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/training/",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/training/",
+      "redirects": [],
+      "elapsed_ms": 440,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/careers/",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/careers/",
+      "redirects": [],
+      "elapsed_ms": 466,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/tender",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/tender/",
+      "redirects": [
+        "https://rupavahini.lk/tender/"
+      ],
+      "elapsed_ms": 1142,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/registrations",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/registrations/",
+      "redirects": [
+        "https://rupavahini.lk/registrations/"
+      ],
+      "elapsed_ms": 1101,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/training",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/training/",
+      "redirects": [
+        "https://rupavahini.lk/training/"
+      ],
+      "elapsed_ms": 615,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/tender/",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/tender/",
+      "redirects": [],
+      "elapsed_ms": 630,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://rupavahini.lk/wp-content/uploads/2026/12/Rupervahini-1.webp",
+      "status_code": 200,
+      "final_url": "https://rupavahini.lk/wp-content/uploads/2026/12/Rupervahini-1.webp",
+      "redirects": [],
+      "elapsed_ms": 54,
+      "content_type": "image/webp",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://rupavahini.lk/",
-      "path": "audit.output/rupavahini.lk/20261218.0907/snapshots/page-01-7dcc6f137dc2.html",
-      "sha256": "7dcc6f137dc28743591e4e14cba20cf2067eb71ce4488fafb8c95f19f24d0de4",
-      "bytes": 6981
-    },
-    {
-      "url": "http://rupavahini.lk/",
-      "path": "audit.output/rupavahini.lk/20261218.0907/snapshots/page-02-edb5fc1473ee.html",
-      "sha256": "edb5fc1473ee2657de768fc294027c939fed86704c6101e2a149f8af5da75df2",
-      "bytes": 6981
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-01-4ed6021ece0f.html",
+      "sha256": "4ed6021ece0fbef10ad4fbef5d51b18248570eeb7cf08c8ff7c44f5309a47611",
+      "bytes": 137453
     },
     {
       "url": "https://rupavahini.lk/",
-      "path": "audit.output/rupavahini.lk/20261218.0907/snapshots/page-03-e259ec2804ff.html",
-      "sha256": "e259ec2804ff07707385d13dc0209af6b502e749d89809167c08f541c2e33daf",
-      "bytes": 6981
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-02-f734725814b5.html",
+      "sha256": "f734725814b5b6187eb02e279c0899aa654a7737393c2f77a1b49cb7631b96f4",
+      "bytes": 137453
     },
     {
-      "url": "http://rupavahini.lk/",
-      "path": "audit.output/rupavahini.lk/20261218.0907/snapshots/page-04-9117c1c0214d.html",
-      "sha256": "9117c1c0214d402bb01d30949ae07abc5727bcd8b0313843396bbf23f2c734ac",
-      "bytes": 6981
+      "url": "https://rupavahini.lk/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-03-3cdb4383955a.html",
+      "sha256": "3cdb4383955a9ea617834a1f7465691cee79582b1f554c5084d7594e725b4f0f",
+      "bytes": 137453
+    },
+    {
+      "url": "https://rupavahini.lk/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-04-a2070d4aec11.html",
+      "sha256": "a2070d4aec11a07b8a773d61914d5cb5a828614ecfce839b1ae34e1462e9481a",
+      "bytes": 137453
+    },
+    {
+      "url": "https://rupavahini.lk/contact/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-05-a484f6d5f7e6.html",
+      "sha256": "a484f6d5f7e66e67bdc308ce8fbdb6dd47a55b34743c3cae2b0e5f8cac27a742",
+      "bytes": 78493
+    },
+    {
+      "url": "https://rupavahini.lk",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-06-965856583a76.html",
+      "sha256": "965856583a767f4583461b83a6b7b0d0be3b0cf0c09b6744acb8c9dfe4283145",
+      "bytes": 137453
+    },
+    {
+      "url": "https://rupavahini.lk/about/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-07-3a3b698bb784.html",
+      "sha256": "3a3b698bb7846431683d708ab623770741c9f32d626d9b63990eb2d29fe1ed7a",
+      "bytes": 80802
+    },
+    {
+      "url": "https://rupavahini.lk/training/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-08-cffff4197d74.html",
+      "sha256": "cffff4197d7403c7a6a5a457e1c581c2240798bb1d86715a21311b833c3c5252",
+      "bytes": 63782
+    },
+    {
+      "url": "https://rupavahini.lk/careers/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-09-6470b5ae25a0.html",
+      "sha256": "6470b5ae25a0c5288b1deba76182c2ffa81e1fcc00368b19c8dfda9e119c085a",
+      "bytes": 65748
+    },
+    {
+      "url": "https://rupavahini.lk/tender/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-10-560238b31303.html",
+      "sha256": "560238b313033695382e4919af8309335e54d02a551d302407f82825a72dc1a4",
+      "bytes": 65596
+    },
+    {
+      "url": "https://rupavahini.lk/registrations/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-11-f996783c8775.html",
+      "sha256": "f996783c8775d8974a2626fdb2885f6c691dd8423159d0f2e7571339f1f6d5ff",
+      "bytes": 68074
+    },
+    {
+      "url": "https://rupavahini.lk/training/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-12-cffff4197d74.html",
+      "sha256": "cffff4197d7403c7a6a5a457e1c581c2240798bb1d86715a21311b833c3c5252",
+      "bytes": 63782
+    },
+    {
+      "url": "https://rupavahini.lk/tender/",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-13-560238b31303.html",
+      "sha256": "560238b313033695382e4919af8309335e54d02a551d302407f82825a72dc1a4",
+      "bytes": 65596
+    },
+    {
+      "url": "https://rupavahini.lk/wp-content/uploads/2026/12/Rupervahini-1.webp",
+      "path": "audit.output/rupavahini.lk/20261219.0905/snapshots/page-14-f907cdf9824e.html",
+      "sha256": "f907cdf9824e1f454df2fee3a8a3304ee46b63b748a730a974afbc6fe2b0af8d",
+      "bytes": 186296
     }
   ],
   "reviewer_decisions": [],
@@ -173,8 +739,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [521, 521, 521, 521]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -186,44 +752,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [521, 521, 521, 521]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -243,9 +809,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: Internal Affairs Unit, Sri Lanka Rupavahini Corporation, No.15, Independence Square , Colombo – 07 Telephone: 0112 69818"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -273,7 +858,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "48.217.148.184",
+    "egress_ip": "20.97.191.102",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

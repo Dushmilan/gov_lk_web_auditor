@@ -1,8 +1,8 @@
 # Website Audit: http://www.pgia.ac.lk/
 
-- Completed: 2026-12-18 08:42
+- Completed: 2026-12-19 08:40
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.148.184 (US, github-actions)
+- Vantage: 20.97.191.102 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

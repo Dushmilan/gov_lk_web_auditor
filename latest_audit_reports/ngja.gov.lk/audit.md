@@ -1,8 +1,8 @@
 # Website Audit: https://ngja.gov.lk/
 
-- Completed: 2026-12-18 09:10
+- Completed: 2026-12-19 09:08
 - Overall result: 🟠 Level 2
-- Vantage: 48.217.148.184 (US, github-actions)
+- Vantage: 20.97.191.102 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
