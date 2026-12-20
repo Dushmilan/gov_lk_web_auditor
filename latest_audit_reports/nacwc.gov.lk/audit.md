@@ -1,8 +1,8 @@
 # Website Audit: http://nacwc.gov.lk/
 
-- Completed: 2026-12-19 08:32
+- Completed: 2026-12-20 08:17
 - Overall result: ⚫ Level 0
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,16 +14,16 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Every repeated HTTP probe failed: [500, 500, 500, 500]
+Every repeated HTTP probe failed: [403, 403, 403, 403]
 
 | Test | Result | Details |
 | --- | --- | --- |
 | dns_resolves | ✅ | Public DNS resolved |
-| domain_not_parked | ❓ | Insufficient substantive page content: Only 75 visible characters across 4 pages; below substance threshold 200 |
-| site_not_defaced | ❓ | Insufficient substantive page content: Only 75 visible characters across 4 pages; below substance threshold 200 |
-| content_relevant | ❓ | Insufficient substantive page content: Only 75 visible characters across 4 pages; below substance threshold 200 |
-| hosting_configured | ❓ | Insufficient substantive page content: Only 75 visible characters across 4 pages; below substance threshold 200 |
-| http_available | ❌ | Every repeated HTTP probe failed: [500, 500, 500, 500] |
+| domain_not_parked | ❓ | Insufficient substantive page content: Only 58 visible characters across 4 pages; below substance threshold 200 |
+| site_not_defaced | ❓ | Insufficient substantive page content: Only 58 visible characters across 4 pages; below substance threshold 200 |
+| content_relevant | ❓ | Insufficient substantive page content: Only 58 visible characters across 4 pages; below substance threshold 200 |
+| hosting_configured | ❓ | Insufficient substantive page content: Only 58 visible characters across 4 pages; below substance threshold 200 |
+| http_available | ❌ | Every repeated HTTP probe failed: [403, 403, 403, 403] |
 | redirect_related | ❓ | No redirect result was available |
 | tls_browser_trusted | ❓ | Browser TLS check did not complete |
 | tls_not_expired | ✅ | TLS certificate valid |

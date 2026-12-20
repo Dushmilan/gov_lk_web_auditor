@@ -1,8 +1,8 @@
 # Website Audit: https://www.ird.gov.lk/
 
-- Completed: 2026-12-19 08:53
+- Completed: 2026-12-20 08:34
 - Overall result: 🔴 Level 1
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0000000000 (91 phone numbers found); Email: thusithanjali.vka@ird.gov.lk (44 email addresses found) |
+| reachable_contacts | ✅ | Phone: 00000000-00 (91 phone numbers found); Email: napana.nmakb@ird.gov.lk (44 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

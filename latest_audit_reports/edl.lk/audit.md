@@ -1,8 +1,8 @@
 # Website Audit: https://edl.lk/
 
-- Completed: 2026-12-19 08:46
+- Completed: 2026-12-20 08:28
 - Overall result: 🟠 Level 2
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 50 Sir Chittampalam A. Gardiner Mawatha, Colombo 2, Sri Lanka; Phone: 0.3 142 105 21 (383 phone numbers found); Email: dgmncp@ceb.lk (88 email addresses found); Published named responsibility: division
+Published postal address: 50 Sir Chittampalam A. Gardiner Mawatha, Colombo 2, Sri Lanka; Phone: 0163934426 (383 phone numbers found); Email: dgmcp2@ceb.lk (88 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 50 Sir Chittampalam A. Gardiner Mawatha, Colombo 2, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0.3 142 105 21 (383 phone numbers found); Email: dgmncp@ceb.lk (88 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0163934426 (383 phone numbers found); Email: dgmcp2@ceb.lk (88 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

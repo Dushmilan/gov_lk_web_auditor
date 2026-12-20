@@ -1,8 +1,8 @@
 # Website Audit: https://www.ncisl.health.gov.lk/
 
-- Completed: 2026-12-19 09:03
+- Completed: 2026-12-20 08:44
 - Overall result: 🟠 Level 2
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

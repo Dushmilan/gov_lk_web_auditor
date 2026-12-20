@@ -1,8 +1,8 @@
 # Website Audit: https://etfb.lk/
 
-- Completed: 2026-12-19 08:53
+- Completed: 2026-12-20 08:34
 - Overall result: 🟠 Level 2
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 22nd Floor, “Mehewara Piyasa”, Narahenpita, Colombo 05, Sri Lanka Telephone: +94 71 141 8071 WhatsApp: +94 71 141 8071 E; Phone: 0-8.84-7.16-16-1 (167 phone numbers found); Email: mgrgall@etfb.lk (68 email addresses found); Published named responsibility: director
+Published postal address: 22nd Floor, “Mehewara Piyasa”, Narahenpita, Colombo 05, Sri Lanka Telephone: +94 71 141 8071 WhatsApp: +94 71 141 8071 E; Phone: 0 16-7.16 16-16 (167 phone numbers found); Email: etfepay@etfb.lk (68 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 22nd Floor, “Mehewara Piyasa”, Narahenpita, Colombo 05, Sri Lanka Telephone: +94 71 141 8071 WhatsApp: +94 71 141 8071 E |
-| reachable_contacts | ✅ | Phone: 0-8.84-7.16-16-1 (167 phone numbers found); Email: mgrgall@etfb.lk (68 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 16-7.16 16-16 (167 phone numbers found); Email: etfepay@etfb.lk (68 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

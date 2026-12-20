@@ -1,8 +1,8 @@
 # Website Audit: https://emb-riyadh.gov.lk/
 
-- Completed: 2026-12-19 09:01
+- Completed: 2026-12-20 08:42
 - Overall result: 🟠 Level 2
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: on the booking. Send verification code Our Commitment We serve the large Sri Lankan community in Saudi Arabia through co; Phone: 0635088815 (16 phone numbers found); Email: john@example.com (7 email addresses found); Published named responsibility: director
+Published postal address: on the booking. Send verification code Our Commitment We serve the large Sri Lankan community in Saudi Arabia through co; Phone: 0635088815 (16 phone numbers found); Email: slemb.riyadh@mfa.gov.lk (7 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: on the booking. Send verification code Our Commitment We serve the large Sri Lankan community in Saudi Arabia through co |
-| reachable_contacts | ✅ | Phone: 0635088815 (16 phone numbers found); Email: john@example.com (7 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0635088815 (16 phone numbers found); Email: slemb.riyadh@mfa.gov.lk (7 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

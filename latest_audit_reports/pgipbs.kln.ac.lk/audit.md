@@ -1,8 +1,8 @@
 # Website Audit: https://pgipbs.kln.ac.lk/
 
-- Completed: 2026-12-19 08:40
+- Completed: 2026-12-20 08:23
 - Overall result: 🟠 Level 2
-- Vantage: 20.97.191.102 (US, github-actions)
+- Vantage: 9.234.149.82 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Director, Postgraduate Institute of Pali and Buddhist Studies, 977/5,University Drive, Bulugaha Junction, Kelaniya View ; Phone: +94 112 809 321 (54 phone numbers found); Email: exampgipbs@kln.ac.lk (16 email addresses found); Published named responsibility: director
+Published postal address: Director, Postgraduate Institute of Pali and Buddhist Studies, 977/5,University Drive, Bulugaha Junction, Kelaniya View ; Phone: 0.200000003) (54 phone numbers found); Email: infopgipbs@kln.ac.lk (16 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Director, Postgraduate Institute of Pali and Buddhist Studies, 977/5,University Drive, Bulugaha Junction, Kelaniya View  |
-| reachable_contacts | ✅ | Phone: +94 112 809 321 (54 phone numbers found); Email: exampgipbs@kln.ac.lk (16 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.200000003) (54 phone numbers found); Email: infopgipbs@kln.ac.lk (16 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
