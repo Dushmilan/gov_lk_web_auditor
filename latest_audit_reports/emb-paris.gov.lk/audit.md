@@ -1,8 +1,8 @@
 # Website Audit: https://emb-paris.gov.lk/
 
-- Completed: 2026-12-20 08:40
+- Completed: 2026-12-21 09:00
 - Overall result: 🟠 Level 2
-- Vantage: 9.234.149.82 (US, github-actions)
+- Vantage: 52.188.87.16 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -41,11 +41,11 @@ Published postal address: 16 rue Spontini 75016 Paris France GENERAL EMAIL : sle
 | reachable_contacts | ✅ | Phone: 0)1 55 73 31 31 (8 phone numbers found); Email: consular.paris@mfa.gov.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
-## 🟢 Level 3: ❌
+## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-Published published update date: 6 December 2024
+No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -55,4 +55,4 @@ Published published update date: 6 December 2024
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❌ | Published published update date: 6 December 2024 |
+| published_update_date | ✅ | Published published update date: 19 December 2026 |

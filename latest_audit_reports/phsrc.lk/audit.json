@@ -1,24 +1,16 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "afb4019d-5b58-4084-9638-9eb316f632b1",
+  "audit_id": "dd96adb3-2063-42cf-ba22-eeeaacdb4115",
   "url": "https://phsrc.lk/",
   "normalized_url": "https://phsrc.lk/",
-  "started_at": "2026-12-20T08:46:07.618113+05:30",
-  "completed_at": "2026-12-20T08:46:50.079774+05:30",
+  "started_at": "2026-12-21T09:07:18.030803+05:30",
+  "completed_at": "2026-12-21T09:10:55.863197+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "tls_not_expired: timed out",
+      "tls_hostname_matches: timed out"
     ]
   },
   "evidence": [
@@ -26,117 +18,117 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-20T08:46:08.899728+05:30"
+      "observed_at": "2026-12-21T09:07:20.253449+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Client error '429 Too Many Requests' for url 'https://rdap.org/domain/phsrc.lk'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "observed_at": "2026-12-20T08:46:08.899744+05:30"
+      "detail": "Domain is absent from RDAP",
+      "observed_at": "2026-12-21T09:07:20.253471+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-20T08:46:09.907431+05:30"
+      "status": "error",
+      "detail": "timed out",
+      "observed_at": "2026-12-21T09:07:30.503587+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 1: HTTP 200 at https://phsrc.lk/",
       "source": "https://phsrc.lk/",
-      "observed_at": "2026-12-20T08:46:49.879148+05:30"
+      "observed_at": "2026-12-21T09:10:55.050453+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 2: HTTP 200 at http://phsrc.lk/",
       "source": "http://phsrc.lk/",
-      "observed_at": "2026-12-20T08:46:49.879168+05:30"
+      "observed_at": "2026-12-21T09:10:55.050474+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://phsrc.lk/",
+      "status": "error",
+      "detail": "Probe 3: timed out",
       "source": "https://phsrc.lk/",
-      "observed_at": "2026-12-20T08:46:49.879172+05:30"
+      "observed_at": "2026-12-21T09:10:55.050479+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 4: HTTP 200 at http://phsrc.lk/",
       "source": "http://phsrc.lk/",
-      "observed_at": "2026-12-20T08:46:49.879175+05:30"
+      "observed_at": "2026-12-21T09:10:55.050482+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://www.phsrc.lk/index.php",
-      "source": "https://www.phsrc.lk/index.php",
-      "observed_at": "2026-12-20T08:46:49.879177+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://www.phsrc.lk/",
+      "detail": "Probe 5: HTTP 200 at https://www.phsrc.lk/",
       "source": "https://www.phsrc.lk/",
-      "observed_at": "2026-12-20T08:46:49.879180+05:30"
+      "observed_at": "2026-12-21T09:10:55.050486+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=1",
+      "detail": "Probe 6: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=1",
       "source": "https://www.phsrc.lk/pages_e.php?id=1",
-      "observed_at": "2026-12-20T08:46:49.879183+05:30"
+      "observed_at": "2026-12-21T09:10:55.050489+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=2",
-      "source": "https://www.phsrc.lk/pages_e.php?id=2",
-      "observed_at": "2026-12-20T08:46:49.879186+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=7",
+      "detail": "Probe 7: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=7",
       "source": "https://www.phsrc.lk/pages_e.php?id=7",
-      "observed_at": "2026-12-20T08:46:49.879190+05:30"
+      "observed_at": "2026-12-21T09:10:55.050492+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=5",
+      "detail": "Probe 8: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=5",
       "source": "https://www.phsrc.lk/pages_e.php?id=5",
-      "observed_at": "2026-12-20T08:46:49.879193+05:30"
+      "observed_at": "2026-12-21T09:10:55.050494+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=22",
+      "detail": "Probe 9: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=22",
       "source": "https://www.phsrc.lk/pages_e.php?id=22",
-      "observed_at": "2026-12-20T08:46:49.879196+05:30"
+      "observed_at": "2026-12-21T09:10:55.050497+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=14",
+      "detail": "Probe 10: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=14",
       "source": "https://www.phsrc.lk/pages_e.php?id=14",
-      "observed_at": "2026-12-20T08:46:49.879198+05:30"
+      "observed_at": "2026-12-21T09:10:55.050499+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=21",
+      "detail": "Probe 11: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=21",
       "source": "https://www.phsrc.lk/pages_e.php?id=21",
-      "observed_at": "2026-12-20T08:46:49.879201+05:30"
+      "observed_at": "2026-12-21T09:10:55.050502+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=27",
+      "detail": "Probe 12: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=27",
       "source": "https://www.phsrc.lk/pages_e.php?id=27",
-      "observed_at": "2026-12-20T08:46:49.879204+05:30"
+      "observed_at": "2026-12-21T09:10:55.050505+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=13",
+      "source": "https://www.phsrc.lk/pages_e.php?id=13",
+      "observed_at": "2026-12-21T09:10:55.050508+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.phsrc.lk/pages_e.php?id=4",
+      "source": "https://www.phsrc.lk/pages_e.php?id=4",
+      "observed_at": "2026-12-21T09:10:55.050510+05:30"
     },
     {
       "check": "phone",
@@ -145,6 +137,15 @@
       "source": "https://phsrc.lk/",
       "data": {
         "value": "01 08 2019 - 13"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 08 2025 - 08",
+      "source": "https://phsrc.lk/",
+      "data": {
+        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -163,15 +164,6 @@
       "source": "https://phsrc.lk/",
       "data": {
         "value": "02 11 2023 - 14"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 06 08 2025 - 08",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -213,6 +205,15 @@
     {
       "check": "phone",
       "status": "pass",
+      "detail": "Published phone: 06 08 2025 - 08",
+      "source": "http://phsrc.lk/",
+      "data": {
+        "value": "06 08 2025 - 08"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
       "detail": "Published phone: +94 011 2672 91",
       "source": "http://phsrc.lk/",
       "data": {
@@ -226,15 +227,6 @@
       "source": "http://phsrc.lk/",
       "data": {
         "value": "02 11 2023 - 14"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 06 08 2025 - 08",
-      "source": "http://phsrc.lk/",
-      "data": {
-        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -268,72 +260,18 @@
       "check": "phone",
       "status": "pass",
       "detail": "Published phone: 01 08 2019 - 13",
-      "source": "https://phsrc.lk/",
+      "source": "http://phsrc.lk/",
       "data": {
         "value": "01 08 2019 - 13"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 011 2672 91",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "+94 011 2672 91"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 02 11 2023 - 14",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "02 11 2023 - 14"
       }
     },
     {
       "check": "phone",
       "status": "pass",
       "detail": "Published phone: 06 08 2025 - 08",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "06 08 2025 - 08"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: phsrc2015@gmail.com",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "phsrc2015@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://phsrc.lk/",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 01 08 2019 - 13",
       "source": "http://phsrc.lk/",
       "data": {
-        "value": "01 08 2019 - 13"
+        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -352,15 +290,6 @@
       "source": "http://phsrc.lk/",
       "data": {
         "value": "02 11 2023 - 14"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 06 08 2025 - 08",
-      "source": "http://phsrc.lk/",
-      "data": {
-        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -386,69 +315,6 @@
       "status": "pass",
       "detail": "Published legal basis: circular",
       "source": "http://phsrc.lk/",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 01 08 2019 - 13",
-      "source": "https://www.phsrc.lk/index.php",
-      "data": {
-        "value": "01 08 2019 - 13"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 011 2672 91",
-      "source": "https://www.phsrc.lk/index.php",
-      "data": {
-        "value": "+94 011 2672 91"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 02 11 2023 - 14",
-      "source": "https://www.phsrc.lk/index.php",
-      "data": {
-        "value": "02 11 2023 - 14"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 06 08 2025 - 08",
-      "source": "https://www.phsrc.lk/index.php",
-      "data": {
-        "value": "06 08 2025 - 08"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: phsrc2015@gmail.com",
-      "source": "https://www.phsrc.lk/index.php",
-      "data": {
-        "value": "phsrc2015@gmail.com"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.phsrc.lk/index.php",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://www.phsrc.lk/index.php",
       "data": {
         "value": "circular"
       }
@@ -460,6 +326,15 @@
       "source": "https://www.phsrc.lk/",
       "data": {
         "value": "01 08 2019 - 13"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 08 2025 - 08",
+      "source": "https://www.phsrc.lk/",
+      "data": {
+        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -478,15 +353,6 @@
       "source": "https://www.phsrc.lk/",
       "data": {
         "value": "02 11 2023 - 14"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 06 08 2025 - 08",
-      "source": "https://www.phsrc.lk/",
-      "data": {
-        "value": "06 08 2025 - 08"
       }
     },
     {
@@ -548,51 +414,6 @@
       "status": "pass",
       "detail": "Published legal basis: circular",
       "source": "https://www.phsrc.lk/pages_e.php?id=1",
-      "data": {
-        "value": "circular"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 011 2672 91",
-      "source": "https://www.phsrc.lk/pages_e.php?id=2",
-      "data": {
-        "value": "+94 011 2672 91"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: phsrc2015@gmail.com",
-      "source": "https://www.phsrc.lk/pages_e.php?id=2",
-      "data": {
-        "value": "phsrc2015@gmail.com"
-      }
-    },
-    {
-      "check": "postal_address",
-      "status": "pass",
-      "detail": "Published postal address: Registrar Sri Lanka Medical Council, Norris Canal Road, Colombo 10 Sri Lanka",
-      "source": "https://www.phsrc.lk/pages_e.php?id=2",
-      "data": {
-        "value": "Registrar Sri Lanka Medical Council, Norris Canal Road, Colombo 10 Sri Lanka"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.phsrc.lk/pages_e.php?id=2",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "legal_basis",
-      "status": "pass",
-      "detail": "Published legal basis: circular",
-      "source": "https://www.phsrc.lk/pages_e.php?id=2",
       "data": {
         "value": "circular"
       }
@@ -757,12 +578,66 @@
       "source": "https://www.phsrc.lk/pages_e.php?id=27",
       "data": {
         "value": "circular"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 011 2672 91",
+      "source": "https://www.phsrc.lk/pages_e.php?id=13",
+      "data": {
+        "value": "+94 011 2672 91"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: phsrc2015@gmail.com",
+      "source": "https://www.phsrc.lk/pages_e.php?id=13",
+      "data": {
+        "value": "phsrc2015@gmail.com"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: circular",
+      "source": "https://www.phsrc.lk/pages_e.php?id=13",
+      "data": {
+        "value": "circular"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 011 2672 91",
+      "source": "https://www.phsrc.lk/pages_e.php?id=4",
+      "data": {
+        "value": "+94 011 2672 91"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: phsrc2015@gmail.com",
+      "source": "https://www.phsrc.lk/pages_e.php?id=4",
+      "data": {
+        "value": "phsrc2015@gmail.com"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.phsrc.lk/pages_e.php?id=4",
+      "data": {
+        "value": "regulations"
       }
     },
     {
       "check": "page_text",
       "status": "pass",
-      "detail": "Substantive page content: 3396 visible characters across 14 pages",
+      "detail": "Substantive page content: 114767 visible characters across 13 pages",
       "source": "https://phsrc.lk/"
     }
   ],
@@ -779,21 +654,21 @@
       "domain": "phsrc.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Client error '429 Too Many Requests' for url 'https://rdap.org/domain/phsrc.lk'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "detail": "Domain is absent from RDAP"
     },
     {
       "host": "phsrc.lk",
-      "status": "valid",
-      "expires_at": "2027-02-09T05:29:59+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "timed out"
     },
     {
       "url": "https://phsrc.lk/",
       "status_code": 200,
       "final_url": "https://phsrc.lk/",
       "redirects": [],
-      "elapsed_ms": 2648,
+      "elapsed_ms": 2431,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -802,34 +677,25 @@
       "status_code": 200,
       "final_url": "http://phsrc.lk/",
       "redirects": [],
-      "elapsed_ms": 2249,
+      "elapsed_ms": 4628,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://phsrc.lk/",
-      "status_code": 200,
-      "final_url": "https://phsrc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 2664,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "timed out"
     },
     {
       "url": "http://phsrc.lk/",
       "status_code": 200,
       "final_url": "http://phsrc.lk/",
       "redirects": [],
-      "elapsed_ms": 2622,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.phsrc.lk/index.php",
-      "status_code": 200,
-      "final_url": "https://www.phsrc.lk/index.php",
-      "redirects": [],
-      "elapsed_ms": 2721,
+      "elapsed_ms": 4313,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -838,7 +704,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/",
       "redirects": [],
-      "elapsed_ms": 2421,
+      "elapsed_ms": 4997,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -847,16 +713,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=1",
       "redirects": [],
-      "elapsed_ms": 2370,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.phsrc.lk/pages_e.php?id=2",
-      "status_code": 200,
-      "final_url": "https://www.phsrc.lk/pages_e.php?id=2",
-      "redirects": [],
-      "elapsed_ms": 2585,
+      "elapsed_ms": 3059,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -865,7 +722,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=7",
       "redirects": [],
-      "elapsed_ms": 2925,
+      "elapsed_ms": 7824,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -874,7 +731,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=5",
       "redirects": [],
-      "elapsed_ms": 2457,
+      "elapsed_ms": 14607,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -883,7 +740,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=22",
       "redirects": [],
-      "elapsed_ms": 2399,
+      "elapsed_ms": 2396,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -892,7 +749,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=14",
       "redirects": [],
-      "elapsed_ms": 2645,
+      "elapsed_ms": 6971,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -901,7 +758,7 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=21",
       "redirects": [],
-      "elapsed_ms": 3182,
+      "elapsed_ms": 2846,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -910,7 +767,25 @@
       "status_code": 200,
       "final_url": "https://www.phsrc.lk/pages_e.php?id=27",
       "redirects": [],
-      "elapsed_ms": 2400,
+      "elapsed_ms": 3704,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.phsrc.lk/pages_e.php?id=13",
+      "status_code": 200,
+      "final_url": "https://www.phsrc.lk/pages_e.php?id=13",
+      "redirects": [],
+      "elapsed_ms": 3794,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.phsrc.lk/pages_e.php?id=4",
+      "status_code": 200,
+      "final_url": "https://www.phsrc.lk/pages_e.php?id=4",
+      "redirects": [],
+      "elapsed_ms": 14938,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
@@ -918,87 +793,81 @@
   "snapshots": [
     {
       "url": "https://phsrc.lk/",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-01-d04d6c229554.html",
-      "sha256": "d04d6c229554bb178c28ec3b8e881cc313ad288cb2b194513bdc087290929a83",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-01-8d43853e8dfe.html",
+      "sha256": "8d43853e8dfe906598cc34e11fe9f4fb2a8bfe8c222814feefaf882d4c8ee9a1",
       "bytes": 28804
     },
     {
       "url": "http://phsrc.lk/",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-02-997c363090c1.html",
-      "sha256": "997c363090c12f66088f4e408c0af27e7096b0f0f7790dcb6bc4025252c8f234",
-      "bytes": 28804
-    },
-    {
-      "url": "https://phsrc.lk/",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-03-01f5c5af89c7.html",
-      "sha256": "01f5c5af89c7336f6cfd00101ba78b853852be107c28254d4535c7131f0eb9d9",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-02-69d9b6d6265d.html",
+      "sha256": "69d9b6d6265deadb5d249969b9f88b2d83de3d83756142a05709ab5090ef1472",
       "bytes": 28804
     },
     {
       "url": "http://phsrc.lk/",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-04-70999d8dbc11.html",
-      "sha256": "70999d8dbc11650e131a5b3eb51e1db1b57dc35548c73ba64fa10bb77e1d4a02",
-      "bytes": 28804
-    },
-    {
-      "url": "https://www.phsrc.lk/index.php",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-05-2391f8637a85.html",
-      "sha256": "2391f8637a85a8c3e7361d39a51114dfa2a5b339a694440261fc154e6e059324",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-03-2801e618156f.html",
+      "sha256": "2801e618156f5a240584e718a56dbf98b2f7219cfd5f3565370ce69716ed0408",
       "bytes": 28804
     },
     {
       "url": "https://www.phsrc.lk/",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-06-a3d666d3a406.html",
-      "sha256": "a3d666d3a40600f1c1194098f2211a2785a2f913d4d83ee589f91466d79f99dd",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-04-4a69aeb61fb9.html",
+      "sha256": "4a69aeb61fb9f618af503848aa584aed02605c9f16caea600ab24c103bdda1cd",
       "bytes": 28804
     },
     {
       "url": "https://www.phsrc.lk/pages_e.php?id=1",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-07-09b41d7f9829.html",
-      "sha256": "09b41d7f9829ac69588fc8e40fe4be4536e1964d7811d4b14baf0e7c164eb8e1",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-05-4ef908c5b77c.html",
+      "sha256": "4ef908c5b77c5f754bbea15d852ad37045048e3a47aa398113798f77af7a18f2",
       "bytes": 14561
     },
     {
-      "url": "https://www.phsrc.lk/pages_e.php?id=2",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-08-f1b0fd12ca11.html",
-      "sha256": "f1b0fd12ca11a812f8ac2b880e4f943868d783f3145706ad1785d339da6c88b9",
-      "bytes": 20279
-    },
-    {
       "url": "https://www.phsrc.lk/pages_e.php?id=7",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-09-b33849c47e21.html",
-      "sha256": "b33849c47e2178c311386175dff33a5214ac45c6b78b1920ed81387a507d3ce6",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-06-5f79a129c1c2.html",
+      "sha256": "5f79a129c1c273c98b31c8dc3d1069156b5700d99a4aa61129c4fa638c2d37da",
       "bytes": 13766
     },
     {
       "url": "https://www.phsrc.lk/pages_e.php?id=5",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-10-b22b670fe361.html",
-      "sha256": "b22b670fe361dd517b4aaa05d8874a425967d667c667f091586e73291b463dd0",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-07-67a3a8b0ac8b.html",
+      "sha256": "67a3a8b0ac8b0fecff63562618dc5686beb12058b0bb3566eb4bf37eb861628d",
       "bytes": 17555
     },
     {
       "url": "https://www.phsrc.lk/pages_e.php?id=22",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-11-f29a44b89dcf.html",
-      "sha256": "f29a44b89dcf485d2b08a3fa6ffd96f4b734e9eae47944ed8a1213621b9eaf70",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-08-6d3268f4585f.html",
+      "sha256": "6d3268f4585fee629b1caa4adfe13843e364807b1ddd8e4aa44b8e021ebc7cb7",
       "bytes": 13345
     },
     {
       "url": "https://www.phsrc.lk/pages_e.php?id=14",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-12-427f35de90b3.html",
-      "sha256": "427f35de90b38a2a124116e4740cf9217dea7ca03801ec90a6fd1a2c865a3feb",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-09-9f0185e64c61.html",
+      "sha256": "9f0185e64c617a18d73ba50d8a82bd7940db1a19e7e8e8b0a54c1923e181cf70",
       "bytes": 13351
     },
     {
       "url": "https://www.phsrc.lk/pages_e.php?id=21",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-13-4892467fb42c.html",
-      "sha256": "4892467fb42c802e2716f1186f78a12805beb4d1f07d9eeb118281c52f68f7d5",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-10-2858a02a7415.html",
+      "sha256": "2858a02a7415cb7eeee76d496d9394ec5b07d3675851a7c667a09d76a7261410",
       "bytes": 13345
     },
     {
       "url": "https://www.phsrc.lk/pages_e.php?id=27",
-      "path": "audit.output/phsrc.lk/20261220.0846/snapshots/page-14-d5d0f4535d80.html",
-      "sha256": "d5d0f4535d80c08e959b33beb35600b4f5cf706dcf1ad4b6ed548022441b825b",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-11-8bed4487c7d2.html",
+      "sha256": "8bed4487c7d28834c002b79ecf53f9b35944405d5df8c807d3c62f671a231646",
       "bytes": 13347
+    },
+    {
+      "url": "https://www.phsrc.lk/pages_e.php?id=13",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-12-5ea9141336cf.html",
+      "sha256": "5ea9141336cf4b6ed400e9ac8fa82b586229f0586a21f1852d1cc36f4f16e6f3",
+      "bytes": 779009
+    },
+    {
+      "url": "https://www.phsrc.lk/pages_e.php?id=4",
+      "path": "audit.output/phsrc.lk/20261221.0907/snapshots/page-13-ba4eac13010a.html",
+      "sha256": "ba4eac13010a8212bb28671916f85bc59a2e7f32ccce1875ff1461cdfe116ffd",
+      "bytes": 24786
     }
   ],
   "reviewer_decisions": [],
@@ -1014,8 +883,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "timed out; timed out",
       "executed": true,
       "checks": [
         {
@@ -1052,7 +921,7 @@
           "name": "http_available",
           "level": 1,
           "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "reason": "HTTPS probes passed; failing variants: https://phsrc.lk/: Probe 3: timed out"
         },
         {
           "name": "redirect_related",
@@ -1069,94 +938,32 @@
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "timed out"
         }
       ]
     },
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "pass",
-      "reason": "Published postal address: Registrar Sri Lanka Medical Council, Norris Canal Road, Colombo 10 Sri Lanka; Phone: 01 08 2019 - 13 (4 phone numbers found); Email: phsrc2015@gmail.com; Published named responsibility: director",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published postal address: Registrar Sri Lanka Medical Council, Norris Canal Road, Colombo 10 Sri Lanka"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "pass",
-          "reason": "Phone: 01 08 2019 - 13 (4 phone numbers found); Email: phsrc2015@gmail.com"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "pass",
-          "reason": "Published named responsibility: director"
-        }
-      ]
+      "status": "inconclusive",
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing processing time evidence found; No passing downloadable form evidence found; No passing published update date evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "eligibility_criteria",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing eligibility criteria evidence found"
-        },
-        {
-          "name": "required_documents",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing required documents evidence found"
-        },
-        {
-          "name": "fees_and_payment",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing fees and payment evidence found"
-        },
-        {
-          "name": "legal_basis",
-          "level": 3,
-          "status": "pass",
-          "reason": "Published legal basis: circular"
-        },
-        {
-          "name": "processing_time",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing processing time evidence found"
-        },
-        {
-          "name": "downloadable_form",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing downloadable form evidence found"
-        },
-        {
-          "name": "published_update_date",
-          "level": 3,
-          "status": "inconclusive",
-          "reason": "No passing published update date evidence found"
-        }
-      ]
+      "reason": "Not run because Level 2 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 4,
@@ -1176,7 +983,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "9.234.149.82",
+    "egress_ip": "52.188.87.16",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

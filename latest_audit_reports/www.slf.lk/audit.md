@@ -1,8 +1,8 @@
 # Website Audit: https://www.slf.lk/
 
-- Completed: 2026-12-20 08:47
+- Completed: 2026-12-21 09:10
 - Overall result: 🟠 Level 2
-- Vantage: 9.234.149.82 (US, github-actions)
+- Vantage: 52.188.87.16 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
+Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTPS probes passed; failing variants: http://www.slf.lk/: Probe 4: timed out; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | site_not_defaced | ✅ | No defacement marker found |
 | content_relevant | ✅ | No unrelated-content marker found |
 | hosting_configured | ✅ | No generic-hosting marker found |
-| http_available | ✅ | HTTP probes did not all fail |
+| http_available | ✅ | HTTPS probes passed; failing variants: http://www.slf.lk/: Probe 4: timed out |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ✅ | No browser-blocking TLS error found |
 | tls_not_expired | ✅ | TLS certificate valid |
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: gayani@slf.lk Contact Number +94112691814 / +94112695249 Location No.100, Sri Lanka Padanama Mawatha, Independence Squar; Phone: +94112691814 (21 phone numbers found); Email: gayani@slf.lk (5 email addresses found); Published named responsibility: director
+Published postal address: is not allowed.","val_number":"Please enter a valid number.","val_number_positive":"Please enter a valid positive number; Phone: +94 112 691 028 (15 phone numbers found); Email: edu@slf.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: gayani@slf.lk Contact Number +94112691814 / +94112695249 Location No.100, Sri Lanka Padanama Mawatha, Independence Squar |
-| reachable_contacts | ✅ | Phone: +94112691814 (21 phone numbers found); Email: gayani@slf.lk (5 email addresses found) |
+| postal_address | ✅ | Published postal address: is not allowed.","val_number":"Please enter a valid number.","val_number_positive":"Please enter a valid positive number |
+| reachable_contacts | ✅ | Phone: +94 112 691 028 (15 phone numbers found); Email: edu@slf.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found; No passing published update date evidence found
+No passing eligibility criteria evidence found; No passing required documents evidence found; No passing downloadable form evidence found; No passing published update date evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -54,5 +54,5 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | fees_and_payment | ✅ | Published fees and payment: rs 100 |
 | legal_basis | ✅ | Published legal basis: circular |
 | processing_time | ✅ | Published processing time: 24 hours |
-| downloadable_form | ✅ | Published downloadable form: https://www.slf.lk/wp-content/uploads/2025/06/RTI-Application-Information.docx |
+| downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |
