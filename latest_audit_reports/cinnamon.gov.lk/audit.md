@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-21 08:26
+- Completed: 2026-12-22 10:11
 - Overall result: 🔴 Level 1
-- Vantage: 52.188.87.16 (US, github-actions)
+- Vantage: 57.151.128.177 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0713831505 (35 phone numbers found); Email: achiniwwije@gmail.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011 2691625 (35 phone numbers found); Email: info.cinnamontraining@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

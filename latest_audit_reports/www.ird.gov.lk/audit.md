@@ -1,8 +1,8 @@
 # Website Audit: https://www.ird.gov.lk/
 
-- Completed: 2026-12-21 08:53
+- Completed: 2026-12-22 10:39
 - Overall result: 🔴 Level 1
-- Vantage: 52.188.87.16 (US, github-actions)
+- Vantage: 57.151.128.177 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0.20326.2044 (87 phone numbers found); Email: ranasinghe.sp@ird.gov.lk (44 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.20326.2044 (86 phone numbers found); Email: dissanayaka.dmnsb@ird.gov.lk (44 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

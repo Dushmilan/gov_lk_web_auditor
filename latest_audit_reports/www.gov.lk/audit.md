@@ -1,8 +1,8 @@
 # Website Audit: https://www.gov.lk/
 
-- Completed: 2026-12-21 08:44
+- Completed: 2026-12-22 10:31
 - Overall result: 🔴 Level 1
-- Vantage: 52.188.87.16 (US, github-actions)
+- Vantage: 57.151.128.177 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (246 phone numbers found); Email: ngosecretariat.gov@gmail.com (104 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 11 4 191919 . (150 phone numbers found); Email: 1968@rda.gov.lk (61 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

@@ -1,18 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "b6121c4a-e850-4a71-8919-4bd3fd413538",
+  "audit_id": "7e94220b-fea2-45df-ac1b-994943b884c2",
   "url": "https://www.cecb.lk/",
   "normalized_url": "https://www.cecb.lk/",
-  "started_at": "2026-12-21T08:26:21.944084+05:30",
-  "completed_at": "2026-12-21T08:26:29.901318+05:30",
+  "started_at": "2026-12-22T10:10:58.540646+05:30",
+  "completed_at": "2026-12-22T10:12:29.947022+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "site_not_defaced: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "content_relevant: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "hosting_configured: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -20,88 +26,79 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-21T08:26:23.430515+05:30"
+      "observed_at": "2026-12-22T10:11:00.109721+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Client error '429 Too Many Requests' for url 'https://rdap.org/domain/cecb.lk'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "observed_at": "2026-12-21T08:26:23.430533+05:30"
+      "observed_at": "2026-12-22T10:11:00.109736+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-21T08:26:24.193535+05:30"
+      "observed_at": "2026-12-22T10:11:00.795139+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 1: HTTP 200 at https://www.cecb.lk/",
       "source": "https://www.cecb.lk/",
-      "observed_at": "2026-12-21T08:26:29.879116+05:30"
+      "observed_at": "2026-12-22T10:12:29.843139+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://www.cecb.lk/",
+      "status": "fail",
+      "detail": "Probe 2: HTTP 429 at https://www.cecb.lk/",
       "source": "http://www.cecb.lk/",
-      "observed_at": "2026-12-21T08:26:29.879137+05:30"
+      "observed_at": "2026-12-22T10:12:29.843160+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 3: HTTP 200 at https://www.cecb.lk/",
+      "status": "fail",
+      "detail": "Probe 3: HTTP 429 at https://www.cecb.lk/",
       "source": "https://www.cecb.lk/",
-      "observed_at": "2026-12-21T08:26:29.879141+05:30"
+      "observed_at": "2026-12-22T10:12:29.843164+05:30"
     },
     {
       "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.cecb.lk/",
+      "status": "fail",
+      "detail": "Probe 4: HTTP 429 at http://www.cecb.lk/",
       "source": "http://www.cecb.lk/",
-      "observed_at": "2026-12-21T08:26:29.879145+05:30"
+      "observed_at": "2026-12-22T10:12:29.843167+05:30"
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
+      "detail": "Published phone: +94 11 266 8800 ",
       "source": "https://www.cecb.lk/",
       "data": {
-        "value": "0950635027"
+        "value": "+94 11 266 8800 "
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://www.cecb.lk/",
-      "data": {
-        "value": "0950635027"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: 0950635027",
+      "detail": "Published email: bpuinternational@cecb.lk",
       "source": "https://www.cecb.lk/",
       "data": {
-        "value": "0950635027"
+        "value": "bpuinternational@cecb.lk"
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://www.cecb.lk/",
+      "detail": "Published email: bpu@cecb.lk",
+      "source": "https://www.cecb.lk/",
       "data": {
-        "value": "0950635027"
+        "value": "bpu@cecb.lk"
       }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 5289 visible characters across 4 pages",
       "source": "https://www.cecb.lk/"
     }
   ],
@@ -132,62 +129,64 @@
       "status_code": 200,
       "final_url": "https://www.cecb.lk/",
       "redirects": [],
-      "elapsed_ms": 1521,
-      "content_type": "text/html",
+      "elapsed_ms": 2363,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.cecb.lk/",
-      "status_code": 200,
-      "final_url": "http://www.cecb.lk/",
-      "redirects": [],
-      "elapsed_ms": 694,
-      "content_type": "text/html",
+      "status_code": 429,
+      "final_url": "https://www.cecb.lk/",
+      "redirects": [
+        "https://www.cecb.lk/"
+      ],
+      "elapsed_ms": 1399,
+      "content_type": "text/plain; charset=UTF-8",
       "error": null
     },
     {
       "url": "https://www.cecb.lk/",
-      "status_code": 200,
+      "status_code": 429,
       "final_url": "https://www.cecb.lk/",
       "redirects": [],
-      "elapsed_ms": 1553,
-      "content_type": "text/html",
+      "elapsed_ms": 848,
+      "content_type": "text/plain; charset=UTF-8",
       "error": null
     },
     {
       "url": "http://www.cecb.lk/",
-      "status_code": 200,
+      "status_code": 429,
       "final_url": "http://www.cecb.lk/",
       "redirects": [],
-      "elapsed_ms": 441,
-      "content_type": "text/html",
+      "elapsed_ms": 626,
+      "content_type": "text/plain; charset=UTF-8",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://www.cecb.lk/",
-      "path": "audit.output/www.cecb.lk/20261221.0826/snapshots/page-01-6e4fd2cd51af.html",
-      "sha256": "6e4fd2cd51af27cdd7a7c3a346984c3f40ddb3aeefd9f59d6fe028adec68d764",
-      "bytes": 12171
-    },
-    {
-      "url": "http://www.cecb.lk/",
-      "path": "audit.output/www.cecb.lk/20261221.0826/snapshots/page-02-7cbb40f2b7b1.html",
-      "sha256": "7cbb40f2b7b10c8a54a71b670a0eb61d8e78d72d1f09b42987fdc94f4db95cee",
-      "bytes": 12100
+      "path": "audit.output/www.cecb.lk/20261222.1010/snapshots/page-01-80c701bc53ae.html",
+      "sha256": "80c701bc53aea9b9a7fa49ea37d0b4039052b887d00cf1e70ed52e93868b8417",
+      "bytes": 179257
     },
     {
       "url": "https://www.cecb.lk/",
-      "path": "audit.output/www.cecb.lk/20261221.0826/snapshots/page-03-c5ce69596d33.html",
-      "sha256": "c5ce69596d33c649edf68d6a6f7d5bea30ff6555fe6884d54285d54a147a3aec",
-      "bytes": 12056
+      "path": "audit.output/www.cecb.lk/20261222.1010/snapshots/page-02-068613b25f65.html",
+      "sha256": "068613b25f65dad069b7c1f0dc15f71fbc2a25302c9c5a6b812eb74a4226814c",
+      "bytes": 41
+    },
+    {
+      "url": "https://www.cecb.lk/",
+      "path": "audit.output/www.cecb.lk/20261222.1010/snapshots/page-03-068613b25f65.html",
+      "sha256": "068613b25f65dad069b7c1f0dc15f71fbc2a25302c9c5a6b812eb74a4226814c",
+      "bytes": 41
     },
     {
       "url": "http://www.cecb.lk/",
-      "path": "audit.output/www.cecb.lk/20261221.0826/snapshots/page-04-f65bddf39e47.html",
-      "sha256": "f65bddf39e47a6780031fa02b0574f1ba781bde304ead9446e2409cb17d5c215",
-      "bytes": 12141
+      "path": "audit.output/www.cecb.lk/20261222.1010/snapshots/page-04-068613b25f65.html",
+      "sha256": "068613b25f65dad069b7c1f0dc15f71fbc2a25302c9c5a6b812eb74a4226814c",
+      "bytes": 41
     }
   ],
   "reviewer_decisions": [],
@@ -203,8 +202,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -216,26 +215,26 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
@@ -273,9 +272,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found; No passing named responsibility evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 11 266 8800; Email: bpuinternational@cecb.lk (2 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing named responsibility evidence found"
+        }
+      ]
     },
     {
       "level": 3,
@@ -303,7 +321,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "52.188.87.16",
+    "egress_ip": "57.151.128.177",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

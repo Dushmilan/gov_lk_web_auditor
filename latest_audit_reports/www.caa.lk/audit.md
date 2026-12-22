@@ -1,8 +1,8 @@
 # Website Audit: https://www.caa.lk/
 
-- Completed: 2026-12-21 09:17
+- Completed: 2026-12-22 11:03
 - Overall result: 🟠 Level 2
-- Vantage: 52.188.87.16 (US, github-actions)
+- Vantage: 57.151.128.177 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: VCCCYAYX e-mail : scaiais [at] caa.lk, caiais1 [at] caa.lk, caiais2 [at] caa.lk TP: +94 11 2358851, +94 11 2358856, +94 ; Phone: +94 112 257 154 (842 phone numbers found); Email: caa1@caa.lk (4 email addresses found); Published named responsibility: director
+Published postal address: VCCCYAYX e-mail : scaiais [at] caa.lk, caiais1 [at] caa.lk, caiais2 [at] caa.lk TP: +94 11 2358851, +94 11 2358856, +94 ; Phone: 026.01.01 - 202 (841 phone numbers found); Email: contactus@caa.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: VCCCYAYX e-mail : scaiais [at] caa.lk, caiais1 [at] caa.lk, caiais2 [at] caa.lk TP: +94 11 2358851, +94 11 2358856, +94  |
-| reachable_contacts | ✅ | Phone: +94 112 257 154 (842 phone numbers found); Email: caa1@caa.lk (4 email addresses found) |
+| reachable_contacts | ✅ | Phone: 026.01.01 - 202 (841 phone numbers found); Email: contactus@caa.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌
