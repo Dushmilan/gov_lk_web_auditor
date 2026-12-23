@@ -1,8 +1,8 @@
 # Website Audit: https://emb-doha.gov.lk/
 
-- Completed: 2026-12-22 10:49
+- Completed: 2026-12-23 09:52
 - Overall result: 🟠 Level 2
-- Vantage: 57.151.128.177 (US, github-actions)
+- Vantage: 3.42.157.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: P.O. Box: 19075,Building No. 21, Street No: 860, Zone 47,Doha, State of Qatar Email: slemb.doha@mfa.gov.lk Contact Numbe; Phone: 09.11167093 (8 phone numbers found); Email: emergency.sldoha@mfa.gov.lk (3 email addresses found); Published named responsibility: director
+Published postal address: P.O. Box: 19075,Building No. 21, Street No: 860, Zone 47,Doha, State of Qatar Email: slemb.doha@mfa.gov.lk Contact Numbe; Phone: +97430451601 (8 phone numbers found); Email: emergency.sldoha@mfa.gov.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: P.O. Box: 19075,Building No. 21, Street No: 860, Zone 47,Doha, State of Qatar Email: slemb.doha@mfa.gov.lk Contact Numbe |
-| reachable_contacts | ✅ | Phone: 09.11167093 (8 phone numbers found); Email: emergency.sldoha@mfa.gov.lk (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: +97430451601 (8 phone numbers found); Email: emergency.sldoha@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌
@@ -53,6 +53,6 @@ Published published update date: 12 June 1976
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ❓ | No passing processing time evidence found |
+| processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❌ | Published published update date: 12 June 1976 |

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-kuwait.gov.lk/
 
-- Completed: 2026-12-22 10:49
+- Completed: 2026-12-23 09:51
 - Overall result: 🟠 Level 2
-- Vantage: 57.151.128.177 (US, github-actions)
+- Vantage: 3.42.157.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Building No. 01,Block No. 10 Street No. 107, Al-Jabriya Kuwait Telephone: 00965 25354611 Fax: 00965 25354634 Email: slem; Phone: 031-7883054 (13 phone numbers found); Email: slemb.kuwait@mfa.gov.lk (2 email addresses found); Published named responsibility: division
+Published postal address: Building No. 01,Block No. 10 Street No. 107, Al-Jabriya Kuwait Telephone: 00965 25354611 Fax: 00965 25354634 Email: slem; Phone: 0-4719-8163-0 (13 phone numbers found); Email: slemb.kuwait@mfa.gov.lk (2 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Building No. 01,Block No. 10 Street No. 107, Al-Jabriya Kuwait Telephone: 00965 25354611 Fax: 00965 25354634 Email: slem |
-| reachable_contacts | ✅ | Phone: 031-7883054 (13 phone numbers found); Email: slemb.kuwait@mfa.gov.lk (2 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0-4719-8163-0 (13 phone numbers found); Email: slemb.kuwait@mfa.gov.lk (2 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | required_documents | ❓ | No passing required documents evidence found |
 | fees_and_payment | ✅ | Published fees and payment: rs, |
 | legal_basis | ❓ | No passing legal basis evidence found |
-| processing_time | ✅ | Published processing time: 6 hours |
+| processing_time | ✅ | Published processing time: 30 days |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
 | published_update_date | ❓ | No passing published update date evidence found |

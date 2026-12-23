@@ -1,8 +1,8 @@
 # Website Audit: https://www.services.nfmis.nfs.gov.lk/
 
-- Completed: 2026-12-22 10:13
+- Completed: 2026-12-23 09:25
 - Overall result: ⚫ Level 0
-- Vantage: 57.151.128.177 (US, github-actions)
+- Vantage: 3.42.157.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
