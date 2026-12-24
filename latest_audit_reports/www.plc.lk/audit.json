@@ -1,10 +1,10 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "6af6755e-2513-4a29-bc91-9846bd2ca9f9",
+  "audit_id": "717e3d12-02e7-404f-a13a-d41679b53c48",
   "url": "https://www.plc.lk/",
   "normalized_url": "https://www.plc.lk/",
-  "started_at": "2026-12-23T09:41:45.942573+05:30",
-  "completed_at": "2026-12-23T09:41:49.320524+05:30",
+  "started_at": "2026-12-24T09:47:50.514948+05:30",
+  "completed_at": "2026-12-24T09:48:06.239484+05:30",
   "result": {
     "status": "fail",
     "confidence": 1.0,
@@ -17,53 +17,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-23T09:41:46.280624+05:30"
+      "observed_at": "2026-12-24T09:48:01.199505+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-23T09:41:46.280647+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-24T09:48:01.199530+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-23T09:41:46.298991+05:30"
+      "observed_at": "2026-12-24T09:48:01.213798+05:30"
     },
     {
       "check": "tls_browser_error",
       "status": "fail",
       "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "source": "https://www.plc.lk/",
-      "observed_at": "2026-12-23T09:41:49.319845+05:30"
+      "observed_at": "2026-12-24T09:48:06.235377+05:30"
     },
     {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 2: HTTP 200 at http://www.plc.lk/",
+      "check": "tls_browser_error",
+      "status": "fail",
+      "detail": "Probe 2: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "source": "http://www.plc.lk/",
-      "observed_at": "2026-12-23T09:41:49.319867+05:30"
+      "observed_at": "2026-12-24T09:48:06.235391+05:30"
     },
     {
       "check": "tls_browser_error",
       "status": "fail",
       "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "source": "https://www.plc.lk/",
-      "observed_at": "2026-12-23T09:41:49.319871+05:30"
+      "observed_at": "2026-12-24T09:48:06.235395+05:30"
     },
     {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 4: HTTP 200 at http://www.plc.lk/",
-      "source": "http://www.plc.lk/",
-      "observed_at": "2026-12-23T09:41:49.319873+05:30"
-    },
-    {
-      "check": "page_text",
+      "check": "tls_browser_error",
       "status": "fail",
-      "detail": "Only 0 visible characters across 2 pages; below substance threshold 200",
-      "source": "https://www.plc.lk/"
+      "detail": "Probe 4: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+      "source": "http://www.plc.lk/",
+      "observed_at": "2026-12-24T09:48:06.235399+05:30"
     }
   ],
   "observations": [
@@ -79,7 +73,7 @@
       "domain": "plc.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "www.plc.lk",
@@ -99,12 +93,12 @@
     },
     {
       "url": "http://www.plc.lk/",
-      "status_code": 200,
-      "final_url": "http://www.plc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 17,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
     },
     {
       "url": "https://www.plc.lk/",
@@ -117,28 +111,15 @@
     },
     {
       "url": "http://www.plc.lk/",
-      "status_code": 200,
-      "final_url": "http://www.plc.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 16,
-      "content_type": "text/html",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
     }
   ],
-  "snapshots": [
-    {
-      "url": "http://www.plc.lk/",
-      "path": "audit.output/www.plc.lk/20261223.0941/snapshots/page-01-d02032286070.html",
-      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
-      "bytes": 212
-    },
-    {
-      "url": "http://www.plc.lk/",
-      "path": "audit.output/www.plc.lk/20261223.0941/snapshots/page-02-d02032286070.html",
-      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
-      "bytes": 212
-    }
-  ],
+  "snapshots": [],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -166,37 +147,37 @@
           "name": "domain_not_parked",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "content_relevant",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "hosting_configured",
           "level": 1,
           "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 0 visible characters across 2 pages; below substance threshold 200"
+          "reason": "No usable page was inspected"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "pass",
-          "reason": "HTTP probes did not all fail"
+          "status": "inconclusive",
+          "reason": "HTTP checks did not run"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "pass",
-          "reason": "No unrelated redirect found"
+          "status": "inconclusive",
+          "reason": "No redirect result was available"
         },
         {
           "name": "tls_browser_trusted",
@@ -252,7 +233,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.29",
+    "egress_ip": "40.76.184.119",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

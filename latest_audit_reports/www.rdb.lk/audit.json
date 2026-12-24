@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "0bf32737-57b7-40fe-9db3-46dd60d0fd73",
+  "audit_id": "67db6bbf-11d4-42aa-bf82-3d5023f60e02",
   "url": "https://www.rdb.lk/",
   "normalized_url": "https://www.rdb.lk/",
-  "started_at": "2026-12-23T09:44:25.109837+05:30",
-  "completed_at": "2026-12-23T09:44:30.746634+05:30",
+  "started_at": "2026-12-24T09:52:05.207018+05:30",
+  "completed_at": "2026-12-24T09:53:11.378302+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [500, 500, 500, 500]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,5190 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-23T09:44:25.398958+05:30"
+      "observed_at": "2026-12-24T09:52:06.319347+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-23T09:44:25.398980+05:30"
+      "observed_at": "2026-12-24T09:52:06.319375+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-23T09:44:25.535369+05:30"
+      "observed_at": "2026-12-24T09:52:06.646813+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 500 at https://www.rdb.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.rdb.lk/",
       "source": "https://www.rdb.lk/",
-      "observed_at": "2026-12-23T09:44:30.744777+05:30"
+      "observed_at": "2026-12-24T09:53:10.044039+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 500 at https://www.rdb.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.rdb.lk/",
       "source": "http://www.rdb.lk/",
-      "observed_at": "2026-12-23T09:44:30.744800+05:30"
+      "observed_at": "2026-12-24T09:53:10.044060+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 500 at https://www.rdb.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://www.rdb.lk/",
       "source": "https://www.rdb.lk/",
-      "observed_at": "2026-12-23T09:44:30.744803+05:30"
+      "observed_at": "2026-12-24T09:53:10.044064+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 500 at https://www.rdb.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://www.rdb.lk/",
       "source": "http://www.rdb.lk/",
-      "observed_at": "2026-12-23T09:44:30.744805+05:30"
+      "observed_at": "2026-12-24T09:53:10.044067+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.rdb.lk/services/",
+      "source": "https://www.rdb.lk/services/",
+      "observed_at": "2026-12-24T09:53:10.044070+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.rdb.lk/services/western-union/",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "observed_at": "2026-12-24T09:53:10.044072+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.rdb.lk/services/lanka-money-transfer/",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "observed_at": "2026-12-24T09:53:10.044075+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "observed_at": "2026-12-24T09:53:10.044077+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.rdb.lk/services/bank-guarantee/",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "observed_at": "2026-12-24T09:53:10.044080+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://www.rdb.lk/services/bancassurance/",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "observed_at": "2026-12-24T09:53:10.044083+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.rdb.lk/services/warehouse-facilities/",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "observed_at": "2026-12-24T09:53:10.044086+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.rdb.lk/services/rdbqr/",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "observed_at": "2026-12-24T09:53:10.044088+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.rdb.lk/about-us/contact-us/",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "observed_at": "2026-12-24T09:53:10.044091+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.rdb.lk/services/money-transfer/",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "observed_at": "2026-12-24T09:53:10.044094+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.09.01-202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.09.01-202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.10.01- 202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.10.01- 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.09.01-202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.09.01-202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.10.01- 202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.10.01- 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.09.01-202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.09.01-202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.10.01- 202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.10.01- 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.09.01-202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.09.01-202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 026.10.01- 202",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "026.10.01- 202"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 42 52 62 ",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0112 42 52 62 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/western-union/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112 42 52 62 ",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0112 42 52 62 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: rs,",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "rs,"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 31 Dec 2099",
+      "source": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "data": {
+        "value": "31 Dec 2099"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/bank-guarantee/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/bancassurance/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: Rs. 160",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "Rs. 160"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 24 hour",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "24 hour"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 31 Dec 2099",
+      "source": "https://www.rdb.lk/services/warehouse-facilities/",
+      "data": {
+        "value": "31 Dec 2099"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2035454-",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "011 2035454-"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/rdbqr/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2035454 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "011-2035454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 16 10 00 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 112 16 10 00 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 259 5625 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 11 259 5625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071-4686119 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "071-4686119 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 03 54 54 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 112 03 54 54 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 259 5624 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 11 259 5624 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 42 52 62 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 112 42 52 62 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 204 5408 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94 11 204 5408 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 071-0290790 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "071-0290790 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2035468 ",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "011-2035468 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: serasinghes@rdb.lk",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "serasinghes@rdb.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pro@rdb.lk",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "pro@rdb.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: fosril@sltnet.lk",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "fosril@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: sandanayakes@rdb.lk",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "sandanayakes@rdb.lk"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: – No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "– No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/about-us/contact-us/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.0507 7.1845 ",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.0507 7.1845 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 02 4.46696 3.1",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "02 4.46696 3.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.65226 1.0",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 2.65226 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 05 13.1217 9.4",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "05 13.1217 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 092 4.32736 2.",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "092 4.32736 2."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.131434 23.4",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.131434 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 1.46351 0.8",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 1.46351 0.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 -0.1 5.19344 -",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.1 -0.1 5.19344 -"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 13.9996 0.6",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.1 13.9996 0.6"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1902 11.708",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.1902 11.708"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09636 8.9140",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "09636 8.9140"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.21063 -2.0",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 3.21063 -2.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 6.0328",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "03288 6.0328"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.1 11.6637 -0.1",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.1 11.6637 -0.1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.3298 7.3175",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.3298 7.3175"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.196998 23.2",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.196998 23.2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0858 3.85834",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0858 3.85834"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 3.35022 0.5",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 3.35022 0.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 203 5454 ",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "+94 11 203 5454 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.7486 11.575",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.7486 11.575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04 15.8437 1.5",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "04 15.8437 1.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 09 7.98277 9.4",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "09 7.98277 9.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 029 10.7767 1",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "029 10.7767 1"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.609 7.45059 ",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.609 7.45059 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.323216 23.4",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.323216 23.4"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.51267 1.0",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 2.51267 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.665231 1.11",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.665231 1.11"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0154 19.8788",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0154 19.8788"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 290 6883 ",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "+94 11 290 6883 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.133046 1.81",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "0.133046 1.81"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 063 4.78966 3.",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "063 4.78966 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 03288 21.769",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "03288 21.769"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94112035454",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "+94112035454"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 2.23348 1.0",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 2.23348 1.0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 022 4.52357 3.",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "022 4.52357 3."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 06 4.39053 2.1",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "06 4.39053 2.1"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@rdb.lk",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "info@rdb.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.rdb.lk/services/money-transfer/",
+      "data": {
+        "value": "director"
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 190 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 7851 visible characters across 14 pages",
       "source": "https://www.rdb.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
-      "observed_at": "2026-12-23T09:44:30.746109+05:30"
     }
   ],
   "observations": [
@@ -96,41 +5236,131 @@
     },
     {
       "url": "https://www.rdb.lk/",
-      "status_code": 500,
+      "status_code": 200,
       "final_url": "https://www.rdb.lk/",
+      "redirects": [],
+      "elapsed_ms": 2792,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.rdb.lk/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/",
+      "redirects": [
+        "https://www.rdb.lk/"
+      ],
+      "elapsed_ms": 1763,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/",
+      "redirects": [],
+      "elapsed_ms": 2400,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.rdb.lk/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/",
+      "redirects": [
+        "https://www.rdb.lk/"
+      ],
+      "elapsed_ms": 2264,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/",
+      "redirects": [],
+      "elapsed_ms": 2274,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/western-union/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/western-union/",
+      "redirects": [],
+      "elapsed_ms": 1647,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/lanka-money-transfer/",
       "redirects": [],
       "elapsed_ms": 231,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
-      "url": "http://www.rdb.lk/",
-      "status_code": 500,
-      "final_url": "https://www.rdb.lk/",
-      "redirects": [
-        "https://www.rdb.lk/"
-      ],
-      "elapsed_ms": 204,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "https://www.rdb.lk/",
-      "status_code": 500,
-      "final_url": "https://www.rdb.lk/",
+      "url": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
       "redirects": [],
-      "elapsed_ms": 202,
+      "elapsed_ms": 18661,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
     {
-      "url": "http://www.rdb.lk/",
-      "status_code": 500,
-      "final_url": "https://www.rdb.lk/",
-      "redirects": [
-        "https://www.rdb.lk/"
-      ],
-      "elapsed_ms": 204,
+      "url": "https://www.rdb.lk/services/bank-guarantee/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/bank-guarantee/",
+      "redirects": [],
+      "elapsed_ms": 9612,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/bancassurance/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/bancassurance/",
+      "redirects": [],
+      "elapsed_ms": 2342,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/warehouse-facilities/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/warehouse-facilities/",
+      "redirects": [],
+      "elapsed_ms": 3559,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/rdbqr/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/rdbqr/",
+      "redirects": [],
+      "elapsed_ms": 3784,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/about-us/contact-us/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/about-us/contact-us/",
+      "redirects": [],
+      "elapsed_ms": 1694,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.rdb.lk/services/money-transfer/",
+      "status_code": 200,
+      "final_url": "https://www.rdb.lk/services/money-transfer/",
+      "redirects": [],
+      "elapsed_ms": 227,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
@@ -138,27 +5368,87 @@
   "snapshots": [
     {
       "url": "https://www.rdb.lk/",
-      "path": "audit.output/www.rdb.lk/20261223.0944/snapshots/page-01-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-01-6fb4bcf14001.html",
+      "sha256": "6fb4bcf14001ed22533d5de87346ba76287e6d66a2f107ac4ca473fb5029408f",
+      "bytes": 178843
     },
     {
       "url": "https://www.rdb.lk/",
-      "path": "audit.output/www.rdb.lk/20261223.0944/snapshots/page-02-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-02-6fb4bcf14001.html",
+      "sha256": "6fb4bcf14001ed22533d5de87346ba76287e6d66a2f107ac4ca473fb5029408f",
+      "bytes": 178843
     },
     {
       "url": "https://www.rdb.lk/",
-      "path": "audit.output/www.rdb.lk/20261223.0944/snapshots/page-03-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-03-6fb4bcf14001.html",
+      "sha256": "6fb4bcf14001ed22533d5de87346ba76287e6d66a2f107ac4ca473fb5029408f",
+      "bytes": 178843
     },
     {
       "url": "https://www.rdb.lk/",
-      "path": "audit.output/www.rdb.lk/20261223.0944/snapshots/page-04-a8a284f377cb.html",
-      "sha256": "a8a284f377cb9f21c53e5553234ecb693dc4c2c38f3306b6cde4aead5e05e913",
-      "bytes": 7309
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-04-6fb4bcf14001.html",
+      "sha256": "6fb4bcf14001ed22533d5de87346ba76287e6d66a2f107ac4ca473fb5029408f",
+      "bytes": 178843
+    },
+    {
+      "url": "https://www.rdb.lk/services/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-05-1f19f863a5d7.html",
+      "sha256": "1f19f863a5d7d457e159bc9f599cc3bbc1a06e28840c34ef1f6493060aa783be",
+      "bytes": 142343
+    },
+    {
+      "url": "https://www.rdb.lk/services/western-union/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-06-6e9624e4013a.html",
+      "sha256": "6e9624e4013a2ede95dd7e3cff9eb730701bb546422fbba89a6cf84c3691a38a",
+      "bytes": 137665
+    },
+    {
+      "url": "https://www.rdb.lk/services/lanka-money-transfer/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-07-6c823d990cab.html",
+      "sha256": "6c823d990cab17ffad07bc9220bd72c41905d0120b9f022d0054031dfc695c6d",
+      "bytes": 138893
+    },
+    {
+      "url": "https://www.rdb.lk/services/daily-collection-system-rdb-dorin-dora/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-08-3702c693a665.html",
+      "sha256": "3702c693a66546332fc0a5b35052bd0b4582fd049b7af795947b1182e18f2aee",
+      "bytes": 136632
+    },
+    {
+      "url": "https://www.rdb.lk/services/bank-guarantee/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-09-0131fc7e40d3.html",
+      "sha256": "0131fc7e40d3735a760c005b3ebd8857b8cfd8c6929ed2d9cffb70eb148ba7ac",
+      "bytes": 135014
+    },
+    {
+      "url": "https://www.rdb.lk/services/bancassurance/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-10-a3738aa5635d.html",
+      "sha256": "a3738aa5635d0b07b0310caae4a5cad464b74c8236e6021e9432acfcc3ef6acf",
+      "bytes": 136077
+    },
+    {
+      "url": "https://www.rdb.lk/services/warehouse-facilities/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-11-0b7f8688b1a1.html",
+      "sha256": "0b7f8688b1a17cfc91c2d758fb9ee284af3255f830ca0edf2b52819ad6b05df0",
+      "bytes": 143350
+    },
+    {
+      "url": "https://www.rdb.lk/services/rdbqr/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-12-a2d42ab8ab9b.html",
+      "sha256": "a2d42ab8ab9bf1403d83890380a017188ccf657b52d13cb8578b214a2855484c",
+      "bytes": 137128
+    },
+    {
+      "url": "https://www.rdb.lk/about-us/contact-us/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-13-4e035b310793.html",
+      "sha256": "4e035b3107931deb1fbd48fee9e5c5a0cbbe7216b9684327993d4470036bfa5d",
+      "bytes": 144741
+    },
+    {
+      "url": "https://www.rdb.lk/services/money-transfer/",
+      "path": "audit.output/www.rdb.lk/20261224.0952/snapshots/page-14-5a94e793278a.html",
+      "sha256": "5a94e793278a2ff2eb68894791c0767d24af4824136b60120607b77947736d71",
+      "bytes": 136102
     }
   ],
   "reviewer_decisions": [],
@@ -174,8 +5464,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -187,44 +5477,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 190 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [500, 500, 500, 500]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -243,18 +5533,80 @@
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: – No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh; Phone: 0.0507 7.1845 (50 phone numbers found); Email: info@rdb.lk (5 email addresses found); Published named responsibility: director",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: – No.933,Kandy Road, Wedamulla, Kelaniya Telephone No. – 011-2035468 Mobile No. – 071-0290790 Official Email – serasingh"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0.0507 7.1845 (50 phone numbers found); Email: info@rdb.lk (5 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing legal basis evidence found; No passing downloadable form evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published fees and payment: rs,"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing legal basis evidence found"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published processing time: 24 hour"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing downloadable form evidence found"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published published update date: 31 Dec 2099"
+        }
+      ]
     },
     {
       "level": 4,
@@ -274,7 +5626,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.29",
+    "egress_ip": "40.76.184.119",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://www.ciaboc.gov.lk/
 
-- Completed: 2026-12-23 10:20
-- Overall result: 🟠 Level 2
-- Vantage: 3.42.157.29 (US, github-actions)
+- Completed: 2026-12-24 10:31
+- Overall result: 🔴 Level 1
+- Vantage: 40.76.184.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -29,30 +29,20 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 | tls_not_expired | ✅ | TLS certificate valid |
 | tls_hostname_matches | ✅ | TLS certificate valid |
 
-## 🟠 Level 2: ✅
+## 🟠 Level 2: ❓
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 2.2 Postal Address 2.3 District 2.4 Province 3.0 3.1 Gender 3.2 National Identity Card Number 4.0 4.1 Mobile Telephone N; Phone: 0112-502581 (269 phone numbers found); Email: da@ciaboc.gov.lk; Published named responsibility: director
+No passing postal address evidence found; No phone or email evidence found; No passing named responsibility evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: 2.2 Postal Address 2.3 District 2.4 Province 3.0 3.1 Gender 3.2 National Identity Card Number 4.0 4.1 Mobile Telephone N |
-| reachable_contacts | ✅ | Phone: 0112-502581 (269 phone numbers found); Email: da@ciaboc.gov.lk |
-| named_responsibility | ✅ | Published named responsibility: director |
+| postal_address | ❓ | No passing postal address evidence found |
+| reachable_contacts | ❓ | No phone or email evidence found |
+| named_responsibility | ❓ | No passing named responsibility evidence found |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing required documents evidence found
-
-| Test | Result | Details |
-| --- | --- | --- |
-| eligibility_criteria | ❓ | No passing eligibility criteria evidence found |
-| required_documents | ❓ | No passing required documents evidence found |
-| fees_and_payment | ✅ | Published fees and payment: Rs. 131,300 |
-| legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ✅ | Published processing time: 02 hours |
-| downloadable_form | ✅ | Published downloadable form: https://www.ciaboc.gov.lk/Application-Form-Assistant-Director-Maintenance-EN.pdf |
-| published_update_date | ✅ | Published published update date: 14 December 2026 |
+Not run because 🟠 Level 2 did not pass

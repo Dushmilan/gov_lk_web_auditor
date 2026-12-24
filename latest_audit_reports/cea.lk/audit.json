@@ -1,18 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "1abc4c47-3340-4abe-97a7-20f7f843c7e5",
+  "audit_id": "3536fbde-ec37-4006-af0d-33c8c3b6a096",
   "url": "https://cea.lk/",
   "normalized_url": "https://cea.lk/",
-  "started_at": "2026-12-23T09:39:40.383328+05:30",
-  "completed_at": "2026-12-23T09:39:45.772020+05:30",
+  "started_at": "2026-12-24T09:45:35.348836+05:30",
+  "completed_at": "2026-12-24T09:46:23.642420+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "site_not_defaced: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "content_relevant: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "hosting_configured: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -20,88 +26,698 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-23T09:39:41.803147+05:30"
+      "observed_at": "2026-12-24T09:45:46.067599+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-23T09:39:41.803166+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-24T09:45:46.067627+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-23T09:39:42.265601+05:30"
+      "observed_at": "2026-12-24T09:45:47.287978+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 1: HTTP 200 at https://cea.lk/",
       "source": "https://cea.lk/",
-      "observed_at": "2026-12-23T09:39:45.752527+05:30"
+      "observed_at": "2026-12-24T09:46:23.397150+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 2: HTTP 200 at http://cea.lk/",
       "source": "http://cea.lk/",
-      "observed_at": "2026-12-23T09:39:45.752550+05:30"
+      "observed_at": "2026-12-24T09:46:23.397171+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 3: HTTP 200 at https://cea.lk/",
       "source": "https://cea.lk/",
-      "observed_at": "2026-12-23T09:39:45.752553+05:30"
+      "observed_at": "2026-12-24T09:46:23.397175+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 4: HTTP 200 at http://cea.lk/",
       "source": "http://cea.lk/",
-      "observed_at": "2026-12-23T09:39:45.752556+05:30"
+      "observed_at": "2026-12-24T09:46:23.397179+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://cea.lk/web/index.php/si",
+      "source": "https://cea.lk/web/index.php/si",
+      "observed_at": "2026-12-24T09:46:23.397182+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://cea.lk/web/index.php/ta",
+      "source": "https://cea.lk/web/index.php/ta",
+      "observed_at": "2026-12-24T09:46:23.397184+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://cea.lk/web/index.php/en",
+      "source": "https://cea.lk/web/index.php/en",
+      "observed_at": "2026-12-24T09:46:23.397187+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at http://cea.lk/web/index.php/si",
+      "source": "http://cea.lk/web/index.php/si",
+      "observed_at": "2026-12-24T09:46:23.397189+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at http://cea.lk/web/index.php/ta",
+      "source": "http://cea.lk/web/index.php/ta",
+      "observed_at": "2026-12-24T09:46:23.397192+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at http://cea.lk/web/index.php/en",
+      "source": "http://cea.lk/web/index.php/en",
+      "observed_at": "2026-12-24T09:46:23.397194+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://cea.lk/web/si/services",
+      "source": "https://cea.lk/web/si/services",
+      "observed_at": "2026-12-24T09:46:23.397197+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "observed_at": "2026-12-24T09:46:23.397200+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "observed_at": "2026-12-24T09:46:23.397202+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "observed_at": "2026-12-24T09:46:23.397205+05:30"
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "https://cea.lk/",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/index.php/si",
       "data": {
-        "value": "0950635027"
+        "value": "011-2888999 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://cea.lk/",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/index.php/si",
       "data": {
-        "value": "0950635027"
+        "value": "011-2872278"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "https://cea.lk/",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/index.php/si",
       "data": {
-        "value": "0950635027"
+        "value": "011-2873448 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://cea.lk/",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/index.php/si",
       "data": {
-        "value": "0950635027"
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/index.php/si",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://cea.lk/web/images/pdf/2025/Wastemgmt/BASIC_INFORMATION_QUESTIONNAIRE__FOR_PLASTIC_RELATED_PROJECTS_FOR_SRI_LANKA.docx",
+      "source": "https://cea.lk/web/index.php/en",
+      "data": {
+        "value": "https://cea.lk/web/images/pdf/2025/Wastemgmt/BASIC_INFORMATION_QUESTIONNAIRE__FOR_PLASTIC_RELATED_PROJECTS_FOR_SRI_LANKA.docx"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "http://cea.lk/web/index.php/si",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "http://cea.lk/web/index.php/si",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "http://cea.lk/web/index.php/si",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "http://cea.lk/web/index.php/si",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "http://cea.lk/web/index.php/si",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "http://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "http://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "http://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "http://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "http://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://cea.lk/web/index.php/ta",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: http://cea.lk/web/images/pdf/2025/Wastemgmt/BASIC_INFORMATION_QUESTIONNAIRE__FOR_PLASTIC_RELATED_PROJECTS_FOR_SRI_LANKA.docx",
+      "source": "http://cea.lk/web/index.php/en",
+      "data": {
+        "value": "http://cea.lk/web/images/pdf/2025/Wastemgmt/BASIC_INFORMATION_QUESTIONNAIRE__FOR_PLASTIC_RELATED_PROJECTS_FOR_SRI_LANKA.docx"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0941128766",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "0941128766"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0117877282 ",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "0117877282 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0117877281 ",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "0117877281 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0112867263 ",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "0112867263 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: <script type='text/javascript'>\n <!--\n var prefix = 'ma' + 'il' + 'to';\n var path = 'hr' + 'ef' + '=';\n var addy19176 = 'wmpg' + '@';\n addy19176 = addy19176 + 'cea' + '.' + 'lk';\n document.write('<a ' + path + '\\'' + prefix + ':' + addy19176 + '\\'>');\n document.write(addy19176);\n document.write('<\\/a>');\n //-->\\n </script><script type='text/javascript'>\n <!--\n document.write('<span style=\\'display: none;\\'>');\n //-->\n </script>This email address is being protected from spambots. You need JavaScript enabled to view it.\n <script type='text/javascript'>\n <!--\n document.write('</');\n document.write('span>');\n //-->\n </script>",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "<script type='text/javascript'>\n <!--\n var prefix = 'ma' + 'il' + 'to';\n var path = 'hr' + 'ef' + '=';\n var addy19176 = 'wmpg' + '@';\n addy19176 = addy19176 + 'cea' + '.' + 'lk';\n document.write('<a ' + path + '\\'' + prefix + ':' + addy19176 + '\\'>');\n document.write(addy19176);\n document.write('<\\/a>');\n //-->\\n </script><script type='text/javascript'>\n <!--\n document.write('<span style=\\'display: none;\\'>');\n //-->\n </script>This email address is being protected from spambots. You need JavaScript enabled to view it.\n <script type='text/javascript'>\n <!--\n document.write('</');\n document.write('span>');\n //-->\n </script>"
+      }
+    },
+    {
+      "check": "postal_address",
+      "status": "pass",
+      "detail": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. <!-- document.write('</'); document.write('spa",
+      "source": "https://cea.lk/web/si/services",
+      "data": {
+        "value": "is being protected from spambots. You need JavaScript enabled to view it. <!-- document.write('</'); document.write('spa"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "data": {
+        "value": "011-2873447"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2888999 ",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "data": {
+        "value": "011-2888999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872278",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "data": {
+        "value": "011-2872278"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873448 ",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "data": {
+        "value": "011-2873448 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2872419",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "data": {
+        "value": "011-2872419"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011-2873447",
+      "source": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "data": {
+        "value": "011-2873447"
       }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 28351 visible characters across 14 pages",
       "source": "https://cea.lk/"
     }
   ],
@@ -118,7 +734,7 @@
       "domain": "cea.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "cea.lk",
@@ -132,8 +748,8 @@
       "status_code": 200,
       "final_url": "https://cea.lk/",
       "redirects": [],
-      "elapsed_ms": 715,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1050,
+      "content_type": "text/html",
       "error": null
     },
     {
@@ -141,8 +757,8 @@
       "status_code": 200,
       "final_url": "http://cea.lk/",
       "redirects": [],
-      "elapsed_ms": 459,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1200,
+      "content_type": "text/html",
       "error": null
     },
     {
@@ -150,8 +766,8 @@
       "status_code": 200,
       "final_url": "https://cea.lk/",
       "redirects": [],
-      "elapsed_ms": 692,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 835,
+      "content_type": "text/html",
       "error": null
     },
     {
@@ -159,7 +775,97 @@
       "status_code": 200,
       "final_url": "http://cea.lk/",
       "redirects": [],
-      "elapsed_ms": 481,
+      "elapsed_ms": 1603,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/index.php/si",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/index.php/si",
+      "redirects": [],
+      "elapsed_ms": 2554,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/index.php/ta",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/index.php/ta",
+      "redirects": [],
+      "elapsed_ms": 2519,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/index.php/en",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/index.php/en",
+      "redirects": [],
+      "elapsed_ms": 2420,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "http://cea.lk/web/index.php/si",
+      "status_code": 200,
+      "final_url": "http://cea.lk/web/index.php/si",
+      "redirects": [],
+      "elapsed_ms": 2677,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "http://cea.lk/web/index.php/ta",
+      "status_code": 200,
+      "final_url": "http://cea.lk/web/index.php/ta",
+      "redirects": [],
+      "elapsed_ms": 1589,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "http://cea.lk/web/index.php/en",
+      "status_code": 200,
+      "final_url": "http://cea.lk/web/index.php/en",
+      "redirects": [],
+      "elapsed_ms": 2838,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/si/services",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/si/services",
+      "redirects": [],
+      "elapsed_ms": 3551,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "redirects": [],
+      "elapsed_ms": 1763,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "redirects": [],
+      "elapsed_ms": 3738,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "status_code": 200,
+      "final_url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "redirects": [],
+      "elapsed_ms": 2067,
       "content_type": "text/html; charset=utf-8",
       "error": null
     }
@@ -167,27 +873,87 @@
   "snapshots": [
     {
       "url": "https://cea.lk/",
-      "path": "audit.output/cea.lk/20261223.0939/snapshots/page-01-857c91316de7.html",
-      "sha256": "857c91316de78a60dc9eb4af6f25ffac83976274f63612bed129c5ff6df9a160",
-      "bytes": 12169
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-01-58d0c709d86f.html",
+      "sha256": "58d0c709d86f7dd191055a311344206c521f083d26f864c19fc470932d53503b",
+      "bytes": 2069
     },
     {
       "url": "http://cea.lk/",
-      "path": "audit.output/cea.lk/20261223.0939/snapshots/page-02-0416f25db482.html",
-      "sha256": "0416f25db482a969cac23c49c0ffc51889cb4ff8f597c42202f1df31c4ec3151",
-      "bytes": 12134
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-02-58d0c709d86f.html",
+      "sha256": "58d0c709d86f7dd191055a311344206c521f083d26f864c19fc470932d53503b",
+      "bytes": 2069
     },
     {
       "url": "https://cea.lk/",
-      "path": "audit.output/cea.lk/20261223.0939/snapshots/page-03-19058fd22e0b.html",
-      "sha256": "19058fd22e0b34a00c9591be69a194a3e1a43aa351c9cd189654850fad83130a",
-      "bytes": 12190
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-03-58d0c709d86f.html",
+      "sha256": "58d0c709d86f7dd191055a311344206c521f083d26f864c19fc470932d53503b",
+      "bytes": 2069
     },
     {
       "url": "http://cea.lk/",
-      "path": "audit.output/cea.lk/20261223.0939/snapshots/page-04-5b159ca91be7.html",
-      "sha256": "5b159ca91be763cb337def1472bb5de08de7c721ffaa7ce6db08c282a9041ded",
-      "bytes": 12198
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-04-58d0c709d86f.html",
+      "sha256": "58d0c709d86f7dd191055a311344206c521f083d26f864c19fc470932d53503b",
+      "bytes": 2069
+    },
+    {
+      "url": "https://cea.lk/web/index.php/si",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-05-28ea8a29ad51.html",
+      "sha256": "28ea8a29ad514d76061f98448d7c2b148d439ba998b40ba8569fbaa64c6d8a30",
+      "bytes": 58864
+    },
+    {
+      "url": "https://cea.lk/web/index.php/ta",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-06-244e2b30146a.html",
+      "sha256": "244e2b30146a178bb2a3b6bad12d347f8559c516454f4262c17e04611bdb57d9",
+      "bytes": 74000
+    },
+    {
+      "url": "https://cea.lk/web/index.php/en",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-07-617eca298134.html",
+      "sha256": "617eca29813408cb41415cbb6e0d151668ed707eb1822e0061652e4f0f29ba3c",
+      "bytes": 50285
+    },
+    {
+      "url": "http://cea.lk/web/index.php/si",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-08-b15057e6bc55.html",
+      "sha256": "b15057e6bc55c54250614087c0e86ecdbd1fd648b759b8ffcccde546f898fa72",
+      "bytes": 58852
+    },
+    {
+      "url": "http://cea.lk/web/index.php/ta",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-09-d37d966a66a2.html",
+      "sha256": "d37d966a66a2ac115f0b69d8566fc03da2437f513a0a990e64fd695951ac0e25",
+      "bytes": 73988
+    },
+    {
+      "url": "http://cea.lk/web/index.php/en",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-10-d82b8c003b6c.html",
+      "sha256": "d82b8c003b6c39c7ce8e05ba928857e4aa0c2d790cd993212b518de01e096b3f",
+      "bytes": 50273
+    },
+    {
+      "url": "https://cea.lk/web/si/services",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-11-7bd01f7d48a9.html",
+      "sha256": "7bd01f7d48a9385badd4a1416dfb2ab39e22e208d1b8871611d5e6b323b8add9",
+      "bytes": 397958
+    },
+    {
+      "url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/administration-unit",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-12-c1f08101bc31.html",
+      "sha256": "c1f08101bc311d01b828d5ff6776a01550e4ab4229270eee3e4343af4a33eb51",
+      "bytes": 43808
+    },
+    {
+      "url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/human-resources-unit",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-13-2d60b8b67ebc.html",
+      "sha256": "2d60b8b67ebc7cfcae6795f7e6d2ddeb8adcf219f569ee4f82fee6decd652920",
+      "bytes": 44119
+    },
+    {
+      "url": "https://cea.lk/web/si/2013-05-07-07-51-07/hrd-admin-finance-division/finance-unit",
+      "path": "audit.output/cea.lk/20261224.0945/snapshots/page-14-d2bf086b2984.html",
+      "sha256": "d2bf086b2984a7ff93d0e3ef51e6bfa623e5d8d99da5bb40ad9e159fdb57bc9f",
+      "bytes": 42861
     }
   ],
   "reviewer_decisions": [],
@@ -203,8 +969,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -216,26 +982,26 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
@@ -272,18 +1038,80 @@
     {
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
-      "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "status": "pass",
+      "reason": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. <!-- document.write('</'); document.write('spa; Phone: 011-2888999 (9 phone numbers found); Email: <script type='text/javascript'>\n <!--\n var prefix = 'ma' + 'il' + 'to';\n var path = 'hr' + 'ef' + '=';\n var addy19176 = 'wmpg' + '@';\n addy19176 = addy19176 + 'cea' + '.' + 'lk';\n document.write('<a ' + path + '\\'' + prefix + ':' + addy19176 + '\\'>');\n document.write(addy19176);\n document.write('<\\/a>');\n //-->\\n </script><script type='text/javascript'>\n <!--\n document.write('<span style=\\'display: none;\\'>');\n //-->\n </script>This email address is being protected from spambots. You need JavaScript enabled to view it.\n <script type='text/javascript'>\n <!--\n document.write('</');\n document.write('span>');\n //-->\n </script>; Published named responsibility: division",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published postal address: is being protected from spambots. You need JavaScript enabled to view it. <!-- document.write('</'); document.write('spa"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 011-2888999 (9 phone numbers found); Email: <script type='text/javascript'>\n <!--\n var prefix = 'ma' + 'il' + 'to';\n var path = 'hr' + 'ef' + '=';\n var addy19176 = 'wmpg' + '@';\n addy19176 = addy19176 + 'cea' + '.' + 'lk';\n document.write('<a ' + path + '\\'' + prefix + ':' + addy19176 + '\\'>');\n document.write(addy19176);\n document.write('<\\/a>');\n //-->\\n </script><script type='text/javascript'>\n <!--\n document.write('<span style=\\'display: none;\\'>');\n //-->\n </script>This email address is being protected from spambots. You need JavaScript enabled to view it.\n <script type='text/javascript'>\n <!--\n document.write('</');\n document.write('span>');\n //-->\n </script>"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: division"
+        }
+      ]
     },
     {
       "level": 3,
       "description": "To pass `Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.",
       "status": "inconclusive",
-      "reason": "Not run because Level 2 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing eligibility criteria evidence found; No passing required documents evidence found; No passing fees and payment evidence found; No passing processing time evidence found; No passing published update date evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "eligibility_criteria",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing eligibility criteria evidence found"
+        },
+        {
+          "name": "required_documents",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing required documents evidence found"
+        },
+        {
+          "name": "fees_and_payment",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing fees and payment evidence found"
+        },
+        {
+          "name": "legal_basis",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published legal basis: regulations"
+        },
+        {
+          "name": "processing_time",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing processing time evidence found"
+        },
+        {
+          "name": "downloadable_form",
+          "level": 3,
+          "status": "pass",
+          "reason": "Published downloadable form: https://cea.lk/web/images/pdf/2025/Wastemgmt/BASIC_INFORMATION_QUESTIONNAIRE__FOR_PLASTIC_RELATED_PROJECTS_FOR_SRI_LANKA.docx"
+        },
+        {
+          "name": "published_update_date",
+          "level": 3,
+          "status": "inconclusive",
+          "reason": "No passing published update date evidence found"
+        }
+      ]
     },
     {
       "level": 4,
@@ -303,7 +1131,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.29",
+    "egress_ip": "40.76.184.119",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

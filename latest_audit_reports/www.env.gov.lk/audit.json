@@ -1,18 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "93ee85d3-6032-44e6-b526-a495d7490a94",
+  "audit_id": "7c6d338a-eff7-4928-846d-dec70eb4d6f0",
   "url": "https://www.env.gov.lk/",
   "normalized_url": "https://www.env.gov.lk/",
-  "started_at": "2026-12-23T10:18:51.496502+05:30",
-  "completed_at": "2026-12-23T10:18:55.946413+05:30",
+  "started_at": "2026-12-24T10:29:22.804034+05:30",
+  "completed_at": "2026-12-24T10:29:59.246243+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "domain_not_parked: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "site_not_defaced: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "content_relevant: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
-      "hosting_configured: Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -20,88 +26,1238 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-23T10:18:51.975700+05:30"
+      "observed_at": "2026-12-24T10:29:23.246656+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-23T10:18:51.975724+05:30"
+      "observed_at": "2026-12-24T10:29:23.246681+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-23T10:18:52.438765+05:30"
+      "observed_at": "2026-12-24T10:29:24.048999+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 1: HTTP 200 at https://www.env.gov.lk/",
       "source": "https://www.env.gov.lk/",
-      "observed_at": "2026-12-23T10:18:55.926786+05:30"
+      "observed_at": "2026-12-24T10:29:58.792227+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 2: HTTP 200 at http://www.env.gov.lk/",
       "source": "http://www.env.gov.lk/",
-      "observed_at": "2026-12-23T10:18:55.926810+05:30"
+      "observed_at": "2026-12-24T10:29:58.792252+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 3: HTTP 200 at https://www.env.gov.lk/",
       "source": "https://www.env.gov.lk/",
-      "observed_at": "2026-12-23T10:18:55.926813+05:30"
+      "observed_at": "2026-12-24T10:29:58.792257+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 4: HTTP 200 at http://www.env.gov.lk/",
       "source": "http://www.env.gov.lk/",
-      "observed_at": "2026-12-23T10:18:55.926816+05:30"
+      "observed_at": "2026-12-24T10:29:58.792260+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://www.env.gov.lk/web/index.php?lang=en",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "observed_at": "2026-12-24T10:29:58.792263+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.env.gov.lk/web/index.php?lang=si",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "observed_at": "2026-12-24T10:29:58.792266+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.env.gov.lk/web/index.php?lang=ta",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "observed_at": "2026-12-24T10:29:58.792269+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at http://www.env.gov.lk/web/index.php?lang=en",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "observed_at": "2026-12-24T10:29:58.792271+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at http://www.env.gov.lk/web/index.php?lang=si",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "observed_at": "2026-12-24T10:29:58.792274+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at http://www.env.gov.lk/web/index.php?lang=ta",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "observed_at": "2026-12-24T10:29:58.792277+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "observed_at": "2026-12-24T10:29:58.792280+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "observed_at": "2026-12-24T10:29:58.792282+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "observed_at": "2026-12-24T10:29:58.792285+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "observed_at": "2026-12-24T10:29:58.792287+05:30"
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "https://www.env.gov.lk/",
+      "detail": "Published phone: 0949349760",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0950635027"
+        "value": "0949349760"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://www.env.gov.lk/",
+      "detail": "Published phone: 0.361187465",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0950635027"
+        "value": "0.361187465"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "https://www.env.gov.lk/",
+      "detail": "Published phone: 0973062122",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0950635027"
+        "value": "0973062122"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: 0950635027",
-      "source": "http://www.env.gov.lk/",
+      "detail": "Published phone: 0.788894997",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
       "data": {
-        "value": "0950635027"
+        "value": "0.788894997"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0731170973",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0731170973"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0588637924",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0588637924"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "+94 11 2034100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0544255085",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0544255085"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0357339197",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0357339197"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 021-01-19-10-2",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "021-01-19-10-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0219028062",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0219028062"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.916016427",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0.916016427"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0385352498",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0385352498"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0302363936",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0302363936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100 ",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "+94 11 2034100 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@env.gov.lk",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "info@env.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "fail",
+      "detail": "Published published update date: 2021-01-19",
+      "source": "https://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "2021-01-19"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0701180100 ",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0701180100 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0949349760",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0949349760"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.361187465",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0.361187465"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0973062122",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0973062122"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.788894997",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0.788894997"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0731170973",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0731170973"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0588637924",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0588637924"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "+94 11 2034100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0544255085",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0544255085"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0385352498",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0385352498"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 021-01-19-10-2",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "021-01-19-10-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0219028062",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0219028062"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.916016427",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0.916016427"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0357339197",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0357339197"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0302363936",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0302363936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100 ",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "+94 11 2034100 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@env.gov.lk",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "info@env.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "fail",
+      "detail": "Published published update date: 2021-01-19",
+      "source": "https://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "2021-01-19"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0701180100 ",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0701180100 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0949349760",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0949349760"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.361187465",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.361187465"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0973062122",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0973062122"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.788894997",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.788894997"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0731170973",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0731170973"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0588637924",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0588637924"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2034100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0544255085",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0544255085"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0357339197",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0357339197"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 021-01-19-10-2",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "021-01-19-10-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0219028062",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0219028062"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.916016427",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.916016427"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0385352498",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0385352498"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0302363936",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0302363936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100 ",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2034100 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@env.gov.lk",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "info@env.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0949349760",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0949349760"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.361187465",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0.361187465"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0973062122",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0973062122"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.788894997",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0.788894997"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0731170973",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0731170973"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0588637924",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0588637924"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "+94 11 2034100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0544255085",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0544255085"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0357339197",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0357339197"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 021-01-19-10-2",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "021-01-19-10-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0219028062",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0219028062"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.916016427",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0.916016427"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0385352498",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0385352498"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0302363936",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "0302363936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100 ",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "+94 11 2034100 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@env.gov.lk",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "info@env.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "fail",
+      "detail": "Published published update date: 2021-01-19",
+      "source": "http://www.env.gov.lk/web/index.php?lang=en",
+      "data": {
+        "value": "2021-01-19"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0701180100 ",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0701180100 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0949349760",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0949349760"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.361187465",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0.361187465"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0973062122",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0973062122"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.788894997",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0.788894997"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0731170973",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0731170973"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0588637924",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0588637924"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "+94 11 2034100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0544255085",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0544255085"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0385352498",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0385352498"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 021-01-19-10-2",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "021-01-19-10-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0219028062",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0219028062"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.916016427",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0.916016427"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0357339197",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0357339197"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0302363936",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "0302363936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100 ",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "+94 11 2034100 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@env.gov.lk",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "info@env.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "fail",
+      "detail": "Published published update date: 2021-01-19",
+      "source": "http://www.env.gov.lk/web/index.php?lang=si",
+      "data": {
+        "value": "2021-01-19"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0701180100 ",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0701180100 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0949349760",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0949349760"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.361187465",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.361187465"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0973062122",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0973062122"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.788894997",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.788894997"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0731170973",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0731170973"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0588637924",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0588637924"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2034100"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0544255085",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0544255085"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0357339197",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0357339197"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 021-01-19-10-2",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "021-01-19-10-2"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0219028062",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0219028062"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0.916016427",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0.916016427"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0385352498",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0385352498"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0302363936",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "0302363936"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 2034100 ",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "+94 11 2034100 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@env.gov.lk",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "info@env.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 21 December 2026",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "data": {
+        "value": "21 December 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 21 December 2026",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "data": {
+        "value": "21 December 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 21 December 2026",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "data": {
+        "value": "21 December 2026"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 21 December 2026",
+      "source": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "data": {
+        "value": "21 December 2026"
       }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 10341 visible characters across 14 pages",
       "source": "https://www.env.gov.lk/"
     }
   ],
@@ -132,8 +1288,8 @@
       "status_code": 200,
       "final_url": "https://www.env.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 700,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1053,
+      "content_type": "text/html",
       "error": null
     },
     {
@@ -141,8 +1297,8 @@
       "status_code": 200,
       "final_url": "http://www.env.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 502,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 798,
+      "content_type": "text/html",
       "error": null
     },
     {
@@ -150,8 +1306,8 @@
       "status_code": 200,
       "final_url": "https://www.env.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 691,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1077,
+      "content_type": "text/html",
       "error": null
     },
     {
@@ -159,35 +1315,185 @@
       "status_code": 200,
       "final_url": "http://www.env.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 482,
-      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 540,
+      "content_type": "text/html",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php?lang=en",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php?lang=en",
+      "redirects": [],
+      "elapsed_ms": 3597,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php?lang=si",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php?lang=si",
+      "redirects": [],
+      "elapsed_ms": 3410,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "redirects": [],
+      "elapsed_ms": 3429,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.env.gov.lk/web/index.php?lang=en",
+      "status_code": 200,
+      "final_url": "http://www.env.gov.lk/web/index.php?lang=en",
+      "redirects": [],
+      "elapsed_ms": 3828,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.env.gov.lk/web/index.php?lang=si",
+      "status_code": 200,
+      "final_url": "http://www.env.gov.lk/web/index.php?lang=si",
+      "redirects": [],
+      "elapsed_ms": 3625,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "status_code": 200,
+      "final_url": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "redirects": [],
+      "elapsed_ms": 3186,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "redirects": [],
+      "elapsed_ms": 1970,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "redirects": [],
+      "elapsed_ms": 1527,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "redirects": [],
+      "elapsed_ms": 2364,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "status_code": 200,
+      "final_url": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "redirects": [],
+      "elapsed_ms": 2097,
+      "content_type": "text/html; charset=UTF-8",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://www.env.gov.lk/",
-      "path": "audit.output/www.env.gov.lk/20261223.1018/snapshots/page-01-eb7bcfcfda54.html",
-      "sha256": "eb7bcfcfda542b8a1736da975d14a79ba413acba55ff38e475d15d17f2af58ed",
-      "bytes": 12107
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-01-d2fbc04739b2.html",
+      "sha256": "d2fbc04739b229e91d63990482daf3f74214f39e3de90e1cfd714dba3620ffbb",
+      "bytes": 8599
     },
     {
       "url": "http://www.env.gov.lk/",
-      "path": "audit.output/www.env.gov.lk/20261223.1018/snapshots/page-02-fbdc84137928.html",
-      "sha256": "fbdc84137928d67b45eee6d380ad8bfbaf30dd3fe9fa4a86874fbbbee52bde9f",
-      "bytes": 12262
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-02-d2fbc04739b2.html",
+      "sha256": "d2fbc04739b229e91d63990482daf3f74214f39e3de90e1cfd714dba3620ffbb",
+      "bytes": 8599
     },
     {
       "url": "https://www.env.gov.lk/",
-      "path": "audit.output/www.env.gov.lk/20261223.1018/snapshots/page-03-6e26eed8ec9f.html",
-      "sha256": "6e26eed8ec9fd50a7ca92c446bb9a9601fbe5683b4748df630a9be415f81e705",
-      "bytes": 12178
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-03-d2fbc04739b2.html",
+      "sha256": "d2fbc04739b229e91d63990482daf3f74214f39e3de90e1cfd714dba3620ffbb",
+      "bytes": 8599
     },
     {
       "url": "http://www.env.gov.lk/",
-      "path": "audit.output/www.env.gov.lk/20261223.1018/snapshots/page-04-43c79c81a2cd.html",
-      "sha256": "43c79c81a2cd0e4e69bc3e9bfb6badfd2e0460450f7632f08e1006aa55c3f7bc",
-      "bytes": 12046
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-04-d2fbc04739b2.html",
+      "sha256": "d2fbc04739b229e91d63990482daf3f74214f39e3de90e1cfd714dba3620ffbb",
+      "bytes": 8599
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php?lang=en",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-05-e6162238f076.html",
+      "sha256": "e6162238f0761b8aa983732c14c9d425083ea506f2441dc831296468e1769638",
+      "bytes": 177736
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php?lang=si",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-06-3f0fa65c40de.html",
+      "sha256": "3f0fa65c40deb7165ebca8b8077918476d36924ff514ff62fd004797b1f3d55c",
+      "bytes": 159383
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php?lang=ta",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-07-234bdde5f68b.html",
+      "sha256": "234bdde5f68ba7e8ffcf6675668c4c7f0924041f1526801f8faa5c9e9da5cbfa",
+      "bytes": 161062
+    },
+    {
+      "url": "http://www.env.gov.lk/web/index.php?lang=en",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-08-b9c129fb99be.html",
+      "sha256": "b9c129fb99bee64fc8ca0938e56d1dcb7e2345d7f456d61f2514ee25a2cb35e1",
+      "bytes": 177728
+    },
+    {
+      "url": "http://www.env.gov.lk/web/index.php?lang=si",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-09-a18032c8d76e.html",
+      "sha256": "a18032c8d76e4c4529559f47773667c1ce131f224af81480d420e3ee79b79ff9",
+      "bytes": 159375
+    },
+    {
+      "url": "http://www.env.gov.lk/web/index.php?lang=ta",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-10-b3a13b3894df.html",
+      "sha256": "b3a13b3894df115476b41409aec71520ca4e6a2f7adb786ed260165af255b854",
+      "bytes": 161054
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/administration-division",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-11-f4753161d65d.html",
+      "sha256": "f4753161d65d9101f2c01618277b7d5750945bf391df55ec831988507392c41a",
+      "bytes": 40139
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/accounts",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-12-a54f865f7324.html",
+      "sha256": "a54f865f732454a2ae2129aee63bfd6189afa9382490a402eb41645169d7390e",
+      "bytes": 38731
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-13-278d8d3b6018.html",
+      "sha256": "278d8d3b60185a14106a32a923b74d5b8455332f4b8bd0ac2eb00f4bcd280b32",
+      "bytes": 42654
+    },
+    {
+      "url": "https://www.env.gov.lk/web/index.php/en/divisions/air-resources-and-national-ozone-unit/publications",
+      "path": "audit.output/www.env.gov.lk/20261224.1029/snapshots/page-14-9a1b39275fc2.html",
+      "sha256": "9a1b39275fc212f1578276f818108da8b1c6ed22cfd218d4c7e122b31c13c946",
+      "bytes": 46106
     }
   ],
   "reviewer_decisions": [],
@@ -203,8 +1509,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200; Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -216,26 +1522,26 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 80 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
@@ -273,9 +1579,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 0949349760 (15 phone numbers found); Email: info@env.gov.lk"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: division"
+        }
+      ]
     },
     {
       "level": 3,
@@ -303,7 +1628,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.29",
+    "egress_ip": "40.76.184.119",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

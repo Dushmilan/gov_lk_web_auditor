@@ -1,16 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "34bf8bf4-b45c-469b-b78f-29173305f78d",
+  "audit_id": "d4bddb96-be58-49ae-bf62-1e0c8f79e884",
   "url": "https://data.gov.lk/",
   "normalized_url": "https://data.gov.lk/",
-  "started_at": "2026-12-23T09:29:52.868040+05:30",
-  "completed_at": "2026-12-23T09:29:59.455531+05:30",
+  "started_at": "2026-12-24T09:35:22.757556+05:30",
+  "completed_at": "2026-12-24T09:35:43.347898+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "tls_browser_trusted: Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-      "tls_not_expired: TLS certificate has expired"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -18,47 +26,195 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-23T09:29:53.158967+05:30"
+      "observed_at": "2026-12-24T09:35:23.271459+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-23T09:29:53.158989+05:30"
+      "observed_at": "2026-12-24T09:35:23.271489+05:30"
     },
     {
-      "check": "tls_expired",
-      "status": "fail",
-      "detail": "TLS certificate has expired",
-      "observed_at": "2026-12-23T09:29:53.998685+05:30"
+      "check": "tls",
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-24T09:35:24.009451+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://data.gov.lk/",
       "source": "https://data.gov.lk/",
-      "observed_at": "2026-12-23T09:29:59.455338+05:30"
+      "observed_at": "2026-12-24T09:35:43.065508+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 2: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://data.gov.lk/",
       "source": "http://data.gov.lk/",
-      "observed_at": "2026-12-23T09:29:59.455358+05:30"
+      "observed_at": "2026-12-24T09:35:43.065528+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 3: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://data.gov.lk/",
       "source": "https://data.gov.lk/",
-      "observed_at": "2026-12-23T09:29:59.455361+05:30"
+      "observed_at": "2026-12-24T09:35:43.065532+05:30"
     },
     {
-      "check": "tls_browser_error",
-      "status": "fail",
-      "detail": "Probe 4: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://data.gov.lk/",
       "source": "http://data.gov.lk/",
-      "observed_at": "2026-12-23T09:29:59.455363+05:30"
+      "observed_at": "2026-12-24T09:35:43.065536+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://data.gov.lk/8-principles-open-government-data",
+      "source": "https://data.gov.lk/8-principles-open-government-data",
+      "observed_at": "2026-12-24T09:35:43.065538+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://data.gov.lk/search/type/dataset",
+      "source": "https://data.gov.lk/search/type/dataset",
+      "observed_at": "2026-12-24T09:35:43.065541+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://data.gov.lk/suggest-data",
+      "source": "https://data.gov.lk/suggest-data",
+      "observed_at": "2026-12-24T09:35:43.065544+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://data.gov.lk/request-datasets",
+      "source": "https://data.gov.lk/request-datasets",
+      "observed_at": "2026-12-24T09:35:43.065547+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://data.gov.lk/forums/open-data",
+      "source": "https://data.gov.lk/forums/open-data",
+      "observed_at": "2026-12-24T09:35:43.065549+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://data.gov.lk/search/field_topic/agriculture-and-livelihood-18",
+      "source": "https://data.gov.lk/search/field_topic/agriculture-and-livelihood-18",
+      "observed_at": "2026-12-24T09:35:43.065552+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "source": "https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "observed_at": "2026-12-24T09:35:43.065554+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://data.gov.lk/search/field_topic/travel-70",
+      "source": "https://data.gov.lk/search/field_topic/travel-70",
+      "observed_at": "2026-12-24T09:35:43.065557+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://data.gov.lk/search/field_topic/information-technology-cyber-security-65",
+      "source": "https://data.gov.lk/search/field_topic/information-technology-cyber-security-65",
+      "observed_at": "2026-12-24T09:35:43.065560+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://data.gov.lk/search/field_topic/information-technology-%26-cyber-security-65",
+      "source": "https://data.gov.lk/search/field_topic/information-technology-%26-cyber-security-65",
+      "observed_at": "2026-12-24T09:35:43.065562+05:30"
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://data.gov.lk/search/type/dataset",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://data.gov.lk/search/field_topic/agriculture-and-livelihood-18",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0693359375 ",
+      "source": "https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "data": {
+        "value": "0693359375 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0678710937",
+      "source": "https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "data": {
+        "value": "0678710937"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04296875 5.8",
+      "source": "https://data.gov.lk/search/field_topic/travel-70",
+      "data": {
+        "value": "04296875 5.8"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 001953125 9.",
+      "source": "https://data.gov.lk/search/field_topic/travel-70",
+      "data": {
+        "value": "001953125 9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 001953125 5.",
+      "source": "https://data.gov.lk/search/field_topic/travel-70",
+      "data": {
+        "value": "001953125 5."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 04296875 9.8",
+      "source": "https://data.gov.lk/search/field_topic/travel-70",
+      "data": {
+        "value": "04296875 9.8"
+      }
+    },
+    {
+      "check": "page_text",
+      "status": "pass",
+      "detail": "Substantive page content: 7408 visible characters across 14 pages",
+      "source": "https://data.gov.lk/"
     }
   ],
   "observations": [
@@ -78,49 +234,228 @@
     },
     {
       "host": "data.gov.lk",
-      "status": "expired",
-      "expires_at": "2023-10-17T15:59:12+05:30",
+      "status": "valid",
+      "expires_at": "2027-03-23T23:56:43+05:30",
       "hostname_valid": true,
-      "detail": "TLS certificate has expired"
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://data.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 1108,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://data.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/",
+      "redirects": [
+        "https://data.gov.lk/"
+      ],
+      "elapsed_ms": 829,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "https://data.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 1098,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     },
     {
       "url": "http://data.gov.lk/",
-      "status_code": null,
-      "final_url": null,
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/",
+      "redirects": [
+        "https://data.gov.lk/"
+      ],
+      "elapsed_ms": 1132,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/8-principles-open-government-data",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/8-principles-open-government-data",
       "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+      "elapsed_ms": 1108,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/search/type/dataset",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/search/type/dataset",
+      "redirects": [],
+      "elapsed_ms": 1181,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/suggest-data",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/suggest-data",
+      "redirects": [],
+      "elapsed_ms": 837,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/request-datasets",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/request-datasets",
+      "redirects": [],
+      "elapsed_ms": 838,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/forums/open-data",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/forums/open-data",
+      "redirects": [],
+      "elapsed_ms": 820,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/agriculture-and-livelihood-18",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/search/field_topic/agriculture-and-livelihood-18",
+      "redirects": [],
+      "elapsed_ms": 867,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "redirects": [],
+      "elapsed_ms": 1112,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/travel-70",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/search/field_topic/travel-70",
+      "redirects": [],
+      "elapsed_ms": 1125,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/information-technology-cyber-security-65",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/search/field_topic/information-technology-cyber-security-65",
+      "redirects": [],
+      "elapsed_ms": 1145,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/information-technology-%26-cyber-security-65",
+      "status_code": 200,
+      "final_url": "https://data.gov.lk/search/field_topic/information-technology-%26-cyber-security-65",
+      "redirects": [],
+      "elapsed_ms": 900,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
     }
   ],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "url": "https://data.gov.lk/",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-01-496b3d90700b.html",
+      "sha256": "496b3d90700bd43acc19f8a4d210a91c39d2c887ae8b0ccecd2b357e19abf009",
+      "bytes": 43270
+    },
+    {
+      "url": "https://data.gov.lk/",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-02-fe2bd90937b2.html",
+      "sha256": "fe2bd90937b2059eafff2bbd311e26b2b30010b9849ff0515d6a3b20882ca7a2",
+      "bytes": 43270
+    },
+    {
+      "url": "https://data.gov.lk/",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-03-15b10362de6f.html",
+      "sha256": "15b10362de6fd546c5019197672e86ed6967cb3143330545c8721c0f52998022",
+      "bytes": 43270
+    },
+    {
+      "url": "https://data.gov.lk/",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-04-d176d51a2254.html",
+      "sha256": "d176d51a22544feb559e568cde14ee3bac8b42d0691657c69f6ccb3b2eab1205",
+      "bytes": 43270
+    },
+    {
+      "url": "https://data.gov.lk/8-principles-open-government-data",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-05-2a9f33048572.html",
+      "sha256": "2a9f330485728061d0a16466481ab68a6a02f6cf519856e19fc2f964c78e3f9b",
+      "bytes": 22843
+    },
+    {
+      "url": "https://data.gov.lk/search/type/dataset",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-06-d2a057a5ac50.html",
+      "sha256": "d2a057a5ac507d0cfb10a6c4c037bd97edf169b6a838464083583c003bb010eb",
+      "bytes": 76169
+    },
+    {
+      "url": "https://data.gov.lk/suggest-data",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-07-3ee74d8839c9.html",
+      "sha256": "3ee74d8839c920251a313680c869d7188856b45a55ab97cb73f8df8a25d2b01c",
+      "bytes": 28163
+    },
+    {
+      "url": "https://data.gov.lk/request-datasets",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-08-77234effaff3.html",
+      "sha256": "77234effaff3744f9dfdb8edc0fbbcf9edbe71ee2dd0ff19c240c41fab03a4bd",
+      "bytes": 33665
+    },
+    {
+      "url": "https://data.gov.lk/forums/open-data",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-09-ef55d9832563.html",
+      "sha256": "ef55d983256370a9ec59d80f59ad2384bfbe20a5ba374b9522374e8fcefcca80",
+      "bytes": 25107
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/agriculture-and-livelihood-18",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-10-b3683228d68e.html",
+      "sha256": "b3683228d68e91e5b6f008689244396aeae97049a14d29a6cfe730e44c83159f",
+      "bytes": 58799
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/tourism-and-leisure-71",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-11-0da7cb982fb7.html",
+      "sha256": "0da7cb982fb72babb04bc5b6a770c7dd2171924282818e68fc914d6d665109ff",
+      "bytes": 32716
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/travel-70",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-12-53f39fafdb08.html",
+      "sha256": "53f39fafdb088b9486dbe8d137903dfbf14678d3e256ea79ac60f1d79de01586",
+      "bytes": 33485
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/information-technology-cyber-security-65",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-13-84f45af46351.html",
+      "sha256": "84f45af463514396893a774560b01b1768009e3558d9aefa940f38dfa96942ca",
+      "bytes": 57092
+    },
+    {
+      "url": "https://data.gov.lk/search/field_topic/information-technology-%26-cyber-security-65",
+      "path": "audit.output/data.gov.lk/20261224.0935/snapshots/page-14-3bdcd300b498.html",
+      "sha256": "3bdcd300b498c831674573c6da8d4f1742a2700a5c333c77c5eabc393a2d41e1",
+      "bytes": 57117
+    }
+  ],
   "reviewer_decisions": [],
   "levels": [
     {
@@ -134,8 +469,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -147,56 +482,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No usable page was inspected"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "HTTP checks did not run"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "fail",
-          "reason": "Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "fail",
-          "reason": "TLS certificate has expired"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "TLS hostname check did not run"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -204,9 +539,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found; No email evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No email evidence found"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
@@ -234,7 +588,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "3.42.157.29",
+    "egress_ip": "40.76.184.119",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

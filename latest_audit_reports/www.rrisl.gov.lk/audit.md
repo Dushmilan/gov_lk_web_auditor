@@ -1,8 +1,8 @@
 # Website Audit: https://www.rrisl.gov.lk/
 
-- Completed: 2026-12-23 10:02
+- Completed: 2026-12-24 10:11
 - Overall result: 🟠 Level 2
-- Vantage: 3.42.157.29 (US, github-actions)
+- Vantage: 40.76.184.119 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Submit Submit Quick Links Action Plan Human Resource Development Plan Annual Reports Annual Reviews Important Links Vaca; Phone: 0 11 12 13 14 1 (137 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found); Published named responsibility: director
+Published postal address: Submit Submit Quick Links Action Plan Human Resource Development Plan Annual Reports Annual Reviews Important Links Vaca; Phone: 0 31 1 2 3 4 5 6 7 (137 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Submit Submit Quick Links Action Plan Human Resource Development Plan Annual Reports Annual Reviews Important Links Vaca |
-| reachable_contacts | ✅ | Phone: 0 11 12 13 14 1 (137 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0 31 1 2 3 4 5 6 7 (137 phone numbers found); Email: dirrri@sltnet.lk (30 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌
