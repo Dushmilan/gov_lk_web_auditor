@@ -1,8 +1,8 @@
 # Website Audit: https://emb-bucharest.gov.lk/
 
-- Completed: 2026-12-24 09:59
+- Completed: 2026-12-25 09:42
 - Overall result: 🟠 Level 2
-- Vantage: 40.76.184.119 (US, github-actions)
+- Vantage: 135.18.244.84 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

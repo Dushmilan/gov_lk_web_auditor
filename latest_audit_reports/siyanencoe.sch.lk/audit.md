@@ -1,8 +1,8 @@
 # Website Audit: http://siyanencoe.sch.lk/
 
-- Completed: 2026-12-24 09:44
+- Completed: 2026-12-25 09:29
 - Overall result: ⚫ Level 0
-- Vantage: 40.76.184.119 (US, github-actions)
+- Vantage: 135.18.244.84 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -14,7 +14,7 @@ Baseline website grade
 
 To pass `🔴 Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.
 
-Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)
+Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011); TLS certificate has expired
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -26,5 +26,5 @@ Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate
 | http_available | ✅ | HTTP probes did not all fail |
 | redirect_related | ✅ | No unrelated redirect found |
 | tls_browser_trusted | ❌ | Probe 1: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011) |
-| tls_not_expired | ❓ | timed out |
-| tls_hostname_matches | ❓ | timed out |
+| tls_not_expired | ❌ | TLS certificate has expired |
+| tls_hostname_matches | ❓ | TLS hostname check did not run |

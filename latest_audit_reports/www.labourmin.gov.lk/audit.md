@@ -1,8 +1,8 @@
 # Website Audit: https://www.labourmin.gov.lk/
 
-- Completed: 2026-12-24 10:26
+- Completed: 2026-12-25 10:10
 - Overall result: 🟠 Level 2
-- Vantage: 40.76.184.119 (US, github-actions)
+- Vantage: 135.18.244.84 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: RTI Complaints Contact 6th floor, Mehewara Piyasa, Narahenpita, Colombo 05, Sri Lanka; Phone: 0112581991 (58 phone numbers found); Email: info@labourmin.gov.lk (18 email addresses found); Published named responsibility: division
+Published postal address: RTI Complaints Contact 6th floor, Mehewara Piyasa, Narahenpita, Colombo 05, Sri Lanka; Phone: +94) 11 2368165 (58 phone numbers found); Email: info@labourmin.gov.lk (18 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: RTI Complaints Contact 6th floor, Mehewara Piyasa, Narahenpita, Colombo 05, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0112581991 (58 phone numbers found); Email: info@labourmin.gov.lk (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94) 11 2368165 (58 phone numbers found); Email: info@labourmin.gov.lk (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❌

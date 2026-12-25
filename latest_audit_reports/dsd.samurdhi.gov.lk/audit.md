@@ -1,8 +1,8 @@
 # Website Audit: https://dsd.samurdhi.gov.lk/
 
-- Completed: 2026-12-24 10:15
+- Completed: 2026-12-25 09:57
 - Overall result: 🟠 Level 2
-- Vantage: 40.76.184.119 (US, github-actions)
+- Vantage: 135.18.244.84 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: 15 PM Head Office Colombo, Sri Lanka; Phone: 011-2872202 (295 phone numbers found); Email: info@samurdhi.gov.lk (25 email addresses found); Published named responsibility: director
+Published postal address: 15 PM Head Office Colombo, Sri Lanka; Phone: 011-2889002 (295 phone numbers found); Email: info@samurdhi.gov.lk (25 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: 15 PM Head Office Colombo, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 011-2872202 (295 phone numbers found); Email: info@samurdhi.gov.lk (25 email addresses found) |
+| reachable_contacts | ✅ | Phone: 011-2889002 (295 phone numbers found); Email: info@samurdhi.gov.lk (25 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

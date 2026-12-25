@@ -1,8 +1,8 @@
 # Website Audit: https://thjaffna.lk/
 
-- Completed: 2026-12-24 10:03
+- Completed: 2026-12-25 09:46
 - Overall result: 🔴 Level 1
-- Vantage: 40.76.184.119 (US, github-actions)
+- Vantage: 135.18.244.84 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
