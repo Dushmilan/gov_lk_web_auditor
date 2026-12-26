@@ -1,15 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "f0a93e70-5306-4383-8a48-49ed54d89ada",
+  "audit_id": "d4e44777-0ec1-4865-a6fd-ce1ab84d4bcb",
   "url": "https://cinnamon.gov.lk/",
   "normalized_url": "https://cinnamon.gov.lk/",
-  "started_at": "2026-12-25T09:12:21.606916+05:30",
-  "completed_at": "2026-12-25T09:12:40.811597+05:30",
+  "started_at": "2026-12-26T09:10:03.113008+05:30",
+  "completed_at": "2026-12-26T09:10:34.557273+05:30",
   "result": {
-    "status": "fail",
+    "status": "pass",
     "confidence": 1.0,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [502, 502, 502, 502]"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -17,59 +26,5082 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-25T09:12:21.981338+05:30"
+      "observed_at": "2026-12-26T09:10:13.762495+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
-      "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-25T09:12:21.981356+05:30"
+      "detail": "The read operation timed out",
+      "observed_at": "2026-12-26T09:10:13.762509+05:30"
     },
     {
       "check": "tls",
       "status": "pass",
       "detail": "TLS certificate valid",
-      "observed_at": "2026-12-25T09:12:22.633321+05:30"
+      "observed_at": "2026-12-26T09:10:14.328217+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 502 at https://cinnamon.gov.lk/",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://cinnamon.gov.lk/",
       "source": "https://cinnamon.gov.lk/",
-      "observed_at": "2026-12-25T09:12:40.809309+05:30"
+      "observed_at": "2026-12-26T09:10:31.427282+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 502 at https://cinnamon.gov.lk/",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://cinnamon.gov.lk/",
       "source": "http://cinnamon.gov.lk/",
-      "observed_at": "2026-12-25T09:12:40.809332+05:30"
+      "observed_at": "2026-12-26T09:10:31.427301+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 502 at https://cinnamon.gov.lk/",
+      "status": "pass",
+      "detail": "Probe 3: HTTP 200 at https://cinnamon.gov.lk/",
       "source": "https://cinnamon.gov.lk/",
-      "observed_at": "2026-12-25T09:12:40.809335+05:30"
+      "observed_at": "2026-12-26T09:10:31.427306+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 502 at https://cinnamon.gov.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at https://cinnamon.gov.lk/",
       "source": "http://cinnamon.gov.lk/",
-      "observed_at": "2026-12-25T09:12:40.809338+05:30"
+      "observed_at": "2026-12-26T09:10:31.427308+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 5: HTTP 200 at https://cinnamon.gov.lk/en",
+      "source": "https://cinnamon.gov.lk/en",
+      "observed_at": "2026-12-26T09:10:31.427312+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://cinnamon.gov.lk/si",
+      "source": "https://cinnamon.gov.lk/si",
+      "observed_at": "2026-12-26T09:10:31.427315+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://cinnamon.gov.lk/ta",
+      "source": "https://cinnamon.gov.lk/ta",
+      "observed_at": "2026-12-26T09:10:31.427318+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 8: HTTP 200 at https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "observed_at": "2026-12-26T09:10:31.427320+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://cinnamon.gov.lk/en/about/research/contact-details",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "observed_at": "2026-12-26T09:10:31.427323+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 10: HTTP 200 at https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "observed_at": "2026-12-26T09:10:31.427325+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 11: HTTP 200 at https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "observed_at": "2026-12-26T09:10:31.427328+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 12: HTTP 200 at https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "observed_at": "2026-12-26T09:10:31.427331+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 13: HTTP 200 at https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "observed_at": "2026-12-26T09:10:31.427334+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://cinnamon.gov.lk/en/about/administration-division",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "observed_at": "2026-12-26T09:10:31.427336+05:30"
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://cinnamon.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://cinnamon.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://cinnamon.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: department",
+      "source": "https://cinnamon.gov.lk/",
+      "data": {
+        "value": "department"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94412245407",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94412245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 11-6 0 3 3 0 01",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0 11-6 0 3 3 0 01"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-8.268-2.943-9.",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0-8.268-2.943-9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 057-5.064 7-9.5",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "057-5.064 7-9.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407 ",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94 41 2245407 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.268 2.943 9.",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0 8.268 2.943 9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94718125575",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "+94718125575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 03 Days",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "03 Days"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94412245407",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94412245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 11-6 0 3 3 0 01",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0 11-6 0 3 3 0 01"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-8.268-2.943-9.",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0-8.268-2.943-9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 057-5.064 7-9.5",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "057-5.064 7-9.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407 ",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94 41 2245407 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.268 2.943 9.",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0 8.268 2.943 9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94718125575",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "+94718125575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: රු,",
+      "source": "https://cinnamon.gov.lk/si",
+      "data": {
+        "value": "රු,"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94412245407",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94412245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 11-6 0 3 3 0 01",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0 11-6 0 3 3 0 01"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0-8.268-2.943-9.",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0-8.268-2.943-9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 057-5.064 7-9.5",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "057-5.064 7-9.5"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407 ",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94 41 2245407 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 8.268 2.943 9.",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0 8.268 2.943 9."
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94718125575",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "+94718125575"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: ரூ. 30",
+      "source": "https://cinnamon.gov.lk/ta",
+      "data": {
+        "value": "ரூ. 30"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 03 Days",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "03 Days"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0711965780 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0715520922 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0713831505 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94412245407",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94412245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0715300080 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0715883079 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 41 2245407 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94412245336",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94412245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 042 11.042 0 0",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "042 11.042 0 0"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336 ",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "+94 41 2245336 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 03 Days",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "03 Days"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 24 months",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "24 months"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 6 months",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "6 months"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 6 months",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "6 months"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 00-5.656-5.65",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0 00-5.656-5.65"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0 105.656 5.65",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0 105.656 5.65"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 03 Days",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "03 Days"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "data": {
+        "value": "22 Dec 2026"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2678980",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "011 2678980"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0765448659",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0765448659"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714484490",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0714484490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999 ",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "091 22 10 999 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0713831505",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0713831505"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0718141979",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0718141979"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715520922",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0715520922"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 718125575 ",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "+94 718125575 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715883079",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0715883079"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0912210999",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0912210999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0707749105",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0707749105"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714426693",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0714426693"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 343",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "+94 112 034 343"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0712097231",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0712097231"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 714 484 490",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "+94 714 484 490"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245336",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "+94 41 2245336"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 034 300",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "+94 112 034 300"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625 ",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "011 2691625 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 41 2245407",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "+94 41 2245407"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 999",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "091 22 10 999"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0711965780",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0711965780"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 011 2691625",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "011 2691625"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 091 22 10 998",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "091 22 10 998"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0094 91 2210",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0094 91 2210"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0714410984",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0714410984"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0715300080",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0715300080"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0779913861",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "0779913861"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: mihiri.kariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "mihiri.kariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: desandimi@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "desandimi@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: damithakariyawasam@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "damithakariyawasam@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jklindara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "jklindara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: dulhani.zoysa@yahoo.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "dulhani.zoysa@yahoo.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: achiniwwije@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "achiniwwije@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chinthakauw@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "chinthakauw@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ncrtcmatara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "ncrtcmatara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: thilinitthara@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "thilinitthara@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: cinnamondept@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "cinnamondept@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: aruna.ranawaka@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "aruna.ranawaka@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: deshapriya15@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "deshapriya15@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: secretary@agrimin.gov.lk",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "secretary@agrimin.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info.cinnamontraining@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "info.cinnamontraining@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: jsudarakawusl@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "jsudarakawusl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chathurangagunasekara85@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "chathurangagunasekara85@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: pabasara.sum@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "pabasara.sum@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: rti.commission16@gmail.com",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "rti.commission16@gmail.com"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: responsible officer",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "responsible officer"
+      }
+    },
+    {
+      "check": "eligibility_criteria",
+      "status": "pass",
+      "detail": "Published eligibility criteria: eligibility",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "eligibility"
+      }
+    },
+    {
+      "check": "required_documents",
+      "status": "pass",
+      "detail": "Published required documents: required documents",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "required documents"
+      }
+    },
+    {
+      "check": "legal_basis",
+      "status": "pass",
+      "detail": "Published legal basis: regulations",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "regulations"
+      }
+    },
+    {
+      "check": "fees_and_payment",
+      "status": "pass",
+      "detail": "Published fees and payment: free of charge",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "free of charge"
+      }
+    },
+    {
+      "check": "processing_time",
+      "status": "pass",
+      "detail": "Published processing time: 03 Days",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "03 Days"
+      }
+    },
+    {
+      "check": "published_update_date",
+      "status": "pass",
+      "detail": "Published published update date: 22 Dec 2026",
+      "source": "https://cinnamon.gov.lk/en/about/administration-division",
+      "data": {
+        "value": "22 Dec 2026"
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 37 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 11668 visible characters across 14 pages",
       "source": "https://cinnamon.gov.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [502, 502, 502, 502]",
-      "observed_at": "2026-12-25T09:12:40.810651+05:30"
     }
   ],
   "observations": [
@@ -85,7 +5117,7 @@
       "domain": "cinnamon.gov.lk",
       "status": "unknown",
       "expires_at": null,
-      "detail": "Domain is absent from RDAP"
+      "detail": "The read operation timed out"
     },
     {
       "host": "cinnamon.gov.lk",
@@ -96,69 +5128,219 @@
     },
     {
       "url": "https://cinnamon.gov.lk/",
-      "status_code": 502,
+      "status_code": 200,
       "final_url": "https://cinnamon.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 3641,
-      "content_type": "text/html",
+      "elapsed_ms": 1421,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     },
     {
       "url": "http://cinnamon.gov.lk/",
-      "status_code": 502,
+      "status_code": 200,
       "final_url": "https://cinnamon.gov.lk/",
       "redirects": [
         "https://cinnamon.gov.lk/"
       ],
-      "elapsed_ms": 3926,
-      "content_type": "text/html",
+      "elapsed_ms": 503,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     },
     {
       "url": "https://cinnamon.gov.lk/",
-      "status_code": 502,
+      "status_code": 200,
       "final_url": "https://cinnamon.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 3884,
-      "content_type": "text/html",
+      "elapsed_ms": 733,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     },
     {
       "url": "http://cinnamon.gov.lk/",
-      "status_code": 502,
+      "status_code": 200,
       "final_url": "https://cinnamon.gov.lk/",
       "redirects": [
         "https://cinnamon.gov.lk/"
       ],
-      "elapsed_ms": 3917,
-      "content_type": "text/html",
+      "elapsed_ms": 508,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en",
+      "redirects": [],
+      "elapsed_ms": 1068,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/si",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/si",
+      "redirects": [],
+      "elapsed_ms": 855,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/ta",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/ta",
+      "redirects": [],
+      "elapsed_ms": 858,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "redirects": [],
+      "elapsed_ms": 1063,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "redirects": [],
+      "elapsed_ms": 844,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "redirects": [],
+      "elapsed_ms": 845,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "redirects": [],
+      "elapsed_ms": 861,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "redirects": [],
+      "elapsed_ms": 848,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "redirects": [],
+      "elapsed_ms": 840,
+      "content_type": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/administration-division",
+      "status_code": 200,
+      "final_url": "https://cinnamon.gov.lk/en/about/administration-division",
+      "redirects": [],
+      "elapsed_ms": 860,
+      "content_type": "text/html; charset=utf-8",
       "error": null
     }
   ],
   "snapshots": [
     {
       "url": "https://cinnamon.gov.lk/",
-      "path": "audit.output/cinnamon.gov.lk/20261225.0912/snapshots/page-01-61b30d408583.html",
-      "sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
-      "bytes": 150
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-01-a0f8e7f544a4.html",
+      "sha256": "a0f8e7f544a46008c3feb93460e85ababe275345de36ee55af6964a789a83792",
+      "bytes": 25506
     },
     {
       "url": "https://cinnamon.gov.lk/",
-      "path": "audit.output/cinnamon.gov.lk/20261225.0912/snapshots/page-02-61b30d408583.html",
-      "sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
-      "bytes": 150
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-02-a0f8e7f544a4.html",
+      "sha256": "a0f8e7f544a46008c3feb93460e85ababe275345de36ee55af6964a789a83792",
+      "bytes": 25506
     },
     {
       "url": "https://cinnamon.gov.lk/",
-      "path": "audit.output/cinnamon.gov.lk/20261225.0912/snapshots/page-03-61b30d408583.html",
-      "sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
-      "bytes": 150
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-03-a0f8e7f544a4.html",
+      "sha256": "a0f8e7f544a46008c3feb93460e85ababe275345de36ee55af6964a789a83792",
+      "bytes": 25506
     },
     {
       "url": "https://cinnamon.gov.lk/",
-      "path": "audit.output/cinnamon.gov.lk/20261225.0912/snapshots/page-04-61b30d408583.html",
-      "sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
-      "bytes": 150
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-04-a0f8e7f544a4.html",
+      "sha256": "a0f8e7f544a46008c3feb93460e85ababe275345de36ee55af6964a789a83792",
+      "bytes": 25506
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-05-3d90f9ba2e6e.html",
+      "sha256": "3d90f9ba2e6ee659ab05b1e9e6f921d9817da19aaa7029cd6b257089b51075a7",
+      "bytes": 348032
+    },
+    {
+      "url": "https://cinnamon.gov.lk/si",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-06-047e615f6bf5.html",
+      "sha256": "047e615f6bf56b27e3f56d86b4a2e8116f0ae192d8d55a84b77144fe8e444807",
+      "bytes": 488183
+    },
+    {
+      "url": "https://cinnamon.gov.lk/ta",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-07-0ceb8097cd9c.html",
+      "sha256": "0ceb8097cd9cffeafced30a866d922a0925161f19fbb3b2680fcbb5be1c2a2b8",
+      "bytes": 508958
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/research/analytical-services",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-08-c2703b5867af.html",
+      "sha256": "c2703b5867afa1b1a981a26195d92036e1b134dffb95f476d6caff257be3bebd",
+      "bytes": 221067
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/research/contact-details",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-09-ec0f6de851de.html",
+      "sha256": "ec0f6de851de5796f3fe318cedd93013e1c033d35f0d64c6c4d98651cbf69dbb",
+      "bytes": 224016
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/new-cultivation",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-10-778f4f2f7286.html",
+      "sha256": "778f4f2f72868bfe5033dcc376a8f878800eff43b1ead607aa209a46847532c3",
+      "bytes": 220080
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/productivity-improvement",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-11-9516d3e42c99.html",
+      "sha256": "9516d3e42c99d246238aba7ba30131598f558b08e15c6a772d8f51a798c644e0",
+      "bytes": 240291
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/post-harvest",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-12-d6ac880c87f6.html",
+      "sha256": "d6ac880c87f6187b035c55f3dd3b30143a9f204ac6d15add593412365e921a85",
+      "bytes": 293698
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/development-division/contact-details",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-13-c0d3f669e95a.html",
+      "sha256": "c0d3f669e95a6e07de3c61bce46200d0782636828d4fd588ac162a204b62f82d",
+      "bytes": 208383
+    },
+    {
+      "url": "https://cinnamon.gov.lk/en/about/administration-division",
+      "path": "audit.output/cinnamon.gov.lk/20261226.0910/snapshots/page-14-45f4a02fd379.html",
+      "sha256": "45f4a02fd3793399eba354ba9f7da338323e752f77d9256baf0ef4cac04035d2",
+      "bytes": 212164
     }
   ],
   "reviewer_decisions": [],
@@ -174,8 +5356,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [502, 502, 502, 502]",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -187,44 +5369,44 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 37 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 37 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 37 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 37 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [502, 502, 502, 502]"
+          "status": "pass",
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
@@ -244,9 +5426,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: 011 2678980 (35 phone numbers found); Email: mihiri.kariyawasam@gmail.com (18 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: department"
+        }
+      ]
     },
     {
       "level": 3,
@@ -274,7 +5475,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "135.18.244.84",
+    "egress_ip": "20.65.155.29",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

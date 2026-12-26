@@ -1,8 +1,8 @@
 # Website Audit: https://www.pdn.ac.lk/
 
-- Completed: 2026-12-25 09:25
+- Completed: 2026-12-26 09:24
 - Overall result: 🟠 Level 2
-- Vantage: 135.18.244.84 (US, github-actions)
+- Vantage: 20.65.155.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,19 +33,19 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8301 (35 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (5 email addresses found); Published named responsibility: director
+Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102; Phone: +94 81 238 8102 (35 phone numbers found); Email: registrar@pdn.ac.lk (4 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: University of Peradeniya Peradeniya 20400, Sri Lanka Phone: +94 81 238 8301 Fax: +94 81 238 8102 |
-| reachable_contacts | ✅ | Phone: +94 81 238 8301 (35 phone numbers found); Email: vcoffice@gs.pdn.ac.lk (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 81 238 8102 (35 phone numbers found); Email: registrar@pdn.ac.lk (4 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing eligibility criteria evidence found; No passing downloadable form evidence found; No passing published update date evidence found
+No passing eligibility criteria evidence found; No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
@@ -53,6 +53,6 @@ No passing eligibility criteria evidence found; No passing downloadable form evi
 | required_documents | ✅ | Published required documents: required documents |
 | fees_and_payment | ✅ | Published fees and payment: rs 4 |
 | legal_basis | ✅ | Published legal basis: regulations |
-| processing_time | ✅ | Published processing time: 24 hours |
+| processing_time | ✅ | Published processing time: 18 months |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ❓ | No passing published update date evidence found |
+| published_update_date | ✅ | Published published update date: 30 Aug 2026 |

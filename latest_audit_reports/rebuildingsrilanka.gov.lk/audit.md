@@ -1,8 +1,8 @@
 # Website Audit: https://rebuildingsrilanka.gov.lk/
 
-- Completed: 2026-12-25 10:14
+- Completed: 2026-12-26 10:16
 - Overall result: 🔴 Level 1
-- Vantage: 135.18.244.84 (US, github-actions)
+- Vantage: 20.65.155.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

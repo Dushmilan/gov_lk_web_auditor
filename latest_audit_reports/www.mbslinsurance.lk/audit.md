@@ -1,8 +1,8 @@
 # Website Audit: https://www.mbslinsurance.lk/
 
-- Completed: 2026-12-25 09:32
+- Completed: 2026-12-26 09:31
 - Overall result: 🔴 Level 1
-- Vantage: 135.18.244.84 (US, github-actions)
+- Vantage: 20.65.155.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: +94) 11 2 304 500 (13 phone numbers found); Email: info@mbslinsurance.lk |
+| reachable_contacts | ✅ | Phone: +94112304500 (13 phone numbers found); Email: info@mbslinsurance.lk |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

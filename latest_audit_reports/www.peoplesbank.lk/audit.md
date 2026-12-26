@@ -1,8 +1,8 @@
 # Website Audit: https://www.peoplesbank.lk/
 
-- Completed: 2026-12-25 09:34
+- Completed: 2026-12-26 09:32
 - Overall result: 🟠 Level 2
-- Vantage: 135.18.244.84 (US, github-actions)
+- Vantage: 20.65.155.29 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -54,5 +54,5 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | fees_and_payment | ✅ | Published fees and payment: LKR 1,000,000 |
 | legal_basis | ✅ | Published legal basis: regulations |
 | processing_time | ✅ | Published processing time: 51 days |
-| downloadable_form | ✅ | Published downloadable form: https://www.peoplesbank.lk/roastoth/2025/12/RTI-NOTICE-SINHALATAMIL-ENGLISH-Latest-Update-3.pdf |
+| downloadable_form | ✅ | Published downloadable form: https://www.peoplesbank.lk/wp-content/uploads/2025/12/RTI-NOTICE-SINHALATAMIL-ENGLISH-Latest-Update-3.pdf |
 | published_update_date | ❓ | No passing published update date evidence found |
