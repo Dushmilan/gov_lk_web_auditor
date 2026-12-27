@@ -1,8 +1,8 @@
 # Website Audit: https://hc-singapore.gov.lk/
 
-- Completed: 2026-12-26 09:40
+- Completed: 2026-12-27 09:15
 - Overall result: 🟠 Level 2
-- Vantage: 20.65.155.29 (US, github-actions)
+- Vantage: 132.196.62.65 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Line 2\",\"appointment_date\":\"Appointment Date\",\"validation_other_name_format\":\"Other name should contain only let; Phone: 0260249487 (16 phone numbers found); Email: slemb.singapore@mfa.gov.lk (5 email addresses found); Published named responsibility: director
+Published postal address: (Optional)\",\"address_line_1_placeholder\":\"Address Line 1\",\"address_line_2_placeholder\":\"Address Line 2\",\"valid; Phone: 0605-4670-82 (16 phone numbers found); Email: john@example.com (5 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: Line 2\",\"appointment_date\":\"Appointment Date\",\"validation_other_name_format\":\"Other name should contain only let |
-| reachable_contacts | ✅ | Phone: 0260249487 (16 phone numbers found); Email: slemb.singapore@mfa.gov.lk (5 email addresses found) |
+| postal_address | ✅ | Published postal address: (Optional)\",\"address_line_1_placeholder\":\"Address Line 1\",\"address_line_2_placeholder\":\"Address Line 2\",\"valid |
+| reachable_contacts | ✅ | Phone: 0605-4670-82 (16 phone numbers found); Email: john@example.com (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

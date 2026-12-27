@@ -1,8 +1,8 @@
 # Website Audit: https://www.dlcsrilanka.org/
 
-- Completed: 2026-12-26 09:57
+- Completed: 2026-12-27 09:32
 - Overall result: 🟠 Level 2
-- Vantage: 20.65.155.29 (US, github-actions)
+- Vantage: 132.196.62.65 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

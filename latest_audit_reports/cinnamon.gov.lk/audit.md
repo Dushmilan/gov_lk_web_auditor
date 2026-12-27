@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-26 09:10
+- Completed: 2026-12-27 08:41
 - Overall result: 🔴 Level 1
-- Vantage: 20.65.155.29 (US, github-actions)
+- Vantage: 132.196.62.65 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 011 2678980 (35 phone numbers found); Email: mihiri.kariyawasam@gmail.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0714426693 (35 phone numbers found); Email: ncrtcmatara@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

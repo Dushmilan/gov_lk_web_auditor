@@ -1,8 +1,8 @@
 # Website Audit: https://museum.gov.lk/
 
-- Completed: 2026-12-26 09:15
+- Completed: 2026-12-27 08:46
 - Overall result: 🟠 Level 2
-- Vantage: 20.65.155.29 (US, github-actions)
+- Vantage: 132.196.62.65 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
