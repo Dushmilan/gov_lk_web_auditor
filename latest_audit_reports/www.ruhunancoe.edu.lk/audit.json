@@ -1,15 +1,17 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "7fb88dea-0611-40df-ab38-6649f47e588f",
+  "audit_id": "4e37368c-74df-44f8-b9bf-23a9897feadf",
   "url": "https://www.ruhunancoe.edu.lk/",
   "normalized_url": "https://www.ruhunancoe.edu.lk/",
-  "started_at": "2026-12-27T08:59:39.909525+05:30",
-  "completed_at": "2026-12-27T08:59:49.081192+05:30",
+  "started_at": "2026-12-28T09:29:53.247511+05:30",
+  "completed_at": "2026-12-28T09:29:59.668529+05:30",
   "result": {
-    "status": "fail",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "http_available: Every repeated HTTP probe failed: [404, 404, 404, 404]"
+      "http_available: An HTTP probe was transient",
+      "tls_not_expired: [Errno 111] Connection refused",
+      "tls_hostname_matches: [Errno 111] Connection refused"
     ]
   },
   "evidence": [
@@ -17,67 +19,132 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-27T08:59:43.697036+05:30"
+      "observed_at": "2026-12-28T09:29:53.981612+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-27T08:59:43.697065+05:30"
+      "observed_at": "2026-12-28T09:29:53.981635+05:30"
     },
     {
       "check": "tls",
+      "status": "error",
+      "detail": "[Errno 111] Connection refused",
+      "observed_at": "2026-12-28T09:29:54.640115+05:30"
+    },
+    {
+      "check": "http",
+      "status": "error",
+      "detail": "Probe 1: [Errno 111] Connection refused",
+      "source": "https://www.ruhunancoe.edu.lk/",
+      "observed_at": "2026-12-28T09:29:59.658260+05:30"
+    },
+    {
+      "check": "http",
       "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-27T08:59:43.863671+05:30"
-    },
-    {
-      "check": "http",
-      "status": "fail",
-      "detail": "Probe 1: HTTP 404 at https://www.ruhunancoe.edu.lk/",
-      "source": "https://www.ruhunancoe.edu.lk/",
-      "observed_at": "2026-12-27T08:59:49.080086+05:30"
-    },
-    {
-      "check": "http",
-      "status": "fail",
-      "detail": "Probe 2: HTTP 404 at https://www.ruhunancoe.edu.lk/",
+      "detail": "Probe 2: HTTP 200 at http://www.ruhunancoe.edu.lk/",
       "source": "http://www.ruhunancoe.edu.lk/",
-      "observed_at": "2026-12-27T08:59:49.080112+05:30"
+      "observed_at": "2026-12-28T09:29:59.658283+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 3: HTTP 404 at https://www.ruhunancoe.edu.lk/",
+      "status": "error",
+      "detail": "Probe 3: [Errno 111] Connection refused",
       "source": "https://www.ruhunancoe.edu.lk/",
-      "observed_at": "2026-12-27T08:59:49.080115+05:30"
+      "observed_at": "2026-12-28T09:29:59.658288+05:30"
     },
     {
       "check": "http",
-      "status": "fail",
-      "detail": "Probe 4: HTTP 404 at https://www.ruhunancoe.edu.lk/",
+      "status": "pass",
+      "detail": "Probe 4: HTTP 200 at http://www.ruhunancoe.edu.lk/",
       "source": "http://www.ruhunancoe.edu.lk/",
-      "observed_at": "2026-12-27T08:59:49.080117+05:30"
+      "observed_at": "2026-12-28T09:29:59.658291+05:30"
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 (0)11 421-606",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "+94 (0)11 421-606"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0114216061",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "0114216061"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: hostmaster@domains.lk",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "hostmaster@domains.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "division"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 (0)11 421-606",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "+94 (0)11 421-606"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: 0114216061",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "0114216061"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: hostmaster@domains.lk",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "hostmaster@domains.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: division",
+      "source": "http://www.ruhunancoe.edu.lk/",
+      "data": {
+        "value": "division"
+      }
     },
     {
       "check": "page_text",
-      "status": "fail",
-      "detail": "Only 104 visible characters across 4 pages; below substance threshold 200",
+      "status": "pass",
+      "detail": "Substantive page content: 1468 visible characters across 2 pages",
       "source": "https://www.ruhunancoe.edu.lk/"
-    },
-    {
-      "check": "persistent_http_failure",
-      "status": "fail",
-      "detail": "Every repeated HTTP probe failed: [404, 404, 404, 404]",
-      "observed_at": "2026-12-27T08:59:49.080660+05:30"
     }
   ],
   "observations": [
     {
       "host": "www.ruhunancoe.edu.lk",
       "addresses": [
-        "216.198.79.65",
-        "64.29.17.65"
+        "64.120.94.96"
       ],
       "status": "resolved",
       "detail": "Public DNS resolved"
@@ -90,76 +157,60 @@
     },
     {
       "host": "www.ruhunancoe.edu.lk",
-      "status": "valid",
-      "expires_at": "2027-02-07T04:16:10+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "[Errno 111] Connection refused"
     },
     {
       "url": "https://www.ruhunancoe.edu.lk/",
-      "status_code": 404,
-      "final_url": "https://www.ruhunancoe.edu.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 189,
-      "content_type": "text/plain; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[Errno 111] Connection refused"
     },
     {
       "url": "http://www.ruhunancoe.edu.lk/",
-      "status_code": 404,
-      "final_url": "https://www.ruhunancoe.edu.lk/",
-      "redirects": [
-        "https://www.ruhunancoe.edu.lk/"
-      ],
-      "elapsed_ms": 213,
-      "content_type": "text/plain; charset=utf-8",
+      "status_code": 200,
+      "final_url": "http://www.ruhunancoe.edu.lk/",
+      "redirects": [],
+      "elapsed_ms": 866,
+      "content_type": "text/html",
       "error": null
     },
     {
       "url": "https://www.ruhunancoe.edu.lk/",
-      "status_code": 404,
-      "final_url": "https://www.ruhunancoe.edu.lk/",
+      "status_code": null,
+      "final_url": null,
       "redirects": [],
-      "elapsed_ms": 118,
-      "content_type": "text/plain; charset=utf-8",
-      "error": null
+      "elapsed_ms": null,
+      "content_type": null,
+      "error": "[Errno 111] Connection refused"
     },
     {
       "url": "http://www.ruhunancoe.edu.lk/",
-      "status_code": 404,
-      "final_url": "https://www.ruhunancoe.edu.lk/",
-      "redirects": [
-        "https://www.ruhunancoe.edu.lk/"
-      ],
-      "elapsed_ms": 139,
-      "content_type": "text/plain; charset=utf-8",
+      "status_code": 200,
+      "final_url": "http://www.ruhunancoe.edu.lk/",
+      "redirects": [],
+      "elapsed_ms": 1079,
+      "content_type": "text/html",
       "error": null
     }
   ],
   "snapshots": [
     {
-      "url": "https://www.ruhunancoe.edu.lk/",
-      "path": "audit.output/www.ruhunancoe.edu.lk/20261227.0859/snapshots/page-01-c45a12d4c074.html",
-      "sha256": "c45a12d4c074a535198c31aafb7b41dd47db9f2e79fc92906735502cde0e6c75",
-      "bytes": 107
+      "url": "http://www.ruhunancoe.edu.lk/",
+      "path": "audit.output/www.ruhunancoe.edu.lk/20261228.0929/snapshots/page-01-3c5eb1957783.html",
+      "sha256": "3c5eb195778329b8ca01476e44349207a103fc1a43df81ca00e0d29ac0ca35d4",
+      "bytes": 17156
     },
     {
-      "url": "https://www.ruhunancoe.edu.lk/",
-      "path": "audit.output/www.ruhunancoe.edu.lk/20261227.0859/snapshots/page-02-61167eca1a2a.html",
-      "sha256": "61167eca1a2a32d54f767cc03ca6e3746058c241eca0df00b68f3523ba467125",
-      "bytes": 107
-    },
-    {
-      "url": "https://www.ruhunancoe.edu.lk/",
-      "path": "audit.output/www.ruhunancoe.edu.lk/20261227.0859/snapshots/page-03-8f371642899a.html",
-      "sha256": "8f371642899a66cbb2d4a076bc2a1dfb46f802102ed4c98bf77c8e11f81af28a",
-      "bytes": 107
-    },
-    {
-      "url": "https://www.ruhunancoe.edu.lk/",
-      "path": "audit.output/www.ruhunancoe.edu.lk/20261227.0859/snapshots/page-04-c47ec29bba2e.html",
-      "sha256": "c47ec29bba2e5ca066090bf158a9525b6863fda123faf7fe0e406c09aba4e9c6",
-      "bytes": 107
+      "url": "http://www.ruhunancoe.edu.lk/",
+      "path": "audit.output/www.ruhunancoe.edu.lk/20261228.0929/snapshots/page-02-3c5eb1957783.html",
+      "sha256": "3c5eb195778329b8ca01476e44349207a103fc1a43df81ca00e0d29ac0ca35d4",
+      "bytes": 17156
     }
   ],
   "reviewer_decisions": [],
@@ -175,8 +226,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "fail",
-      "reason": "Every repeated HTTP probe failed: [404, 404, 404, 404]",
+      "status": "inconclusive",
+      "reason": "An HTTP probe was transient; [Errno 111] Connection refused; [Errno 111] Connection refused",
       "executed": true,
       "checks": [
         {
@@ -188,56 +239,56 @@
         {
           "name": "domain_not_parked",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 104 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No parked-domain marker found"
         },
         {
           "name": "site_not_defaced",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 104 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No defacement marker found"
         },
         {
           "name": "content_relevant",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 104 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No unrelated-content marker found"
         },
         {
           "name": "hosting_configured",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Insufficient substantive page content: Only 104 visible characters across 4 pages; below substance threshold 200"
+          "status": "pass",
+          "reason": "No generic-hosting marker found"
         },
         {
           "name": "http_available",
           "level": 1,
-          "status": "fail",
-          "reason": "Every repeated HTTP probe failed: [404, 404, 404, 404]"
+          "status": "inconclusive",
+          "reason": "An HTTP probe was transient"
         },
         {
           "name": "redirect_related",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "No redirect result was available"
+          "status": "pass",
+          "reason": "No unrelated redirect found"
         },
         {
           "name": "tls_browser_trusted",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "Browser TLS check did not complete"
+          "status": "pass",
+          "reason": "No browser-blocking TLS error found"
         },
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "[Errno 111] Connection refused"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "[Errno 111] Connection refused"
         }
       ]
     },
@@ -275,7 +326,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "132.196.62.65",
+    "egress_ip": "104.209.12.69",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: http://www.ndrsc.gov.lk/
 
-- Completed: 2026-12-27 08:50
+- Completed: 2026-12-28 09:22
 - Overall result: ⚫ Level 0
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

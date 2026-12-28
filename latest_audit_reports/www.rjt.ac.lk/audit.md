@@ -1,8 +1,8 @@
 # Website Audit: http://www.rjt.ac.lk/
 
-- Completed: 2026-12-27 08:54
+- Completed: 2026-12-28 09:25
 - Overall result: 🟠 Level 2
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: .address-item .address-icon::before, .team-slider-style4 .team-carousel .team-item:hover, #rs-header.header-transparent ; Phone: +94(25)2266643 (73 phone numbers found); Email: info@rjt.ac.lk (16 email addresses found); Published named responsibility: director
+Published postal address: .address-item .address-icon::before, .team-slider-style4 .team-carousel .team-item:hover, #rs-header.header-transparent ; Phone: +94 (25) 2266643 (73 phone numbers found); Email: info@rjt.ac.lk (16 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: .address-item .address-icon::before, .team-slider-style4 .team-carousel .team-item:hover, #rs-header.header-transparent  |
-| reachable_contacts | ✅ | Phone: +94(25)2266643 (73 phone numbers found); Email: info@rjt.ac.lk (16 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 (25) 2266643 (73 phone numbers found); Email: info@rjt.ac.lk (16 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

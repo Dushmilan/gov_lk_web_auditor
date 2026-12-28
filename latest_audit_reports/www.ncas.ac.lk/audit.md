@@ -1,8 +1,8 @@
 # Website Audit: http://www.ncas.ac.lk/
 
-- Completed: 2026-12-27 08:57
+- Completed: 2026-12-28 09:28
 - Overall result: 🔴 Level 1
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

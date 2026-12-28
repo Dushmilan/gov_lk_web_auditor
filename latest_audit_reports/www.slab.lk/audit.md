@@ -1,8 +1,8 @@
 # Website Audit: https://www.slab.lk/
 
-- Completed: 2026-12-27 09:40
+- Completed: 2026-12-28 10:08
 - Overall result: 🟠 Level 2
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing fees and payment evid
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 24 hours |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 22 December 2026 |
+| published_update_date | ✅ | Published published update date: 28 December 2026 |

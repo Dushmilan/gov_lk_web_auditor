@@ -1,8 +1,8 @@
 # Website Audit: https://www.presidentsoffice.gov.lk/
 
-- Completed: 2026-12-27 09:50
+- Completed: 2026-12-28 10:17
 - Overall result: 🟠 Level 2
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Presidential Secretariat, Galle Face, Colombo 00100, Sri Lanka; Phone: +94 (0) 11 2 354 35 (12 phone numbers found); Email: ps@presidentsoffice.lk; Published named responsibility: division
+Published postal address: Presidential Secretariat, Galle Face, Colombo 00100, Sri Lanka; Phone: +94 (0) 11 2 340 34 (12 phone numbers found); Email: ps@presidentsoffice.lk; Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Presidential Secretariat, Galle Face, Colombo 00100, Sri Lanka |
-| reachable_contacts | ✅ | Phone: +94 (0) 11 2 354 35 (12 phone numbers found); Email: ps@presidentsoffice.lk |
+| reachable_contacts | ✅ | Phone: +94 (0) 11 2 340 34 (12 phone numbers found); Email: ps@presidentsoffice.lk |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓

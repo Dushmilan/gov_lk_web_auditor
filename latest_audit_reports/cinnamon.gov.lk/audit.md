@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-27 08:41
+- Completed: 2026-12-28 09:13
 - Overall result: 🔴 Level 1
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0714426693 (35 phone numbers found); Email: ncrtcmatara@gmail.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: +94 41 2245336 (35 phone numbers found); Email: info.cinnamontraining@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

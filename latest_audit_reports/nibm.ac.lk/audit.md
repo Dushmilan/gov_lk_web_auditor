@@ -1,8 +1,8 @@
 # Website Audit: https://nibm.ac.lk/
 
-- Completed: 2026-12-27 09:01
+- Completed: 2026-12-28 09:31
 - Overall result: 🟠 Level 2
-- Vantage: 132.196.62.65 (US, github-actions)
+- Vantage: 104.209.12.69 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Mawatha, Colombo 07, Sri Lanka; Phone: 0165378220 (100 phone numbers found); Email: info@talentsparkconsulting.com (38 email addresses found); Published named responsibility: division
+Published postal address: Mawatha, Colombo 07, Sri Lanka; Phone: 081 223 6651 (100 phone numbers found); Email: baratha@nibm.lk (38 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Mawatha, Colombo 07, Sri Lanka |
-| reachable_contacts | ✅ | Phone: 0165378220 (100 phone numbers found); Email: info@talentsparkconsulting.com (38 email addresses found) |
+| reachable_contacts | ✅ | Phone: 081 223 6651 (100 phone numbers found); Email: baratha@nibm.lk (38 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
