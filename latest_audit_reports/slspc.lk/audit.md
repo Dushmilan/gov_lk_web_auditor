@@ -1,8 +1,8 @@
 # Website Audit: https://slspc.lk/
 
-- Completed: 2026-12-28 09:59
+- Completed: 2026-12-29 11:24
 - Overall result: 🟠 Level 2
-- Vantage: 104.209.12.69 (US, github-actions)
+- Vantage: 172.206.23.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,24 +33,24 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Password Remember Me Forgot Password? Log In Username or Email Address Get New Password ← Back to login Search Login Sho; Phone: 0772221137 ( (59 phone numbers found); Email: careers.slspc@gmail.com (20 email addresses found); Published named responsibility: division
+Published postal address: Password Remember Me Forgot Password? Log In Username or Email Address Get New Password ← Back to login Search Login Sho; Phone: 0772221137 ( (59 phone numbers found); Email: slspc@sltnet.lk (20 email addresses found); Published named responsibility: division
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Password Remember Me Forgot Password? Log In Username or Email Address Get New Password ← Back to login Search Login Sho |
-| reachable_contacts | ✅ | Phone: 0772221137 ( (59 phone numbers found); Email: careers.slspc@gmail.com (20 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0772221137 ( (59 phone numbers found); Email: slspc@sltnet.lk (20 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: division |
 
 ## 🟢 Level 3: ❓
 
 To pass `🟢 Level 3`, citizens must find complete and current instructions, requirements, fees, times, and usable forms.
 
-No passing required documents evidence found; No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found
+No passing legal basis evidence found; No passing processing time evidence found; No passing downloadable form evidence found
 
 | Test | Result | Details |
 | --- | --- | --- |
 | eligibility_criteria | ✅ | Published eligibility criteria: eligibility |
-| required_documents | ❓ | No passing required documents evidence found |
+| required_documents | ✅ | Published required documents: supporting documents |
 | fees_and_payment | ✅ | Published fees and payment: rs 2026 |
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ❓ | No passing processing time evidence found |

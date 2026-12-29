@@ -1,8 +1,8 @@
 # Website Audit: http://www.ihra.cmb.ac.lk/
 
-- Completed: 2026-12-28 09:29
+- Completed: 2026-12-29 10:53
 - Overall result: 🟠 Level 2
-- Vantage: 104.209.12.69 (US, github-actions)
+- Vantage: 172.206.23.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -55,4 +55,4 @@ No passing eligibility criteria evidence found; No passing required documents ev
 | legal_basis | ❓ | No passing legal basis evidence found |
 | processing_time | ✅ | Published processing time: 15 Months |
 | downloadable_form | ❓ | No passing downloadable form evidence found |
-| published_update_date | ✅ | Published published update date: 04 December 2026 |
+| published_update_date | ✅ | Published published update date: 16 December 2026 |

@@ -1,8 +1,8 @@
 # Website Audit: https://www.gjrti.gov.lk/
 
-- Completed: 2026-12-28 09:54
+- Completed: 2026-12-29 11:18
 - Overall result: 🟠 Level 2
-- Vantage: 104.209.12.69 (US, github-actions)
+- Vantage: 172.206.23.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

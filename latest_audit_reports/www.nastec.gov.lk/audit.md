@@ -1,8 +1,8 @@
 # Website Audit: https://www.nastec.gov.lk/
 
-- Completed: 2026-12-28 10:04
+- Completed: 2026-12-29 11:30
 - Overall result: 🟠 Level 2
-- Vantage: 104.209.12.69 (US, github-actions)
+- Vantage: 172.206.23.53 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,11 +33,11 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: HOST COUNTRY AGREEMENT TO OPERATIONALIZE TECHNOLOGY TRANSFER FACILITY COLOMBO, SRI LANKA; Phone: 011 - 2 186 713 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found); Published named responsibility: director
+Published postal address: Telephone Fax Website National Science and Technology Commission 6th Floor(Wing D), Sethsiripaya Stage II, Battaramulla,; Phone: 011 - 2 186 713 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
-| postal_address | ✅ | Published postal address: HOST COUNTRY AGREEMENT TO OPERATIONALIZE TECHNOLOGY TRANSFER FACILITY COLOMBO, SRI LANKA |
+| postal_address | ✅ | Published postal address: Telephone Fax Website National Science and Technology Commission 6th Floor(Wing D), Sethsiripaya Stage II, Battaramulla, |
 | reachable_contacts | ✅ | Phone: 011 - 2 186 713 (19 phone numbers found); Email: info@nastec.gov.lk (31 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
