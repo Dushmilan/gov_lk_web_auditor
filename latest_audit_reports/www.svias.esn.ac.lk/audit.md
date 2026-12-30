@@ -1,8 +1,8 @@
 # Website Audit: https://www.svias.esn.ac.lk/
 
-- Completed: 2026-12-29 10:53
+- Completed: 2026-12-30 09:45
 - Overall result: 🔴 Level 1
-- Vantage: 172.206.23.53 (US, github-actions)
+- Vantage: 57.151.128.132 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 0384615385 (7 phone numbers found); Email: vaheesant@esn.ac.lk (5 email addresses found) |
+| reachable_contacts | ✅ | Phone: 0.461538461 (7 phone numbers found); Email: vaheesant@esn.ac.lk (5 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❓

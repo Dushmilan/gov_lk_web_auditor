@@ -1,8 +1,8 @@
 # Website Audit: https://www.exway.rda.gov.lk/exway/index.php
 
-- Completed: 2026-12-29 11:35
+- Completed: 2026-12-30 10:27
 - Overall result: 🟠 Level 2
-- Vantage: 172.206.23.53 (US, github-actions)
+- Vantage: 57.151.128.132 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 

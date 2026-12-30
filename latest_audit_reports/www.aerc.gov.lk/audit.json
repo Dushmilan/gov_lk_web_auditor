@@ -1,24 +1,16 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "f7dc9b99-928c-4008-bd20-e27158613631",
+  "audit_id": "1b547598-79bb-431e-a8e2-867998cbe197",
   "url": "https://www.aerc.gov.lk/",
   "normalized_url": "https://www.aerc.gov.lk/",
-  "started_at": "2026-12-29T11:30:17.365710+05:30",
-  "completed_at": "2026-12-29T11:30:24.751632+05:30",
+  "started_at": "2026-12-30T10:21:48.918819+05:30",
+  "completed_at": "2026-12-30T10:23:53.698061+05:30",
   "result": {
-    "status": "pass",
-    "confidence": 1.0,
+    "status": "inconclusive",
+    "confidence": 0.5,
     "reasons": [
-      "dns_resolves: Public DNS resolved",
-      "domain_not_parked: No parked-domain marker found",
-      "site_not_defaced: No defacement marker found",
-      "content_relevant: No unrelated-content marker found",
-      "hosting_configured: No generic-hosting marker found",
-      "http_available: HTTP probes did not all fail",
-      "redirect_related: No unrelated redirect found",
-      "tls_browser_trusted: No browser-blocking TLS error found",
-      "tls_not_expired: TLS certificate valid",
-      "tls_hostname_matches: TLS certificate valid"
+      "tls_not_expired: _ssl.c:994: The handshake operation timed out",
+      "tls_hostname_matches: _ssl.c:994: The handshake operation timed out"
     ]
   },
   "evidence": [
@@ -26,47 +18,47 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-29T11:30:18.420384+05:30"
+      "observed_at": "2026-12-30T10:21:49.699526+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-29T11:30:18.420406+05:30"
+      "observed_at": "2026-12-30T10:21:49.699547+05:30"
     },
     {
       "check": "tls",
-      "status": "pass",
-      "detail": "TLS certificate valid",
-      "observed_at": "2026-12-29T11:30:18.917830+05:30"
+      "status": "error",
+      "detail": "_ssl.c:994: The handshake operation timed out",
+      "observed_at": "2026-12-30T10:22:00.015618+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 1: HTTP 200 at https://www.aerc.gov.lk/",
       "source": "https://www.aerc.gov.lk/",
-      "observed_at": "2026-12-29T11:30:24.745640+05:30"
+      "observed_at": "2026-12-30T10:23:53.690202+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 2: HTTP 200 at https://www.aerc.gov.lk/",
       "source": "http://www.aerc.gov.lk/",
-      "observed_at": "2026-12-29T11:30:24.745677+05:30"
+      "observed_at": "2026-12-30T10:23:53.690220+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 3: HTTP 200 at https://www.aerc.gov.lk/",
       "source": "https://www.aerc.gov.lk/",
-      "observed_at": "2026-12-29T11:30:24.745681+05:30"
+      "observed_at": "2026-12-30T10:23:53.690224+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 4: HTTP 200 at https://www.aerc.gov.lk/",
       "source": "http://www.aerc.gov.lk/",
-      "observed_at": "2026-12-29T11:30:24.745683+05:30"
+      "observed_at": "2026-12-30T10:23:53.690228+05:30"
     },
     {
       "check": "page_text",
@@ -92,17 +84,17 @@
     },
     {
       "host": "www.aerc.gov.lk",
-      "status": "valid",
-      "expires_at": "2027-02-09T08:45:51+05:30",
-      "hostname_valid": true,
-      "detail": "TLS certificate valid"
+      "status": "error",
+      "expires_at": null,
+      "hostname_valid": null,
+      "detail": "_ssl.c:994: The handshake operation timed out"
     },
     {
       "url": "https://www.aerc.gov.lk/",
       "status_code": 200,
       "final_url": "https://www.aerc.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 562,
+      "elapsed_ms": 30225,
       "content_type": "text/html",
       "error": null
     },
@@ -113,7 +105,7 @@
       "redirects": [
         "https://www.aerc.gov.lk/"
       ],
-      "elapsed_ms": 329,
+      "elapsed_ms": 29594,
       "content_type": "text/html",
       "error": null
     },
@@ -122,7 +114,7 @@
       "status_code": 200,
       "final_url": "https://www.aerc.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 606,
+      "elapsed_ms": 22082,
       "content_type": "text/html",
       "error": null
     },
@@ -133,7 +125,7 @@
       "redirects": [
         "https://www.aerc.gov.lk/"
       ],
-      "elapsed_ms": 560,
+      "elapsed_ms": 28622,
       "content_type": "text/html",
       "error": null
     }
@@ -141,25 +133,25 @@
   "snapshots": [
     {
       "url": "https://www.aerc.gov.lk/",
-      "path": "audit.output/www.aerc.gov.lk/20261229.1130/snapshots/page-01-b1ea1839e4d5.html",
+      "path": "audit.output/www.aerc.gov.lk/20261230.1021/snapshots/page-01-b1ea1839e4d5.html",
       "sha256": "b1ea1839e4d52495d6450c53872b9d805308e152ca92c419fd6fa6ff87e24833",
       "bytes": 3871
     },
     {
       "url": "https://www.aerc.gov.lk/",
-      "path": "audit.output/www.aerc.gov.lk/20261229.1130/snapshots/page-02-b1ea1839e4d5.html",
+      "path": "audit.output/www.aerc.gov.lk/20261230.1021/snapshots/page-02-b1ea1839e4d5.html",
       "sha256": "b1ea1839e4d52495d6450c53872b9d805308e152ca92c419fd6fa6ff87e24833",
       "bytes": 3871
     },
     {
       "url": "https://www.aerc.gov.lk/",
-      "path": "audit.output/www.aerc.gov.lk/20261229.1130/snapshots/page-03-b1ea1839e4d5.html",
+      "path": "audit.output/www.aerc.gov.lk/20261230.1021/snapshots/page-03-b1ea1839e4d5.html",
       "sha256": "b1ea1839e4d52495d6450c53872b9d805308e152ca92c419fd6fa6ff87e24833",
       "bytes": 3871
     },
     {
       "url": "https://www.aerc.gov.lk/",
-      "path": "audit.output/www.aerc.gov.lk/20261229.1130/snapshots/page-04-b1ea1839e4d5.html",
+      "path": "audit.output/www.aerc.gov.lk/20261230.1021/snapshots/page-04-b1ea1839e4d5.html",
       "sha256": "b1ea1839e4d52495d6450c53872b9d805308e152ca92c419fd6fa6ff87e24833",
       "bytes": 3871
     }
@@ -177,8 +169,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "pass",
-      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
+      "status": "inconclusive",
+      "reason": "_ssl.c:994: The handshake operation timed out; _ssl.c:994: The handshake operation timed out",
       "executed": true,
       "checks": [
         {
@@ -232,14 +224,14 @@
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "pass",
-          "reason": "TLS certificate valid"
+          "status": "inconclusive",
+          "reason": "_ssl.c:994: The handshake operation timed out"
         }
       ]
     },
@@ -247,28 +239,9 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "No passing postal address evidence found; No phone or email evidence found; No passing named responsibility evidence found",
-      "executed": true,
-      "checks": [
-        {
-          "name": "postal_address",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing postal address evidence found"
-        },
-        {
-          "name": "reachable_contacts",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No phone or email evidence found"
-        },
-        {
-          "name": "named_responsibility",
-          "level": 2,
-          "status": "inconclusive",
-          "reason": "No passing named responsibility evidence found"
-        }
-      ]
+      "reason": "Not run because Level 1 did not pass",
+      "executed": false,
+      "checks": []
     },
     {
       "level": 3,
@@ -296,7 +269,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "172.206.23.53",
+    "egress_ip": "57.151.128.132",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

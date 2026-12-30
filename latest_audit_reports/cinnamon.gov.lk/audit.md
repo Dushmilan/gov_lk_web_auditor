@@ -1,8 +1,8 @@
 # Website Audit: https://cinnamon.gov.lk/
 
-- Completed: 2026-12-29 10:38
+- Completed: 2026-12-30 09:28
 - Overall result: 🔴 Level 1
-- Vantage: 172.206.23.53 (US, github-actions)
+- Vantage: 57.151.128.132 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -38,7 +38,7 @@ No passing postal address evidence found
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ❓ | No passing postal address evidence found |
-| reachable_contacts | ✅ | Phone: 011 2678980 (35 phone numbers found); Email: cinnamondept@gmail.com (18 email addresses found) |
+| reachable_contacts | ✅ | Phone: 091 22 10 999 (35 phone numbers found); Email: chathurangagunasekara85@gmail.com (18 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: department |
 
 ## 🟢 Level 3: ❓

@@ -1,8 +1,8 @@
 # Website Audit: https://emb-jakarta.gov.lk/
 
-- Completed: 2026-12-29 11:08
+- Completed: 2026-12-30 09:59
 - Overall result: 🟠 Level 2
-- Vantage: 172.206.23.53 (US, github-actions)
+- Vantage: 57.151.128.132 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
@@ -33,12 +33,12 @@ Public DNS resolved; No parked-domain marker found; No defacement marker found; 
 
 To pass `🟠 Level 2`, citizens must be able to identify and contact the correct office for the service they need.
 
-Published postal address: Jl. Putri Hijau Dalam No. 4 C-G, Medan 20111 - Indonesia Tel: +62 (61) - 4144777 Honorary Consul of Sri Lanka - Bali Add; Phone: 03-8544-0425 (13 phone numbers found); Email: john@example.com (3 email addresses found); Published named responsibility: director
+Published postal address: Jl. Putri Hijau Dalam No. 4 C-G, Medan 20111 - Indonesia Tel: +62 (61) - 4144777 Honorary Consul of Sri Lanka - Bali Add; Phone: 00-4535-9019- (13 phone numbers found); Email: slemb.jakarta@mfa.gov.lk (3 email addresses found); Published named responsibility: director
 
 | Test | Result | Details |
 | --- | --- | --- |
 | postal_address | ✅ | Published postal address: Jl. Putri Hijau Dalam No. 4 C-G, Medan 20111 - Indonesia Tel: +62 (61) - 4144777 Honorary Consul of Sri Lanka - Bali Add |
-| reachable_contacts | ✅ | Phone: 03-8544-0425 (13 phone numbers found); Email: john@example.com (3 email addresses found) |
+| reachable_contacts | ✅ | Phone: 00-4535-9019- (13 phone numbers found); Email: slemb.jakarta@mfa.gov.lk (3 email addresses found) |
 | named_responsibility | ✅ | Published named responsibility: director |
 
 ## 🟢 Level 3: ❌

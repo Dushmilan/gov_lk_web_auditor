@@ -1,16 +1,24 @@
 {
   "schema_version": "1.3.0",
-  "audit_id": "e945d811-a55c-4f57-9de2-72c9b7ef0feb",
+  "audit_id": "87e29f23-c80d-4706-8513-df4a5f62e7ac",
   "url": "https://www.gov.lk/",
   "normalized_url": "https://www.gov.lk/",
-  "started_at": "2026-12-29T10:47:12.191885+05:30",
-  "completed_at": "2026-12-29T10:53:18.987926+05:30",
+  "started_at": "2026-12-30T09:38:18.767548+05:30",
+  "completed_at": "2026-12-30T09:44:12.341597+05:30",
   "result": {
-    "status": "inconclusive",
-    "confidence": 0.5,
+    "status": "pass",
+    "confidence": 1.0,
     "reasons": [
-      "tls_not_expired: timed out",
-      "tls_hostname_matches: timed out"
+      "dns_resolves: Public DNS resolved",
+      "domain_not_parked: No parked-domain marker found",
+      "site_not_defaced: No defacement marker found",
+      "content_relevant: No unrelated-content marker found",
+      "hosting_configured: No generic-hosting marker found",
+      "http_available: HTTP probes did not all fail",
+      "redirect_related: No unrelated redirect found",
+      "tls_browser_trusted: No browser-blocking TLS error found",
+      "tls_not_expired: TLS certificate valid",
+      "tls_hostname_matches: TLS certificate valid"
     ]
   },
   "evidence": [
@@ -18,117 +26,153 @@
       "check": "dns",
       "status": "pass",
       "detail": "Public DNS resolved",
-      "observed_at": "2026-12-29T10:47:13.308863+05:30"
+      "observed_at": "2026-12-30T09:38:19.644279+05:30"
     },
     {
       "check": "domain_registration",
       "status": "error",
       "detail": "Domain is absent from RDAP",
-      "observed_at": "2026-12-29T10:47:13.308886+05:30"
+      "observed_at": "2026-12-30T09:38:19.644297+05:30"
     },
     {
       "check": "tls",
-      "status": "error",
-      "detail": "timed out",
-      "observed_at": "2026-12-29T10:47:23.570479+05:30"
+      "status": "pass",
+      "detail": "TLS certificate valid",
+      "observed_at": "2026-12-30T09:38:20.374055+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 1: [Errno 111] Connection refused",
+      "status": "pass",
+      "detail": "Probe 1: HTTP 200 at https://www.gov.lk/",
       "source": "https://www.gov.lk/",
-      "observed_at": "2026-12-29T10:53:18.745435+05:30"
+      "observed_at": "2026-12-30T09:44:12.042833+05:30"
     },
     {
       "check": "http",
-      "status": "error",
-      "detail": "Probe 2: timed out",
+      "status": "pass",
+      "detail": "Probe 2: HTTP 200 at https://www.gov.lk/",
       "source": "http://www.gov.lk/",
-      "observed_at": "2026-12-29T10:53:18.745459+05:30"
+      "observed_at": "2026-12-30T09:44:12.042850+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 3: HTTP 200 at https://www.gov.lk/",
       "source": "https://www.gov.lk/",
-      "observed_at": "2026-12-29T10:53:18.745464+05:30"
+      "observed_at": "2026-12-30T09:44:12.042855+05:30"
     },
     {
       "check": "http",
       "status": "pass",
       "detail": "Probe 4: HTTP 200 at https://www.gov.lk/",
       "source": "http://www.gov.lk/",
-      "observed_at": "2026-12-29T10:53:18.745467+05:30"
+      "observed_at": "2026-12-30T09:44:12.042858+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 5: HTTP 200 at https://www.gov.lk/services?service=ednt&",
+      "detail": "Probe 5: HTTP 200 at https://www.gov.lk/sri-lanka/contactus?",
+      "source": "http://www.gov.lk/sri-lanka/contactus?",
+      "observed_at": "2026-12-30T09:44:12.042861+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 6: HTTP 200 at https://www.gov.lk/services?service=comnm&",
+      "source": "http://www.gov.lk/services?service=comnm&",
+      "observed_at": "2026-12-30T09:44:12.042863+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 7: HTTP 200 at https://www.gov.lk/services?service=ednt&",
       "source": "http://www.gov.lk/services?service=ednt&",
-      "observed_at": "2026-12-29T10:53:18.745471+05:30"
+      "observed_at": "2026-12-30T09:44:12.042866+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 6: HTTP 200 at https://www.gov.lk/services?service=env&",
+      "detail": "Probe 8: HTTP 200 at https://www.gov.lk/services?service=empinfo&",
+      "source": "http://www.gov.lk/services?service=empinfo&",
+      "observed_at": "2026-12-30T09:44:12.042869+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 9: HTTP 200 at https://www.gov.lk/services?service=env&",
       "source": "http://www.gov.lk/services?service=env&",
-      "observed_at": "2026-12-29T10:53:18.745474+05:30"
+      "observed_at": "2026-12-30T09:44:12.042872+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 7: HTTP 200 at https://www.gov.lk/services?service=hwbss&",
+      "detail": "Probe 10: HTTP 200 at https://www.gov.lk/services?service=hwbss&",
       "source": "http://www.gov.lk/services?service=hwbss&",
-      "observed_at": "2026-12-29T10:53:18.745478+05:30"
+      "observed_at": "2026-12-30T09:44:12.042875+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 8: HTTP 200 at https://www.gov.lk/services?service=hpu&",
+      "detail": "Probe 11: HTTP 200 at https://www.gov.lk/services?service=hpu&",
       "source": "http://www.gov.lk/services?service=hpu&",
-      "observed_at": "2026-12-29T10:53:18.745481+05:30"
+      "observed_at": "2026-12-30T09:44:12.042878+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 9: HTTP 200 at https://www.gov.lk/services?service=jlnr&",
+      "detail": "Probe 12: HTTP 200 at https://www.gov.lk/services?service=jlnr&",
       "source": "http://www.gov.lk/services?service=jlnr&",
-      "observed_at": "2026-12-29T10:53:18.745484+05:30"
+      "observed_at": "2026-12-30T09:44:12.042880+05:30"
     },
     {
       "check": "http",
       "status": "pass",
-      "detail": "Probe 10: HTTP 200 at https://www.gov.lk/services?service=tbni&",
-      "source": "http://www.gov.lk/services?service=tbni&",
-      "observed_at": "2026-12-29T10:53:18.745487+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 11: HTTP 200 at https://www.gov.lk/services?service=ttnl&",
-      "source": "http://www.gov.lk/services?service=ttnl&",
-      "observed_at": "2026-12-29T10:53:18.745490+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 12: HTTP 200 at https://www.gov.lk/webdirectory/departments?",
-      "source": "http://www.gov.lk/webdirectory/departments?",
-      "observed_at": "2026-12-29T10:53:18.745493+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 13: HTTP 200 at https://www.gov.lk/sri-lanka/country-overview?",
-      "source": "http://www.gov.lk/sri-lanka/country-overview?",
-      "observed_at": "2026-12-29T10:53:18.745496+05:30"
-    },
-    {
-      "check": "http",
-      "status": "pass",
-      "detail": "Probe 14: HTTP 200 at https://www.gov.lk/sri-lanka/sitemap?",
+      "detail": "Probe 13: HTTP 200 at https://www.gov.lk/sri-lanka/sitemap?",
       "source": "http://www.gov.lk/sri-lanka/sitemap?",
-      "observed_at": "2026-12-29T10:53:18.745499+05:30"
+      "observed_at": "2026-12-30T09:44:12.042883+05:30"
+    },
+    {
+      "check": "http",
+      "status": "pass",
+      "detail": "Probe 14: HTTP 200 at https://www.gov.lk/sri-lanka/faqpage?",
+      "source": "http://www.gov.lk/sri-lanka/faqpage?",
+      "observed_at": "2026-12-30T09:44:12.042885+05:30"
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.gov.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://www.gov.lk/elaws/wordpress/wp-content/uploads/2015/08/Service_Classification_Report_v3-2.pdf",
+      "source": "https://www.gov.lk/",
+      "data": {
+        "value": "https://www.gov.lk/elaws/wordpress/wp-content/uploads/2015/08/Service_Classification_Report_v3-2.pdf"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.gov.lk/",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "downloadable_form",
+      "status": "pass",
+      "detail": "Published downloadable form: https://www.gov.lk/elaws/wordpress/wp-content/uploads/2015/08/Service_Classification_Report_v3-2.pdf",
+      "source": "https://www.gov.lk/",
+      "data": {
+        "value": "https://www.gov.lk/elaws/wordpress/wp-content/uploads/2015/08/Service_Classification_Report_v3-2.pdf"
+      }
     },
     {
       "check": "named_responsibility",
@@ -169,226 +213,172 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 3309 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 4 191919 .",
+      "source": "https://www.gov.lk/sri-lanka/contactus?",
       "data": {
-        "value": "+94 11 269 3309 "
+        "value": "+94 11 4 191919 ."
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.gov.lk/sri-lanka/contactus?",
+      "data": {
+        "value": "director"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 81 238 8088 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 112 334576 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 81 238 8088 "
+        "value": "+94 112 334576 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 278 6200 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 277 7227 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 278 6200 "
+        "value": "+94 11 277 7227 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 4419 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 268 6088 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 269 4419 "
+        "value": "+94 11 268 6088 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 288 6273 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 112 334575 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 288 6273 "
+        "value": "+94 112 334575 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 2840 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 268 9345 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 269 2840 "
+        "value": "+94 11 268 9345 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 278 4206 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 277 7100 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 278 4206 "
+        "value": "+94 11 277 7100 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 278 4207 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 267 8517 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 278 4207 "
+        "value": "+94 11 267 8517 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 278 4201 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 269 4847 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 278 4201 "
+        "value": "+94 11 269 4847 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 244 9136 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 268 9341 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 244 9136 "
+        "value": "+94 11 268 9341 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 236 9091 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 112 334561",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 236 9091 "
+        "value": "+94 112 334561"
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 6250 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published phone: +94 11 269 8311 ",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 269 6250 "
+        "value": "+94 11 269 8311 "
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: +94 11 278 5202 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published email: info@meteo.gov.lk",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 278 5202 "
+        "value": "info@meteo.gov.lk"
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: +94 11 278 4204 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published email: towersl@sltnet.lk",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 278 4204 "
+        "value": "towersl@sltnet.lk"
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: +94 11 258 6499 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published email: info@mode.gov.lk",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 258 6499 "
+        "value": "info@mode.gov.lk"
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: +94 11 233 7355 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published email: cc@trc.gov.lk",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 233 7355 "
+        "value": "cc@trc.gov.lk"
       }
     },
     {
-      "check": "phone",
+      "check": "named_responsibility",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 6917 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 269 6917 "
+        "value": "director"
       }
     },
     {
-      "check": "phone",
+      "check": "legal_basis",
       "status": "pass",
-      "detail": "Published phone: +94 11 244 1044 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
+      "detail": "Published legal basis: gazette",
+      "source": "https://www.gov.lk/services?service=comnm&",
       "data": {
-        "value": "+94 11 244 1044 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 269 2841 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 11 269 2841 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 288 8934 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 11 288 8934 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 234 8897 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 11 234 8897 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 81 238 8238 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 81 238 8238 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 236 9099 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 11 236 9099 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 278 5220 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 11 278 5220 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 230 7674 ",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "+94 11 230 7674 "
+        "value": "gazette"
       }
     },
     {
@@ -403,10 +393,118 @@
     {
       "check": "phone",
       "status": "pass",
+      "detail": "Published phone: +94 11 269 4419 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 269 4419 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 269 2840 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 269 2840 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 278 5220 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 278 5220 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 269 6250 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 269 6250 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
       "detail": "Published phone: +94 11 269 4523 ",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
         "value": "+94 11 269 4523 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 81 238 8088 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 81 238 8088 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 269 2841 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 269 2841 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 278 4201 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 278 4201 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 1044 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 244 1044 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 258 6499 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 258 6499 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 236 9091 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 236 9091 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 234 8897 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 234 8897 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 230 7674 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 230 7674 "
       }
     },
     {
@@ -421,10 +519,28 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 288 6290 ",
+      "detail": "Published phone: +94 11 278 4206 ",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
-        "value": "+94 11 288 6290 "
+        "value": "+94 11 278 4206 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 278 6200 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 278 6200 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 244 9136 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 244 9136 "
       }
     },
     {
@@ -437,30 +553,102 @@
       }
     },
     {
-      "check": "email",
+      "check": "phone",
       "status": "pass",
-      "detail": "Published email: info@archives.gov.lk",
+      "detail": "Published phone: +94 11 288 6273 ",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
-        "value": "info@archives.gov.lk"
+        "value": "+94 11 288 6273 "
       }
     },
     {
-      "check": "email",
+      "check": "phone",
       "status": "pass",
-      "detail": "Published email: info@archaeology.gov.lk",
+      "detail": "Published phone: +94 11 278 5202 ",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
-        "value": "info@archaeology.gov.lk"
+        "value": "+94 11 278 5202 "
       }
     },
     {
-      "check": "email",
+      "check": "phone",
       "status": "pass",
-      "detail": "Published email: info@dtet.gov.lk",
+      "detail": "Published phone: +94 11 269 6917 ",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
-        "value": "info@dtet.gov.lk"
+        "value": "+94 11 269 6917 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 236 9099 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 236 9099 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 278 4207 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 278 4207 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 278 4204 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 278 4204 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 81 238 8238 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 81 238 8238 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 233 7355 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 233 7355 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 269 3309 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 269 3309 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 288 8934 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 288 8934 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 288 6290 ",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "+94 11 288 6290 "
       }
     },
     {
@@ -475,15 +663,6 @@
     {
       "check": "email",
       "status": "pass",
-      "detail": "Published email: dba.gov.lk@gmail.com",
-      "source": "https://www.gov.lk/services?service=ednt&",
-      "data": {
-        "value": "dba.gov.lk@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
       "detail": "Published email: info@gsmb.gov.lk",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
@@ -493,10 +672,46 @@
     {
       "check": "email",
       "status": "pass",
+      "detail": "Published email: info@dtet.gov.lk",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "info@dtet.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@archaeology.gov.lk",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "info@archaeology.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
       "detail": "Published email: languages.dept.ad04@gmail.com",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
         "value": "languages.dept.ad04@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: afhq@airforce.lk",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "afhq@airforce.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@archives.gov.lk",
+      "source": "https://www.gov.lk/services?service=ednt&",
+      "data": {
+        "value": "info@archives.gov.lk"
       }
     },
     {
@@ -520,10 +735,10 @@
     {
       "check": "email",
       "status": "pass",
-      "detail": "Published email: afhq@airforce.lk",
+      "detail": "Published email: dba.gov.lk@gmail.com",
       "source": "https://www.gov.lk/services?service=ednt&",
       "data": {
-        "value": "afhq@airforce.lk"
+        "value": "dba.gov.lk@gmail.com"
       }
     },
     {
@@ -538,10 +753,46 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 4847 ",
+      "detail": "Published phone: +94 11 213 6600 ",
+      "source": "https://www.gov.lk/services?service=empinfo&",
+      "data": {
+        "value": "+94 11 213 6600 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 287 6181 ",
+      "source": "https://www.gov.lk/services?service=empinfo&",
+      "data": {
+        "value": "+94 11 287 6181 "
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@psc.gov.lk",
+      "source": "https://www.gov.lk/services?service=empinfo&",
+      "data": {
+        "value": "info@psc.gov.lk"
+      }
+    },
+    {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.gov.lk/services?service=empinfo&",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 213 6136 ",
       "source": "https://www.gov.lk/services?service=env&",
       "data": {
-        "value": "+94 11 269 4847 "
+        "value": "+94 11 213 6136 "
       }
     },
     {
@@ -556,10 +807,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 213 6136 ",
+      "detail": "Published phone: +94 11 269 4847 ",
       "source": "https://www.gov.lk/services?service=env&",
       "data": {
-        "value": "+94 11 213 6136 "
+        "value": "+94 11 269 4847 "
       }
     },
     {
@@ -583,55 +834,19 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 289 6911 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 289 6911 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 186 275 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 112 186 275 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 187 050 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 112 187 050 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 288 4612 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 288 4612 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 268 1548 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 268 1548 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
       "detail": "Published phone: +94 11 269 6142 ",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
         "value": "+94 11 269 6142 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 289 6911 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 11 289 6911 "
       }
     },
     {
@@ -646,46 +861,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 6606 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 269 6606 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 287 7376 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 287 7376 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 269 5112 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 269 5112 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
       "detail": "Published phone: +94 112 186 010 ",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
         "value": "+94 112 186 010 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 289 6912 ",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "+94 11 289 6912 "
       }
     },
     {
@@ -700,19 +879,55 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 112 186 276 ",
+      "detail": "Published phone: +94 11 289 6912 ",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
-        "value": "+94 112 186 276 "
+        "value": "+94 11 289 6912 "
       }
     },
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 258 1690 ",
+      "detail": "Published phone: +94 11 269 5112 ",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
-        "value": "+94 11 258 1690 "
+        "value": "+94 11 269 5112 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 268 1548 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 11 268 1548 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 186 275 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 112 186 275 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 288 4612 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 11 288 4612 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 187 050 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 112 187 050 "
       }
     },
     {
@@ -727,64 +942,46 @@
     {
       "check": "phone",
       "status": "pass",
+      "detail": "Published phone: +94 11 287 7376 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 11 287 7376 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 186 276 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 112 186 276 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 269 6606 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 11 269 6606 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 258 1690 ",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "+94 11 258 1690 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
       "detail": "Published phone: +94 11 255 4707 ",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
         "value": "+94 11 255 4707 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: publictrusteesl@gmail.com",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "publictrusteesl@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: ngosecretariat.gov@gmail.com",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "ngosecretariat.gov@gmail.com"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@slpost.lk",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "info@slpost.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: publictrustee@publictrustee.gov.lk",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "publictrustee@publictrustee.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: epidunit@sltnet.lk",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "epidunit@sltnet.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@iwms.wbb.gov.lk",
-      "source": "https://www.gov.lk/services?service=hwbss&",
-      "data": {
-        "value": "info@iwms.wbb.gov.lk"
       }
     },
     {
@@ -808,10 +1005,10 @@
     {
       "check": "email",
       "status": "pass",
-      "detail": "Published email: chepid@sltnet.lk",
+      "detail": "Published email: epidunit@sltnet.lk",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
-        "value": "chepid@sltnet.lk"
+        "value": "epidunit@sltnet.lk"
       }
     },
     {
@@ -826,10 +1023,64 @@
     {
       "check": "email",
       "status": "pass",
+      "detail": "Published email: publictrustee@publictrustee.gov.lk",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "publictrustee@publictrustee.gov.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
       "detail": "Published email: departmentofayurveda@gmail.com",
       "source": "https://www.gov.lk/services?service=hwbss&",
       "data": {
         "value": "departmentofayurveda@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@slpost.lk",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "info@slpost.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: ngosecretariat.gov@gmail.com",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "ngosecretariat.gov@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: publictrusteesl@gmail.com",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "publictrusteesl@gmail.com"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: chepid@sltnet.lk",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "chepid@sltnet.lk"
+      }
+    },
+    {
+      "check": "email",
+      "status": "pass",
+      "detail": "Published email: info@iwms.wbb.gov.lk",
+      "source": "https://www.gov.lk/services?service=hwbss&",
+      "data": {
+        "value": "info@iwms.wbb.gov.lk"
       }
     },
     {
@@ -853,10 +1104,19 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 11 269 4381",
+      "detail": "Published phone: +94 11 279 7400 ",
       "source": "https://www.gov.lk/services?service=hpu&",
       "data": {
-        "value": "+94 11 269 4381"
+        "value": "+94 11 279 7400 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 286 8002 ",
+      "source": "https://www.gov.lk/services?service=hpu&",
+      "data": {
+        "value": "+94 11 286 8002 "
       }
     },
     {
@@ -866,6 +1126,15 @@
       "source": "https://www.gov.lk/services?service=hpu&",
       "data": {
         "value": "+94 11 286 2457 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 269 4381",
+      "source": "https://www.gov.lk/services?service=hpu&",
+      "data": {
+        "value": "+94 11 269 4381"
       }
     },
     {
@@ -896,21 +1165,12 @@
       }
     },
     {
-      "check": "phone",
+      "check": "email",
       "status": "pass",
-      "detail": "Published phone: +94 11 286 8002 ",
+      "detail": "Published email: sg@survey.gov.lk",
       "source": "https://www.gov.lk/services?service=hpu&",
       "data": {
-        "value": "+94 11 286 8002 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 279 7400 ",
-      "source": "https://www.gov.lk/services?service=hpu&",
-      "data": {
-        "value": "+94 11 279 7400 "
+        "value": "sg@survey.gov.lk"
       }
     },
     {
@@ -932,48 +1192,12 @@
       }
     },
     {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: sg@survey.gov.lk",
-      "source": "https://www.gov.lk/services?service=hpu&",
-      "data": {
-        "value": "sg@survey.gov.lk"
-      }
-    },
-    {
       "check": "named_responsibility",
       "status": "pass",
       "detail": "Published named responsibility: director",
       "source": "https://www.gov.lk/services?service=hpu&",
       "data": {
         "value": "director"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 595045 ",
-      "source": "https://www.gov.lk/services?service=jlnr&",
-      "data": {
-        "value": "+94 112 595045 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 207 6967 ",
-      "source": "https://www.gov.lk/services?service=jlnr&",
-      "data": {
-        "value": "+94 11 207 6967 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 112 596360 ",
-      "source": "https://www.gov.lk/services?service=jlnr&",
-      "data": {
-        "value": "+94 112 596360 "
       }
     },
     {
@@ -988,10 +1212,10 @@
     {
       "check": "phone",
       "status": "pass",
-      "detail": "Published phone: +94 25 225 5163 ",
+      "detail": "Published phone: +94 112 595045 ",
       "source": "https://www.gov.lk/services?service=jlnr&",
       "data": {
-        "value": "+94 25 225 5163 "
+        "value": "+94 112 595045 "
       }
     },
     {
@@ -1001,6 +1225,33 @@
       "source": "https://www.gov.lk/services?service=jlnr&",
       "data": {
         "value": "+94 25 205 6750 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 25 225 5163 ",
+      "source": "https://www.gov.lk/services?service=jlnr&",
+      "data": {
+        "value": "+94 25 225 5163 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 112 596360 ",
+      "source": "https://www.gov.lk/services?service=jlnr&",
+      "data": {
+        "value": "+94 112 596360 "
+      }
+    },
+    {
+      "check": "phone",
+      "status": "pass",
+      "detail": "Published phone: +94 11 207 6967 ",
+      "source": "https://www.gov.lk/services?service=jlnr&",
+      "data": {
+        "value": "+94 11 207 6967 "
       }
     },
     {
@@ -1022,429 +1273,6 @@
       }
     },
     {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 232 9733 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 232 9733 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 230 0715 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 230 0715 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 268 9208 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 268 9208 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 257 2351",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 257 2351"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 239 2149 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 239 2149 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 235 6529 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 235 6529 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 230 0705 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 230 0705 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 268 9211 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 268 9211 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 267 1568-",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 267 1568-"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 232 7191 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 232 7191 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 243 0233 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 243 0233 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 269 5279 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 269 5279 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 257 2254 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 257 2254 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 243 6114 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 243 6114 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 244 9402 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 244 9402 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 235 6456 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 235 6456 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 269 6211-",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 269 6211-"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 232 5524 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 232 5524 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 253 3208 ",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "+94 11 253 3208 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@pubad.gov.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "info@pubad.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: helpdesk@edb.gov.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "helpdesk@edb.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@govtfactory.gov.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "info@govtfactory.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@cse.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "info@cse.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: slsi@slsi.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "slsi@slsi.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: fortrade@doc.gov.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "fortrade@doc.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@drc.gov.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "info@drc.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: admin1@industry.gov.lk",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "admin1@industry.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.gov.lk/services?service=tbni&",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 244 6490 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 244 6490 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 288 5358 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 288 5358 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 242 6800 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 242 6800 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 269 0122 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 269 0122 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 210 1500 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 210 1500 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 536 1338 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 536 1338 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 288 8585 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 288 8585 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 460 0111 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 460 0111 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 288 3355 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 288 3355 "
-      }
-    },
-    {
-      "check": "phone",
-      "status": "pass",
-      "detail": "Published phone: +94 11 2 444165 ",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "+94 11 2 444165 "
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: dg@dwc.gov.lk",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "dg@dwc.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: cg@dmt.gov.lk",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "cg@dmt.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: controller@immigration.gov.lk",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "controller@immigration.gov.lk"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: info@srilanka.travel",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "info@srilanka.travel"
-      }
-    },
-    {
-      "check": "email",
-      "status": "pass",
-      "detail": "Published email: gmr@railway.gov.lk",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "gmr@railway.gov.lk"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.gov.lk/services?service=ttnl&",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.gov.lk/webdirectory/departments?",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "named_responsibility",
-      "status": "pass",
-      "detail": "Published named responsibility: director",
-      "source": "https://www.gov.lk/sri-lanka/country-overview?",
-      "data": {
-        "value": "director"
-      }
-    },
-    {
-      "check": "fees_and_payment",
-      "status": "pass",
-      "detail": "Published fees and payment: rs 2,905",
-      "source": "https://www.gov.lk/sri-lanka/country-overview?",
-      "data": {
-        "value": "rs 2,905"
-      }
-    },
-    {
       "check": "named_responsibility",
       "status": "pass",
       "detail": "Published named responsibility: director",
@@ -1454,9 +1282,18 @@
       }
     },
     {
+      "check": "named_responsibility",
+      "status": "pass",
+      "detail": "Published named responsibility: director",
+      "source": "https://www.gov.lk/sri-lanka/faqpage?",
+      "data": {
+        "value": "director"
+      }
+    },
+    {
       "check": "page_text",
       "status": "pass",
-      "detail": "Substantive page content: 21051 visible characters across 12 pages",
+      "detail": "Substantive page content: 7089 visible characters across 14 pages",
       "source": "https://www.gov.lk/"
     }
   ],
@@ -1477,35 +1314,17 @@
     },
     {
       "host": "www.gov.lk",
-      "status": "error",
-      "expires_at": null,
-      "hostname_valid": null,
-      "detail": "timed out"
-    },
-    {
-      "url": "https://www.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "[Errno 111] Connection refused"
-    },
-    {
-      "url": "http://www.gov.lk/",
-      "status_code": null,
-      "final_url": null,
-      "redirects": [],
-      "elapsed_ms": null,
-      "content_type": null,
-      "error": "timed out"
+      "status": "valid",
+      "expires_at": "2027-02-23T09:50:06+05:30",
+      "hostname_valid": true,
+      "detail": "TLS certificate valid"
     },
     {
       "url": "https://www.gov.lk/",
       "status_code": 200,
       "final_url": "https://www.gov.lk/",
       "redirects": [],
-      "elapsed_ms": 978,
+      "elapsed_ms": 1198,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1516,7 +1335,49 @@
       "redirects": [
         "https://www.gov.lk/"
       ],
-      "elapsed_ms": 971,
+      "elapsed_ms": 1176,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.gov.lk/",
+      "status_code": 200,
+      "final_url": "https://www.gov.lk/",
+      "redirects": [],
+      "elapsed_ms": 1183,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.gov.lk/",
+      "status_code": 200,
+      "final_url": "https://www.gov.lk/",
+      "redirects": [
+        "https://www.gov.lk/"
+      ],
+      "elapsed_ms": 1187,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.gov.lk/sri-lanka/contactus?",
+      "status_code": 200,
+      "final_url": "https://www.gov.lk/sri-lanka/contactus?",
+      "redirects": [
+        "https://www.gov.lk/sri-lanka/contactus?"
+      ],
+      "elapsed_ms": 968,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.gov.lk/services?service=comnm&",
+      "status_code": 200,
+      "final_url": "https://www.gov.lk/services?service=comnm&",
+      "redirects": [
+        "https://www.gov.lk/services?service=comnm&"
+      ],
+      "elapsed_ms": 11626,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1527,7 +1388,18 @@
       "redirects": [
         "https://www.gov.lk/services?service=ednt&"
       ],
-      "elapsed_ms": 1251,
+      "elapsed_ms": 1214,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.gov.lk/services?service=empinfo&",
+      "status_code": 200,
+      "final_url": "https://www.gov.lk/services?service=empinfo&",
+      "redirects": [
+        "https://www.gov.lk/services?service=empinfo&"
+      ],
+      "elapsed_ms": 765,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1538,7 +1410,7 @@
       "redirects": [
         "https://www.gov.lk/services?service=env&"
       ],
-      "elapsed_ms": 20880,
+      "elapsed_ms": 1018,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1549,7 +1421,7 @@
       "redirects": [
         "https://www.gov.lk/services?service=hwbss&"
       ],
-      "elapsed_ms": 966,
+      "elapsed_ms": 965,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1560,7 +1432,7 @@
       "redirects": [
         "https://www.gov.lk/services?service=hpu&"
       ],
-      "elapsed_ms": 758,
+      "elapsed_ms": 1172,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1571,51 +1443,7 @@
       "redirects": [
         "https://www.gov.lk/services?service=jlnr&"
       ],
-      "elapsed_ms": 1254,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.gov.lk/services?service=tbni&",
-      "status_code": 200,
-      "final_url": "https://www.gov.lk/services?service=tbni&",
-      "redirects": [
-        "https://www.gov.lk/services?service=tbni&"
-      ],
-      "elapsed_ms": 1009,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.gov.lk/services?service=ttnl&",
-      "status_code": 200,
-      "final_url": "https://www.gov.lk/services?service=ttnl&",
-      "redirects": [
-        "https://www.gov.lk/services?service=ttnl&"
-      ],
-      "elapsed_ms": 978,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.gov.lk/webdirectory/departments?",
-      "status_code": 200,
-      "final_url": "https://www.gov.lk/webdirectory/departments?",
-      "redirects": [
-        "https://www.gov.lk/webdirectory/departments?"
-      ],
-      "elapsed_ms": 767,
-      "content_type": "text/html; charset=UTF-8",
-      "error": null
-    },
-    {
-      "url": "http://www.gov.lk/sri-lanka/country-overview?",
-      "status_code": 200,
-      "final_url": "https://www.gov.lk/sri-lanka/country-overview?",
-      "redirects": [
-        "https://www.gov.lk/sri-lanka/country-overview?"
-      ],
-      "elapsed_ms": 1023,
+      "elapsed_ms": 1296,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     },
@@ -1626,7 +1454,18 @@
       "redirects": [
         "https://www.gov.lk/sri-lanka/sitemap?"
       ],
-      "elapsed_ms": 747,
+      "elapsed_ms": 1022,
+      "content_type": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "http://www.gov.lk/sri-lanka/faqpage?",
+      "status_code": 200,
+      "final_url": "https://www.gov.lk/sri-lanka/faqpage?",
+      "redirects": [
+        "https://www.gov.lk/sri-lanka/faqpage?"
+      ],
+      "elapsed_ms": 983,
       "content_type": "text/html; charset=UTF-8",
       "error": null
     }
@@ -1634,75 +1473,87 @@
   "snapshots": [
     {
       "url": "https://www.gov.lk/",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-01-367c5d08267e.html",
-      "sha256": "367c5d08267e2b37f9fbbcf9db5f9184c3741614f6f728766e2f21989f07a047",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-01-f8881928ec6a.html",
+      "sha256": "f8881928ec6af627ba2faeab0bfb5508a00ce03c4e496adbfc8a8ccfd8ffa326",
       "bytes": 118644
     },
     {
       "url": "https://www.gov.lk/",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-02-cb7efa23247e.html",
-      "sha256": "cb7efa23247e58445864f526cc615b5e490669b06c476c91d5cf2625de4d4b09",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-02-8567c4bb14c0.html",
+      "sha256": "8567c4bb14c022205951f0351ff28c677a3954b062ee2c5ad123e0aad11ae79d",
       "bytes": 118644
     },
     {
+      "url": "https://www.gov.lk/",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-03-d09158d99609.html",
+      "sha256": "d09158d99609b23593267e4076094b90bafb990ac920b4d9eb2a8de0bd607842",
+      "bytes": 118644
+    },
+    {
+      "url": "https://www.gov.lk/",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-04-dfb894224d97.html",
+      "sha256": "dfb894224d9759cec0fc9075493400cb798b8a9913fbfb77a325c0790b7ebdad",
+      "bytes": 118644
+    },
+    {
+      "url": "https://www.gov.lk/sri-lanka/contactus?",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-05-e031f7b3072c.html",
+      "sha256": "e031f7b3072cc099c4986c7ffc4f350b6dde088b3e1059bc4eae12b6444755ee",
+      "bytes": 79283
+    },
+    {
+      "url": "https://www.gov.lk/services?service=comnm&",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-06-499c052005ab.html",
+      "sha256": "499c052005ab5cd71f9f4caf42470ea0127d8bef573e403eb1aa380f7db5d7a9",
+      "bytes": 153651
+    },
+    {
       "url": "https://www.gov.lk/services?service=ednt&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-03-cc6aef0fc150.html",
-      "sha256": "cc6aef0fc150fff397eca983c55b10054a87ce23a4062142d68882926f5c394c",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-07-392594e54e30.html",
+      "sha256": "392594e54e3070a3080495c6096c952f015e2479f5633f0f545643dbe2d6feac",
       "bytes": 157739
     },
     {
+      "url": "https://www.gov.lk/services?service=empinfo&",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-08-648141e974a7.html",
+      "sha256": "648141e974a7a4b5ca7b6861534c1c722ee3d61ce9b09503b170b1cb05aade51",
+      "bytes": 103703
+    },
+    {
       "url": "https://www.gov.lk/services?service=env&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-04-aa68dd7e3c10.html",
-      "sha256": "aa68dd7e3c10119ec2d3fd646edb3b23f82af34c26717b5c93cb1a774fd17b89",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-09-c9649e8d0f4e.html",
+      "sha256": "c9649e8d0f4e48dd0ba8a65f2d3d89e53238e130edfddf433d07eb260efba871",
       "bytes": 109537
     },
     {
       "url": "https://www.gov.lk/services?service=hwbss&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-05-147bac9424e0.html",
-      "sha256": "147bac9424e09cfe49a87aba3d30e87cd9ad1a5fa44a4d7c88352e885eb75226",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-10-21de77efff10.html",
+      "sha256": "21de77efff10718248d9aa454267db2107f85186c892723c1ce520fc39209ba2",
       "bytes": 142716
     },
     {
       "url": "https://www.gov.lk/services?service=hpu&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-06-8063940c2793.html",
-      "sha256": "8063940c27939bfc2b5944603f2288daa9e3e45d4a8148bb3ab8ed1965a6582f",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-11-09a2b509c558.html",
+      "sha256": "09a2b509c5588cde3cec883f051ee1e9223188e1c3e0ce53bd50418d68e0668b",
       "bytes": 120126
     },
     {
       "url": "https://www.gov.lk/services?service=jlnr&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-07-22210810f63b.html",
-      "sha256": "22210810f63b63296c24757adb3dfdd4c4e786685872c116f0b3203ec6f843c1",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-12-397805b5130e.html",
+      "sha256": "397805b5130e99e94b3200fa4721fbb0bbb213ca4bbc7dcb50b9d39696fd8818",
       "bytes": 120047
     },
     {
-      "url": "https://www.gov.lk/services?service=tbni&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-08-5095032dd0fb.html",
-      "sha256": "5095032dd0fb1580516c0aac717388af6a2fe718674582cbb3d3618edc4a1c8f",
-      "bytes": 136208
-    },
-    {
-      "url": "https://www.gov.lk/services?service=ttnl&",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-09-8ec70d590b0c.html",
-      "sha256": "8ec70d590b0ca2d0f00d373b36648894b660dab823626b66590209c5d4c91ef0",
-      "bytes": 148677
-    },
-    {
-      "url": "https://www.gov.lk/webdirectory/departments?",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-10-ba5feeea4261.html",
-      "sha256": "ba5feeea4261263e86f0f816d733605ba87a767dc6ea201ba218609f7b080e18",
-      "bytes": 110617
-    },
-    {
-      "url": "https://www.gov.lk/sri-lanka/country-overview?",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-11-6dd7ed89859a.html",
-      "sha256": "6dd7ed89859a7d74d449b2fd237dcd1e25b4226436b6dd9c3f1d106d0a12a00a",
-      "bytes": 181764
-    },
-    {
       "url": "https://www.gov.lk/sri-lanka/sitemap?",
-      "path": "audit.output/www.gov.lk/20261229.1047/snapshots/page-12-b8b9a5eda6b1.html",
-      "sha256": "b8b9a5eda6b1492cd3326c827c25fcefa033c8783bd68545fe0585a589a42585",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-13-e69956c8d7e0.html",
+      "sha256": "e69956c8d7e01156f91a4289edb93667986082e18ddadf544cdd00622da7789b",
       "bytes": 94325
+    },
+    {
+      "url": "https://www.gov.lk/sri-lanka/faqpage?",
+      "path": "audit.output/www.gov.lk/20261230.0938/snapshots/page-14-67eb18c14cfc.html",
+      "sha256": "67eb18c14cfc181fe5fb42dc2a2856b908f741698a3b005f0d7c892f9f7920e7",
+      "bytes": 84387
     }
   ],
   "reviewer_decisions": [],
@@ -1718,8 +1569,8 @@
     {
       "level": 1,
       "description": "To pass `Level 1`, the website must be available, usable, and clearly associated with the government institution. It must load reliably with valid DNS, HTTP, and TLS behavior.",
-      "status": "inconclusive",
-      "reason": "timed out; timed out",
+      "status": "pass",
+      "reason": "Public DNS resolved; No parked-domain marker found; No defacement marker found; No unrelated-content marker found; No generic-hosting marker found; HTTP probes did not all fail; No unrelated redirect found; No browser-blocking TLS error found; TLS certificate valid; TLS certificate valid",
       "executed": true,
       "checks": [
         {
@@ -1756,7 +1607,7 @@
           "name": "http_available",
           "level": 1,
           "status": "pass",
-          "reason": "HTTPS probes passed; failing variants: https://www.gov.lk/: Probe 1: [Errno 111] Connection refused; http://www.gov.lk/: Probe 2: timed out"
+          "reason": "HTTP probes did not all fail"
         },
         {
           "name": "redirect_related",
@@ -1773,14 +1624,14 @@
         {
           "name": "tls_not_expired",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         },
         {
           "name": "tls_hostname_matches",
           "level": 1,
-          "status": "inconclusive",
-          "reason": "timed out"
+          "status": "pass",
+          "reason": "TLS certificate valid"
         }
       ]
     },
@@ -1788,9 +1639,28 @@
       "level": 2,
       "description": "To pass `Level 2`, citizens must be able to identify and contact the correct office for the service they need.",
       "status": "inconclusive",
-      "reason": "Not run because Level 1 did not pass",
-      "executed": false,
-      "checks": []
+      "reason": "No passing postal address evidence found",
+      "executed": true,
+      "checks": [
+        {
+          "name": "postal_address",
+          "level": 2,
+          "status": "inconclusive",
+          "reason": "No passing postal address evidence found"
+        },
+        {
+          "name": "reachable_contacts",
+          "level": 2,
+          "status": "pass",
+          "reason": "Phone: +94 11 4 191919 . (75 phone numbers found); Email: info@meteo.gov.lk (30 email addresses found)"
+        },
+        {
+          "name": "named_responsibility",
+          "level": 2,
+          "status": "pass",
+          "reason": "Published named responsibility: director"
+        }
+      ]
     },
     {
       "level": 3,
@@ -1818,7 +1688,7 @@
     }
   ],
   "vantage": {
-    "egress_ip": "172.206.23.53",
+    "egress_ip": "57.151.128.132",
     "country": "US",
     "runner": "github-actions",
     "proxy": false

@@ -1,8 +1,8 @@
 # Website Audit: https://legalaid.gov.lk/
 
-- Completed: 2026-12-29 11:20
+- Completed: 2026-12-30 10:11
 - Overall result: 🔴 Level 1
-- Vantage: 172.206.23.53 (US, github-actions)
+- Vantage: 57.151.128.132 (US, github-actions)
 
 ## ⚫ Level 0: ✅
 
